@@ -1,5 +1,5 @@
 {
- "note": "x = 벤치마크에서 비슷한 글이 그 계정 평소 반응의 몇 배였는지. 순서는 주간 회고가 바꾼다. W47(2026-11-16) 회고: 11.16까지 Claude 2편 연속(watch·반대)이라 다음은 Gemini → Claude → ChatGPT·Gemini 순으로 도구를 번갈아 배치. | 2026-11-18 주제 재선정: AI 꿀팁 계정 18곳 2,166개 게시물(2026-05-18 이후, research/results/bench/bench_topics.json)로 주제별 반응을 계정 기준선 대비로 비교 — playbook/benchmark/2026-11-18-topics.md",
+ "note": "x = 벤치마크에서 비슷한 글이 그 계정 평소 반응의 몇 배였는지. 순서는 주간 회고가 바꾼다. W47(2026-11-16) 회고: 11.16까지 Claude 2편 연속(watch·반대)이라 다음은 Gemini → Claude → ChatGPT·Gemini 순으로 도구를 번갈아 배치. | 2026-11-18 주제 재선정: AI 꿀팁 계정 18곳 2,166개 게시물(2026-05-18 이후, research/results/bench/bench_topics.json)로 주제별 반응을 계정 기준선 대비로 비교 — playbook/benchmark/2026-11-18-topics.md | W49(2026-11-30) 회고: 11.23~29 벤치마크 14곳 203개 게시물로 새 주제 6개 추가(n=31~36). 12/2 블로그·12/3 디자인은 사용자 확정이라 그대로 두고, 그 뒤는 ChatGPT 보정(12/4 금) → 공짜 AI(12/5 토) → 클로드 코드 고수(12/6 일, 가장 센 주제) → 한도 → 진단 → 국장 순. Claude가 11.25 이후 사실상 연속이라 12/4·12/5는 Claude 아닌 도구로 교대.",
  "topics": [
   {
    "n": 2,
@@ -38,13 +38,13 @@
   },
   {
    "n": 16,
-   "status": "ready",
+   "status": "done",
    "title": "주식 리딩방 끝낸 클로드 트레이더 스킬(버핏·펠로시)",
    "keyword": "주식",
    "tool": "Claude",
    "reel": "2026-11-16-trader45",
    "publish_at": "2026-11-16T18:00:00+09:00",
-   "note": "2026-11-16 사용자 지시(참고 릴스 재구성), 러다이트 A·B 두 버전 / B 미사용 / 20:12 사용자 지시로 참고 릴스(트레이더 스킬) 재구성 45초판으로 대체",
+   "note": "2026-11-16 사용자 지시(참고 릴스 재구성), 러다이트 A·B 두 버전 / B 미사용 / 20:12 사용자 지시로 참고 릴스(트레이더 스킬) 재구성 45초판으로 대체 | W49 회고: 게시 11.16 도달 199 (11.29 수집)",
    "final": "45초(러다이트 30초×2, 배경음악 러다이트) — media/ai/2026-11-16-trader45/reel.mp4"
   },
   {
@@ -54,19 +54,19 @@
    "tool": "Claude",
    "keyword": "재판",
    "evidence": "pickit court-skill 14.2x(댓글 2,199), gpt_haterz 재판 스킬 11.3x(댓글 4,463), lazy_owen 클로드 법정 릴스 댓글 10,874. 같은 소재의 '한 줄 프롬프트' 포장은 평소의 0.83배",
-   "status": "ready",
+   "status": "done",
    "reel": "2026-11-18-court",
    "publish_at": "2026-11-18",
-   "note": "2026-11-18 n=5(반대 한 줄)를 대체. 벤치마크 구조 규칙(0초 큰 제목+움직이는 정글이, ①②③ 진행, 끝 댓글→DM 화면) 첫 적용",
+   "note": "2026-11-18 n=5(반대 한 줄)를 대체. 벤치마크 구조 규칙(0초 큰 제목+움직이는 정글이, ①②③ 진행, 끝 댓글→DM 화면) 첫 적용 | W49 회고: 게시 11.18 도달 1,753 (11.29 수집)",
    "final": "media/ai/2026-11-18-court/reel_nomusic.mp4 (음악 없음, 30.47초), cover.jpg"
   },
   {
    "n": 29,
-   "status": "ready",
+   "status": "done",
    "title": "클로드 코드에 이 5개만 깔면 딴 물건(무료 플러그인 5개)",
    "reel": "2026-11-20-claude-plugins5",
    "publish_at": "2026-11-20T18:00:00+09:00",
-   "note": "2026-11-20 사용자 지시: 첨부 영상(@lazy_owen 플러그인 5개 릴스) 분석·재구성, 러다이트로 제작, 음악 포함 버전도",
+   "note": "2026-11-20 사용자 지시: 첨부 영상(@lazy_owen 플러그인 5개 릴스) 분석·재구성, 러다이트로 제작, 음악 포함 버전도 | W49 회고: 게시 11.20 도달 192 (11.29 수집)",
    "final": "media/ai/2026-11-20-claude-plugins5/reel_nomusic.mp4 (음악 없음) · reel_music.mp4 (러다이트 음악)"
   },
   {
@@ -89,8 +89,8 @@
    "tool": "Claude",
    "keyword": "공식",
    "evidence": "스킬 주제 평소의 1.35배(키워드 DM 글, 13개 계정 중 11곳 플러스)·앤트로픽/우승자 같은 내부자 앵글 1.31배·오픈소스 1.57배. 예: pickit 우승자 스킬 46.7x, find-skills 27.9x",
-   "status": "ready",
-   "note": "공식 저장소(anthropics/skills)·무료 플랜 사용 가능 여부를 제작 때 공식 문서로 확인. 첫 3초는 숫자(스킬 개수)나 대결 구도 / 2026-11-19 사용자 지시: 11/20(금) 18:00 게시 / 2026-11-19 예약 제작(커밋 6caa83e 메시지·목록 순서대로 11/21 21:00로 확정, 영상 완성본 준비): frontend-design·pptx/xlsx·skill-creator 3개 + 켜는 법(Customize › Skills), 무료 플랜은 앱 기준(Claude Code는 유료) — 도움말 12512180·anthropics/skills README 확인 / 2026-11-19 11:15 한 턴 미룸 → 11/22(일) 18:00",
+   "status": "done",
+   "note": "공식 저장소(anthropics/skills)·무료 플랜 사용 가능 여부를 제작 때 공식 문서로 확인. 첫 3초는 숫자(스킬 개수)나 대결 구도 / 2026-11-19 사용자 지시: 11/20(금) 18:00 게시 / 2026-11-19 예약 제작(커밋 6caa83e 메시지·목록 순서대로 11/21 21:00로 확정, 영상 완성본 준비): frontend-design·pptx/xlsx·skill-creator 3개 + 켜는 법(Customize › Skills), 무료 플랜은 앱 기준(Claude Code는 유료) — 도움말 12512180·anthropics/skills README 확인 / 2026-11-19 11:15 한 턴 미룸 → 11/22(일) 18:00 | W49 회고: 게시 11.22 도달 192 (11.29 수집)",
    "reel": "2026-11-22-anthropic-skills",
    "publish_at": "2026-11-22T18:00:00+09:00",
    "final": "media/ai/2026-11-22-anthropic-skills/reel_final_music.mp4 (B형: 러다이트 정글이 연기+귀여운 목소리 15초×2, 전체화면 3D UI 삽입 3번, 음악) · cover_final.jpg"
@@ -102,8 +102,8 @@
    "tool": "Claude·ChatGPT",
    "keyword": "들킴",
    "evidence": "글쓰기·AI 티 주제 평소의 1.24배(8개 계정 중 6곳 플러스). prompt_what AI 티 지우는 스킬 16.0x(댓글 8,764), gpt_haterz AI 글 티 15.9x",
-   "status": "doing",
-   "note": "humanizer 스킬(blader/humanizer 등) 라이선스·한국어 적용 여부 확인. 한국어 번역투 예시는 직접 만든 문장으로 / 2026-11-25 예약 준비: 11/25가 Gemini라 Claude 주제로 선택 / 키워드 '글티'→'들킴'(그로스 검토) | 2026-11-26 사용자 지시: 앱 설치 릴스를 11/26에 올려 하루씩 밀림",
+   "status": "done",
+   "note": "humanizer 스킬(blader/humanizer 등) 라이선스·한국어 적용 여부 확인. 한국어 번역투 예시는 직접 만든 문장으로 / 2026-11-25 예약 준비: 11/25가 Gemini라 Claude 주제로 선택 / 키워드 '글티'→'들킴'(그로스 검토) | 2026-11-26 사용자 지시: 앱 설치 릴스를 11/26에 올려 하루씩 밀림 | W49 회고: 게시 11.27 도달 2,298 (11.29 수집)",
    "reel": "2026-11-27-humanizer-skill",
    "publish_at": "2026-11-27T18:00:00+09:00"
   },
@@ -114,8 +114,8 @@
    "tool": "Claude",
    "keyword": "이력서",
    "evidence": "adu.aihub 이력서 심사위원단 10.6x(댓글 2,693), reborn.ax 이력서·자소서 저장소 17.4x. 기존 n=13 '이력서 첨삭'을 스킬 앵글로 바꿈",
-   "status": "doing",
-   "note": "개인정보(이력서 업로드) 주의 문구 넣기 | 2026-11-26 사용자 지시: 11/28(토) 게시로 앞당김(11/27 08:47 예약 작업이 다음 todo로 선점)",
+   "status": "done",
+   "note": "개인정보(이력서 업로드) 주의 문구 넣기 | 2026-11-26 사용자 지시: 11/28(토) 게시로 앞당김(11/27 08:47 예약 작업이 다음 todo로 선점) | W49 회고: 게시 11.28 도달 1,756 (11.29 수집)",
    "reel": "2026-11-28-resume-judges",
    "publish_at": "2026-11-28T18:00:00+09:00"
   },
@@ -126,8 +126,8 @@
    "tool": "Claude",
    "keyword": "비서",
    "evidence": "에이전트·AI 직원·비서 주제 평소의 1.12~1.28배(최근 60일 1.23배). reborn.ax 24시간 자비스 25.6x, AI 직원 68명 27.9x",
-   "status": "doing",
-   "note": "Claude 예약 작업(Cowork·Claude Code) 제공 요금제·컴퓨터 켜 둬야 하는 조건을 공식 문서로 확인",
+   "status": "done",
+   "note": "Claude 예약 작업(Cowork·Claude Code) 제공 요금제·컴퓨터 켜 둬야 하는 조건을 공식 문서로 확인 | W49 회고: 게시 11.29 도달 185(18시간, 5초 반전 훅 시험 1편) (11.29 수집)",
    "reel": "2026-11-29-claude-morning-brief",
    "publish_at": "2026-11-29T18:00:00+09:00"
   },
@@ -138,8 +138,8 @@
    "tool": "Gemini",
    "keyword": "공부",
    "evidence": "공부·리서치·NotebookLM 주제 평소의 1.31~1.32배(10~13개 계정). 2026-09-16 구글이 '제미나이 노트북' 새 학습 기능(퀴즈·플래시카드·60초 영상 개요) 발표",
-   "status": "doing",
-   "note": "무료 사용 범위·이름 변경 여부를 구글 공식 블로그·도움말로 확인 / 2026-11-22 예약 제작: Claude 3편 연속(11.20~22)이라 Gemini 주제로 선택. NotebookLM→Gemini Notebook 이름 변경(2026.07.16 구글 발표), 무료(하루 한도) 확인. n=20 광고 주제는 Gemini 대화가 광고에 쓰이지 않고 한국 적용 불명이라 보류",
+   "status": "done",
+   "note": "무료 사용 범위·이름 변경 여부를 구글 공식 블로그·도움말로 확인 / 2026-11-22 예약 제작: Claude 3편 연속(11.20~22)이라 Gemini 주제로 선택. NotebookLM→Gemini Notebook 이름 변경(2026.07.16 구글 발표), 무료(하루 한도) 확인. n=20 광고 주제는 Gemini 대화가 광고에 쓰이지 않고 한국 적용 불명이라 보류 | W49 회고: 게시 11.25 도달 1,184 (11.29 수집)",
    "reel": "2026-11-23-gemini-notebook-study",
    "publish_at": "2026-11-23T18:00:00+09:00"
   },
@@ -152,7 +152,7 @@
    "status": "done",
    "reel": "2026-11-25-install-as-app",
    "publish_at": "2026-11-26T18:00:00+09:00",
-   "note": "2026-11-25 사용자 지시 추가 릴스(evolving.ai 참고, 공식 @ClaudeDevs 영상+러다이트 배경). 11/25 못 올려 11/26 게시"
+   "note": "2026-11-25 사용자 지시 추가 릴스(evolving.ai 참고, 공식 @ClaudeDevs 영상+러다이트 배경). 11/25 못 올려 11/26 게시 | W49 회고: 게시 11.26 도달 393 (11.29 수집)"
   },
   {
    "n": 26,
@@ -187,6 +187,66 @@
    "evidence": "디자인 주제 평소의 1.23배(키워드 DM 글, 14개 계정 중 10곳). lazy_owen 디자인 기준 파일 4.9x(댓글 12,465), trenddalkak 디자인 스킬 12.3x",
    "status": "todo",
    "note": "frontend-design 등 공식·오픈소스 스킬 라이선스 확인 | 2026-11-28 최고 3개 재선정 3순위 → 12/3(목). 근거 보강: 앤트로픽 공식 frontend-design 스킬(보라 그라데이션·Inter 같은 뻔한 AI 디자인을 피하게 함, 가장 많이 설치된 스킬)"
+  },
+  {
+   "n": 33,
+   "slug": "chatgpt-photo-face",
+   "title": "사진 보정할 때마다 얼굴이 바뀐다면, 이 한 줄부터 붙이세요(챗GPT 얼굴 그대로 보정)",
+   "tool": "ChatGPT",
+   "keyword": "보정",
+   "evidence": "W49 벤치마크: prompt_what 얼굴 안 바뀌는 보정 코드 6.5x(키워드 DM) · 11.16 prompt_what 보정 앱 없이 챗GPT 6.4x. Claude 7편 연속 뒤 도구 교대용",
+   "status": "todo",
+   "note": "W49 회고 추가. 12/4(금) 후보 — 금요일은 벤치마크 요일 x 최저(0.68)라 가벼운 주제. n=8 profile-photo와 합칠 수 있음. 사진은 직접 찍은/무료 스톡만, 실존 인물 사진 금지"
+  },
+  {
+   "n": 34,
+   "slug": "free-ai-unlocked",
+   "title": "유료 AI가 0원에 풀렸어요 — 지금 무료로 쓰는 유료급 AI 5개",
+   "tool": "Gemini·ChatGPT·기타",
+   "keyword": "공짜",
+   "evidence": "W49 벤치마크: prompt_what 'EBS가 유료 AI 5종 무료로' 17.3x · ai.trend.kr '자비스, 이제 공짜로 내 노트북에' 9.4x · gpt_haterz 오픈소스 캡컷 · 11.18 재선정 오픈소스/유료 대체 앵글 강함(⑨)",
+   "status": "todo",
+   "note": "W49 회고 추가. 12/5(토) 후보. 제작 때 무료 조건(기간·대상)을 공식 페이지 2곳으로 확인, 확인 안 된 항목은 빼기"
+  },
+  {
+   "n": 32,
+   "slug": "claude-code-creator-way",
+   "title": "클로드 코드 만든 사람은 이렇게 써요 — 개발자 본인이 공개한 사용법 3가지",
+   "tool": "Claude",
+   "keyword": "고수",
+   "evidence": "W49 벤치마크 최고 AI 주제: ai.trend.kr '클로드 코드 만든 사람이 직접 이렇게 쓰세요' 40.7x(댓글 8,596) — 내부자(앤트로픽) 앵글(⑨)",
+   "status": "todo",
+   "note": "W49 회고 추가. 12/6(일) 후보(일요일 x 1.54 최고 — 가장 센 주제). 공개 영상·글 원문은 쓰지 않고 우리가 직접 따라 해 본 결과로. 출처 공개 자료만, 본인 사진·영상 사용 금지"
+  },
+  {
+   "n": 31,
+   "slug": "claude-limit-save",
+   "title": "오후에 클로드 한도 끝나는 사람, 이것만 바꾸면 2배 오래 써요",
+   "tool": "Claude",
+   "keyword": "한도",
+   "evidence": "W49 벤치마크: prompt_what '클로드 한도 끝나면 깔아 둘 도구 3가지' 14.2x·5.7x(키워드 토큰) · roy.branding 컨텍스트 낭비 줄이는 팁 3.5x",
+   "status": "todo",
+   "note": "W49 회고 추가. '2배' 같은 숫자는 실제로 재 보고 맞는 숫자만"
+  },
+  {
+   "n": 35,
+   "slug": "claude-wifi-doctor",
+   "title": "와이파이 느릴 때 공유기 끄지 말고, 클로드한테 원인부터 찾게 하세요",
+   "tool": "Claude",
+   "keyword": "진단",
+   "evidence": "W49 벤치마크: lazy_owen 같은 주제 댓글 1,572 · joshproductletter 5.4x",
+   "status": "todo",
+   "note": "W49 회고 추가. Claude Code/Cowork 명령 실행이 필요한 기능이라 대상 요금제 명시"
+  },
+  {
+   "n": 36,
+   "slug": "claude-kstock-skills",
+   "title": "국장 하는 사람이 깔아야 할 클로드 스킬 3가지(공시·수급·실적)",
+   "tool": "Claude",
+   "keyword": "국장",
+   "evidence": "W49 벤치마크: pickit_ 주식 스킬 3가지 11.0x·한국 주식 스킬 4.8x(2주 연속 상위)",
+   "status": "todo",
+   "note": "W49 회고 추가. 11.16 우리 주식 릴스(미국 버핏·펠로시)는 도달 199 — 이번엔 한국 주식·스킬 3개 목록으로. 투자 권유 금지"
   },
   {
    "n": 1,
