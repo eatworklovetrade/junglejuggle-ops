@@ -26,8 +26,8 @@ subprocess.run(['ffmpeg','-nostdin','-y','-loglevel','error']+ins+['-filter_comp
 A=(f"[1:a]aresample=48000,aformat=channel_layouts=mono,highpass=f=80,acompressor=threshold=0.2:ratio=2.2:attack=8:release=160,aformat=channel_layouts=stereo,adelay={int(SW*1000)}|{int(SW*1000)},apad=whole_dur={D},asplit=2[nar][key];"
 f"[2:a]atrim=start=20,asetpts=PTS-STARTPTS,atrim=0:{D-SW},aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-26:TP=-2:LRA=7,aresample=48000,afade=t=in:d=0.15,afade=t=out:st={D-SW-1.5}:d=1.5,adelay={int(SW*1000)}|{int(SW*1000)}[b0a];"
 "[b0a][key]sidechaincompress=threshold=0.05:ratio=2:attack=20:release=300[bgm];"
-f"[4:a]atrim=start=6.5,asetpts=PTS-STARTPTS,atrim=0:{SW},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-18:TP=-2:LRA=7,aresample=48000,afade=t=in:d=0.05,afade=t=out:st={SW-0.06}:d=0.06[hk];"
+f"[4:a]atrim=start=0.5,asetpts=PTS-STARTPTS,atrim=0:{SW},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-18:TP=-2:LRA=7,aresample=48000,afade=t=in:d=0.05,afade=t=out:st={SW-0.06}:d=0.06[hk];"
 "[3:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.3[sfx];"
 f"[nar][bgm][sfx][hk]amix=inputs=4:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,apad,atrim=0:{D}[a]")
-subprocess.run(['ffmpeg','-nostdin','-y','-loglevel','error','-i','vtmp.mp4','-i','v_fit.wav','-i','/home/claude/work/g23/bgmPop.wav','-i','sfx.wav','-i','night.wav','-filter_complex',A,'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-t',str(D),'-movflags','+faststart',sys.argv[1] if len(sys.argv)>1 else 'at_final.mp4'],check=True)
+subprocess.run(['ffmpeg','-nostdin','-y','-loglevel','error','-i','vtmp.mp4','-i','v_fit.wav','-i','/home/claude/work/g23/bgmPop.wav','-i','sfx.wav','-i','lud/storm.wav','-filter_complex',A,'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-t',str(D),'-movflags','+faststart',sys.argv[1] if len(sys.argv)>1 else 'at_final.mp4'],check=True)
 print('ok')

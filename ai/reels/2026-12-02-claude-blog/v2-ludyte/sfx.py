@@ -39,7 +39,7 @@ def riser(d=0.75):
         f = rfft(w[j:j+seg_]); fr = np.fft.rfftfreq(len(w[j:j+seg_]), 1 / SR); c = 600 + 7000 * (j / n) ** 2
         f[(fr < c * 0.5) | (fr > c * 1.8)] = 0; out[j:j+seg_] = irfft(f, len(w[j:j+seg_]))
     return out * (t / d) ** 2 * 2.2
-add(4.25, riser(0.75), .6); add(5.0, boom(), 1.0)
+add(4.3, riser(0.7), .55); add(5.0, boom(), 1.0)
 for s_ in [9.89, 14.69, 17.35, 20.7, 23.29, 25.66, 28.39, 30.5, 34.23, 35.96]: add(s_ - 0.12, swish(), .42)
 for a in (9.95, 10.55, 11.2, 12.0): add(a, pop(), .45)
 add(13.16, thump(), .9)
