@@ -1,257 +1,41 @@
 {
- "generated_at": "2026-11-16T02:49:17.024387+09:00",
+ "generated_at": "2026-11-30T02:52:22.595401+09:00",
  "accounts": {
   "gpt_haterz": {
-   "followers": 28206,
-   "media_count": 59,
+   "followers": 28894,
+   "media_count": 83,
    "n": 50,
-   "span_days": 67,
-   "per_week_all": 5.2,
-   "per_week_last28d": 6.0,
-   "reels_share": 0.82,
+   "span_days": 47,
+   "per_week_all": 7.4,
+   "per_week_last28d": 8.5,
+   "reels_share": 0.94,
    "rows": [
-    {
-     "t": "2026-09-08 12:39",
-     "dow": 1,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 1159,
-     "comments": 369,
-     "x": 0.78
-    },
-    {
-     "t": "2026-09-08 19:44",
-     "dow": 1,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 708,
-     "comments": 220,
-     "x": 0.48
-    },
-    {
-     "t": "2026-09-09 17:24",
-     "dow": 2,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 1524,
-     "comments": 464,
-     "x": 1.03
-    },
-    {
-     "t": "2026-09-10 11:43",
-     "dow": 3,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 3061,
-     "comments": 937,
-     "x": 2.07
-    },
-    {
-     "t": "2026-09-11 14:13",
-     "dow": 4,
-     "hour": 14,
-     "type": "FEED",
-     "eng": 819,
-     "comments": 253,
-     "x": 0.55
-    },
-    {
-     "t": "2026-09-12 19:39",
-     "dow": 5,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 12047,
-     "comments": 3879,
-     "x": 8.14
-    },
-    {
-     "t": "2026-09-13 12:44",
-     "dow": 6,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 2460,
-     "comments": 795,
-     "x": 1.66
-    },
-    {
-     "t": "2026-09-14 18:56",
-     "dow": 0,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 5895,
-     "comments": 1835,
-     "x": 3.98
-    },
-    {
-     "t": "2026-09-14 22:00",
-     "dow": 0,
-     "hour": 22,
-     "type": "FEED",
-     "eng": 35754,
-     "comments": 11551,
-     "x": 24.17
-    },
-    {
-     "t": "2026-09-15 18:26",
-     "dow": 1,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 20550,
-     "comments": 6417,
-     "x": 13.89
-    },
-    {
-     "t": "2026-09-16 17:51",
-     "dow": 2,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 836,
-     "comments": 269,
-     "x": 0.57
-    },
-    {
-     "t": "2026-09-17 17:51",
-     "dow": 3,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 24467,
-     "comments": 7820,
-     "x": 16.54
-    },
-    {
-     "t": "2026-09-19 15:51",
-     "dow": 5,
-     "hour": 15,
-     "type": "REELS",
-     "eng": 4037,
-     "comments": 1248,
-     "x": 2.73
-    },
-    {
-     "t": "2026-09-21 12:27",
-     "dow": 0,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 17981,
-     "comments": 5724,
-     "x": 12.15
-    },
-    {
-     "t": "2026-09-21 16:44",
-     "dow": 0,
-     "hour": 16,
-     "type": "FEED",
-     "eng": 5906,
-     "comments": 1901,
-     "x": 3.99
-    },
-    {
-     "t": "2026-09-22 16:27",
-     "dow": 1,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 840,
-     "comments": 264,
-     "x": 0.57
-    },
-    {
-     "t": "2026-09-22 18:00",
-     "dow": 1,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 3514,
-     "comments": 1127,
-     "x": 2.38
-    },
-    {
-     "t": "2026-09-23 21:11",
-     "dow": 2,
-     "hour": 21,
-     "type": "FEED",
-     "eng": 7820,
-     "comments": 2465,
-     "x": 5.29
-    },
-    {
-     "t": "2026-09-25 17:54",
-     "dow": 4,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 22112,
-     "comments": 7044,
-     "x": 14.95
-    },
-    {
-     "t": "2026-09-27 18:04",
-     "dow": 6,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 24529,
-     "comments": 7889,
-     "x": 16.58
-    },
-    {
-     "t": "2026-09-30 15:09",
-     "dow": 2,
-     "hour": 15,
-     "type": "REELS",
-     "eng": 15091,
-     "comments": 4852,
-     "x": 10.2
-    },
-    {
-     "t": "2026-10-03 16:04",
-     "dow": 5,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 184,
-     "comments": 58,
-     "x": 0.12
-    },
-    {
-     "t": "2026-10-06 14:46",
-     "dow": 1,
-     "hour": 14,
-     "type": "REELS",
-     "eng": 1356,
-     "comments": 418,
-     "x": 0.92
-    },
-    {
-     "t": "2026-10-08 19:55",
-     "dow": 3,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 14781,
-     "comments": 4466,
-     "x": 9.99
-    },
     {
      "t": "2026-10-13 16:07",
      "dow": 1,
      "hour": 16,
      "type": "REELS",
-     "eng": 18012,
-     "comments": 5457,
-     "x": 12.17
+     "eng": 18162,
+     "comments": 5497,
+     "x": 111.42
     },
     {
      "t": "2026-10-18 17:00",
      "dow": 6,
      "hour": 17,
      "type": "REELS",
-     "eng": 728,
-     "comments": 226,
-     "x": 0.49
+     "eng": 733,
+     "comments": 228,
+     "x": 4.5
     },
     {
      "t": "2026-10-19 17:11",
      "dow": 0,
      "hour": 17,
      "type": "REELS",
-     "eng": 7106,
-     "comments": 2255,
-     "x": 4.8
+     "eng": 7450,
+     "comments": 2367,
+     "x": 45.71
     },
     {
      "t": "2026-10-20 16:34",
@@ -260,16 +44,16 @@
      "type": "FEED",
      "eng": 583,
      "comments": 169,
-     "x": 0.39
+     "x": 3.58
     },
     {
      "t": "2026-10-20 19:37",
      "dow": 1,
      "hour": 19,
      "type": "REELS",
-     "eng": 304,
+     "eng": 303,
      "comments": 94,
-     "x": 0.21
+     "x": 1.86
     },
     {
      "t": "2026-10-23 16:45",
@@ -278,25 +62,25 @@
      "type": "REELS",
      "eng": 115,
      "comments": 30,
-     "x": 0.08
+     "x": 0.71
     },
     {
      "t": "2026-10-24 21:54",
      "dow": 5,
      "hour": 21,
      "type": "REELS",
-     "eng": 1435,
-     "comments": 438,
-     "x": 0.97
+     "eng": 1440,
+     "comments": 440,
+     "x": 8.83
     },
     {
      "t": "2026-10-26 19:55",
      "dow": 0,
      "hour": 19,
      "type": "REELS",
-     "eng": 98,
-     "comments": 26,
-     "x": 0.07
+     "eng": 117,
+     "comments": 32,
+     "x": 0.72
     },
     {
      "t": "2026-10-26 23:57",
@@ -305,25 +89,25 @@
      "type": "REELS",
      "eng": 98,
      "comments": 30,
-     "x": 0.07
+     "x": 0.6
     },
     {
      "t": "2026-10-27 18:45",
      "dow": 1,
      "hour": 18,
      "type": "REELS",
-     "eng": 415,
-     "comments": 126,
-     "x": 0.28
+     "eng": 450,
+     "comments": 138,
+     "x": 2.76
     },
     {
      "t": "2026-10-28 20:05",
      "dow": 2,
      "hour": 20,
      "type": "REELS",
-     "eng": 2779,
-     "comments": 814,
-     "x": 1.88
+     "eng": 2808,
+     "comments": 824,
+     "x": 17.23
     },
     {
      "t": "2026-10-29 20:10",
@@ -332,7 +116,7 @@
      "type": "REELS",
      "eng": 63,
      "comments": 18,
-     "x": 0.04
+     "x": 0.39
     },
     {
      "t": "2026-10-30 18:03",
@@ -341,152 +125,368 @@
      "type": "REELS",
      "eng": 301,
      "comments": 96,
-     "x": 0.2
+     "x": 1.85
     },
     {
      "t": "2026-10-31 12:00",
      "dow": 5,
      "hour": 12,
      "type": "REELS",
-     "eng": 1005,
-     "comments": 313,
-     "x": 0.68
+     "eng": 1028,
+     "comments": 321,
+     "x": 6.31
     },
     {
      "t": "2026-10-31 18:07",
      "dow": 5,
      "hour": 18,
      "type": "REELS",
-     "eng": 16174,
-     "comments": 5158,
-     "x": 10.93
+     "eng": 17582,
+     "comments": 5603,
+     "x": 107.87
     },
     {
      "t": "2026-11-01 16:27",
      "dow": 6,
      "hour": 16,
      "type": "REELS",
-     "eng": 178,
-     "comments": 52,
-     "x": 0.12
+     "eng": 184,
+     "comments": 54,
+     "x": 1.13
     },
     {
      "t": "2026-11-02 12:02",
      "dow": 0,
      "hour": 12,
      "type": "REELS",
-     "eng": 3160,
-     "comments": 1008,
-     "x": 2.14
+     "eng": 3244,
+     "comments": 1036,
+     "x": 19.9
     },
     {
      "t": "2026-11-03 09:23",
      "dow": 1,
      "hour": 9,
      "type": "FEED",
-     "eng": 248,
+     "eng": 249,
      "comments": 74,
-     "x": 0.17
+     "x": 1.53
     },
     {
      "t": "2026-11-03 20:04",
      "dow": 1,
      "hour": 20,
      "type": "REELS",
-     "eng": 88,
-     "comments": 26,
-     "x": 0.06
+     "eng": 108,
+     "comments": 32,
+     "x": 0.66
     },
     {
      "t": "2026-11-04 10:40",
      "dow": 2,
      "hour": 10,
      "type": "REELS",
-     "eng": 8432,
-     "comments": 2662,
-     "x": 5.7
+     "eng": 8746,
+     "comments": 2764,
+     "x": 53.66
     },
     {
      "t": "2026-11-05 08:20",
      "dow": 3,
      "hour": 8,
      "type": "REELS",
-     "eng": 1785,
-     "comments": 571,
-     "x": 1.21
+     "eng": 1861,
+     "comments": 595,
+     "x": 11.42
     },
     {
      "t": "2026-11-11 13:17",
      "dow": 2,
      "hour": 13,
      "type": "REELS",
-     "eng": 916,
-     "comments": 288,
-     "x": 0.62
+     "eng": 1047,
+     "comments": 330,
+     "x": 6.42
     },
     {
      "t": "2026-11-12 22:59",
      "dow": 3,
      "hour": 22,
      "type": "REELS",
-     "eng": 42,
-     "comments": 12,
-     "x": 0.03
+     "eng": 75,
+     "comments": 22,
+     "x": 0.46
     },
     {
      "t": "2026-11-13 23:35",
      "dow": 4,
      "hour": 23,
      "type": "REELS",
-     "eng": 2527,
-     "comments": 782,
-     "x": 1.71
-    },
-    {
-     "t": "2026-11-14 10:58",
-     "dow": 5,
-     "hour": 10,
-     "type": "REELS",
-     "eng": 107,
-     "comments": 32,
-     "x": 0.07
+     "eng": 3519,
+     "comments": 1089,
+     "x": 21.59
     },
     {
      "t": "2026-11-14 18:30",
      "dow": 5,
      "hour": 18,
      "type": "REELS",
-     "eng": 232,
-     "comments": 72,
+     "eng": 329,
+     "comments": 102,
+     "x": 2.02
+    },
+    {
+     "t": "2026-11-16 19:55",
+     "dow": 0,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 991,
+     "comments": 306,
+     "x": 6.08
+    },
+    {
+     "t": "2026-11-17 14:01",
+     "dow": 1,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 349,
+     "comments": 102,
+     "x": 2.14
+    },
+    {
+     "t": "2026-11-17 21:28",
+     "dow": 1,
+     "hour": 21,
+     "type": "REELS",
+     "eng": 70,
+     "comments": 18,
+     "x": 0.43
+    },
+    {
+     "t": "2026-11-18 11:43",
+     "dow": 2,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 45,
+     "comments": 12,
+     "x": 0.28
+    },
+    {
+     "t": "2026-11-18 17:20",
+     "dow": 2,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 1122,
+     "comments": 343,
+     "x": 6.88
+    },
+    {
+     "t": "2026-11-19 12:27",
+     "dow": 3,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 0,
+     "comments": 0,
+     "x": 0.0
+    },
+    {
+     "t": "2026-11-19 18:38",
+     "dow": 3,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 50,
+     "comments": 12,
+     "x": 0.31
+    },
+    {
+     "t": "2026-11-20 19:23",
+     "dow": 4,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 142,
+     "comments": 44,
+     "x": 0.87
+    },
+    {
+     "t": "2026-11-21 02:51",
+     "dow": 5,
+     "hour": 2,
+     "type": "REELS",
+     "eng": 51,
+     "comments": 14,
+     "x": 0.31
+    },
+    {
+     "t": "2026-11-22 22:20",
+     "dow": 6,
+     "hour": 22,
+     "type": "REELS",
+     "eng": 1686,
+     "comments": 537,
+     "x": 10.34
+    },
+    {
+     "t": "2026-11-23 08:30",
+     "dow": 0,
+     "hour": 8,
+     "type": "REELS",
+     "eng": 12,
+     "comments": 2,
+     "x": 0.07
+    },
+    {
+     "t": "2026-11-23 16:00",
+     "dow": 0,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 25,
+     "comments": 6,
+     "x": 0.15
+    },
+    {
+     "t": "2026-11-25 16:50",
+     "dow": 2,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 28,
+     "comments": 6,
+     "x": 0.17
+    },
+    {
+     "t": "2026-11-25 18:02",
+     "dow": 2,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 40,
+     "comments": 10,
+     "x": 0.25
+    },
+    {
+     "t": "2026-11-25 19:32",
+     "dow": 2,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 59,
+     "comments": 16,
+     "x": 0.36
+    },
+    {
+     "t": "2026-11-26 08:37",
+     "dow": 3,
+     "hour": 8,
+     "type": "REELS",
+     "eng": 75,
+     "comments": 22,
+     "x": 0.46
+    },
+    {
+     "t": "2026-11-26 14:48",
+     "dow": 3,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 31,
+     "comments": 8,
+     "x": 0.19
+    },
+    {
+     "t": "2026-11-26 17:54",
+     "dow": 3,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 10,
+     "comments": 2,
+     "x": 0.06
+    },
+    {
+     "t": "2026-11-27 07:04",
+     "dow": 4,
+     "hour": 7,
+     "type": "REELS",
+     "eng": 9,
+     "comments": 2,
+     "x": 0.06
+    },
+    {
+     "t": "2026-11-27 09:03",
+     "dow": 4,
+     "hour": 9,
+     "type": "REELS",
+     "eng": 48,
+     "comments": 10,
+     "x": 0.29
+    },
+    {
+     "t": "2026-11-27 11:04",
+     "dow": 4,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 12,
+     "comments": 2,
+     "x": 0.07
+    },
+    {
+     "t": "2026-11-27 21:18",
+     "dow": 4,
+     "hour": 21,
+     "type": "REELS",
+     "eng": 26,
+     "comments": 8,
      "x": 0.16
+    },
+    {
+     "t": "2026-11-28 04:44",
+     "dow": 5,
+     "hour": 4,
+     "type": "REELS",
+     "eng": 379,
+     "comments": 106,
+     "x": 2.33
+    },
+    {
+     "t": "2026-11-28 13:37",
+     "dow": 5,
+     "hour": 13,
+     "type": "REELS",
+     "eng": 477,
+     "comments": 150,
+     "x": 2.93
+    },
+    {
+     "t": "2026-11-29 18:34",
+     "dow": 6,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 3,
+     "comments": 0,
+     "x": 0.02
     }
    ]
   },
   "grappt_": {
-   "followers": 123567,
-   "media_count": 41,
-   "n": 40,
-   "span_days": 193,
-   "per_week_all": 1.5,
-   "per_week_last28d": 0.8,
-   "reels_share": 0.65,
+   "followers": 128159,
+   "media_count": 42,
+   "n": 41,
+   "span_days": 207,
+   "per_week_all": 1.4,
+   "per_week_last28d": 0.5,
+   "reels_share": 0.66,
    "rows": [
     {
      "t": "2026-05-04 00:06",
      "dow": 0,
      "hour": 0,
      "type": "REELS",
-     "eng": 800,
-     "comments": 235,
-     "x": 0.05
+     "eng": 798,
+     "comments": 234,
+     "x": 0.06
     },
     {
      "t": "2026-05-05 20:21",
      "dow": 1,
      "hour": 20,
      "type": "FEED",
-     "eng": 106,
-     "comments": 18,
+     "eng": 112,
+     "comments": 19,
      "x": 0.01
     },
     {
@@ -494,9 +494,9 @@
      "dow": 4,
      "hour": 20,
      "type": "REELS",
-     "eng": 28643,
-     "comments": 8948,
-     "x": 1.97
+     "eng": 29110,
+     "comments": 9098,
+     "x": 2.28
     },
     {
      "t": "2026-05-12 12:05",
@@ -504,69 +504,69 @@
      "hour": 12,
      "type": "REELS",
      "eng": 5597,
-     "comments": 1290,
-     "x": 0.38
+     "comments": 1291,
+     "x": 0.44
     },
     {
      "t": "2026-05-18 17:40",
      "dow": 0,
      "hour": 17,
      "type": "REELS",
-     "eng": 969,
-     "comments": 323,
-     "x": 0.07
+     "eng": 975,
+     "comments": 325,
+     "x": 0.08
     },
     {
      "t": "2026-05-21 18:05",
      "dow": 3,
      "hour": 18,
      "type": "REELS",
-     "eng": 51983,
-     "comments": 15304,
-     "x": 3.57
+     "eng": 52489,
+     "comments": 15463,
+     "x": 4.12
     },
     {
      "t": "2026-05-25 21:03",
      "dow": 0,
      "hour": 21,
      "type": "REELS",
-     "eng": 34956,
-     "comments": 11652,
-     "x": 2.4
+     "eng": 35184,
+     "comments": 11728,
+     "x": 2.76
     },
     {
      "t": "2026-05-28 17:23",
      "dow": 3,
      "hour": 17,
      "type": "REELS",
-     "eng": 4622,
-     "comments": 1469,
-     "x": 0.32
+     "eng": 4682,
+     "comments": 1489,
+     "x": 0.37
     },
     {
      "t": "2026-06-05 19:15",
      "dow": 4,
      "hour": 19,
      "type": "REELS",
-     "eng": 7362,
-     "comments": 2411,
-     "x": 0.51
+     "eng": 7664,
+     "comments": 2509,
+     "x": 0.6
     },
     {
      "t": "2026-06-09 18:08",
      "dow": 1,
      "hour": 18,
      "type": "REELS",
-     "eng": 1558,
-     "comments": 436,
-     "x": 0.11
+     "eng": 1567,
+     "comments": 438,
+     "x": 0.12
     },
     {
      "t": "2026-06-12 17:24",
      "dow": 4,
      "hour": 17,
      "type": "REELS",
-     "eng": 62,
+     "eng": 63,
      "comments": 6,
      "x": 0.0
     },
@@ -575,345 +575,282 @@
      "dow": 0,
      "hour": 14,
      "type": "FEED",
-     "eng": 22369,
-     "comments": 7116,
-     "x": 1.54
+     "eng": 22372,
+     "comments": 7118,
+     "x": 1.75
     },
     {
      "t": "2026-06-17 12:13",
      "dow": 2,
      "hour": 12,
      "type": "FEED",
-     "eng": 2089,
-     "comments": 669,
-     "x": 0.14
+     "eng": 2101,
+     "comments": 673,
+     "x": 0.16
     },
     {
      "t": "2026-06-19 17:19",
      "dow": 4,
      "hour": 17,
      "type": "REELS",
-     "eng": 5773,
-     "comments": 1778,
-     "x": 0.4
+     "eng": 5815,
+     "comments": 1792,
+     "x": 0.46
     },
     {
      "t": "2026-06-22 17:11",
      "dow": 0,
      "hour": 17,
      "type": "FEED",
-     "eng": 7781,
-     "comments": 2336,
-     "x": 0.53
+     "eng": 7817,
+     "comments": 2348,
+     "x": 0.61
     },
     {
      "t": "2026-06-23 13:41",
      "dow": 1,
      "hour": 13,
      "type": "REELS",
-     "eng": 3245,
-     "comments": 1008,
-     "x": 0.22
+     "eng": 3271,
+     "comments": 1016,
+     "x": 0.26
     },
     {
      "t": "2026-06-25 17:55",
      "dow": 3,
      "hour": 17,
      "type": "FEED",
-     "eng": 36234,
-     "comments": 10739,
-     "x": 2.49
+     "eng": 36542,
+     "comments": 10836,
+     "x": 2.87
     },
     {
      "t": "2026-06-29 17:33",
      "dow": 0,
      "hour": 17,
      "type": "REELS",
-     "eng": 1713,
-     "comments": 527,
-     "x": 0.12
+     "eng": 1726,
+     "comments": 531,
+     "x": 0.14
     },
     {
      "t": "2026-07-06 16:22",
      "dow": 0,
      "hour": 16,
      "type": "FEED",
-     "eng": 16387,
-     "comments": 4127,
-     "x": 1.13
+     "eng": 16521,
+     "comments": 4164,
+     "x": 1.3
     },
     {
      "t": "2026-07-08 20:52",
      "dow": 2,
      "hour": 20,
      "type": "FEED",
-     "eng": 32750,
-     "comments": 10371,
-     "x": 2.25
+     "eng": 32720,
+     "comments": 10362,
+     "x": 2.57
     },
     {
      "t": "2026-07-11 10:52",
      "dow": 5,
      "hour": 10,
      "type": "FEED",
-     "eng": 12741,
-     "comments": 3816,
-     "x": 0.87
+     "eng": 12751,
+     "comments": 3819,
+     "x": 1.0
     },
     {
      "t": "2026-07-14 18:24",
      "dow": 1,
      "hour": 18,
      "type": "REELS",
-     "eng": 5094,
-     "comments": 1590,
-     "x": 0.35
+     "eng": 5190,
+     "comments": 1622,
+     "x": 0.41
     },
     {
      "t": "2026-07-17 19:00",
      "dow": 4,
      "hour": 19,
      "type": "FEED",
-     "eng": 4117,
-     "comments": 1254,
-     "x": 0.28
+     "eng": 4127,
+     "comments": 1257,
+     "x": 0.32
     },
     {
      "t": "2026-07-21 17:51",
      "dow": 1,
      "hour": 17,
      "type": "REELS",
-     "eng": 31117,
-     "comments": 10041,
-     "x": 2.14
+     "eng": 31159,
+     "comments": 10056,
+     "x": 2.44
     },
     {
      "t": "2026-07-25 12:18",
      "dow": 5,
      "hour": 12,
      "type": "REELS",
-     "eng": 251230,
-     "comments": 74843,
-     "x": 17.25
+     "eng": 252115,
+     "comments": 75108,
+     "x": 19.77
     },
     {
      "t": "2026-07-29 17:57",
      "dow": 2,
      "hour": 17,
      "type": "FEED",
-     "eng": 7573,
+     "eng": 7568,
      "comments": 2316,
-     "x": 0.52
+     "x": 0.59
     },
     {
      "t": "2026-08-02 16:16",
      "dow": 6,
      "hour": 16,
      "type": "REELS",
-     "eng": 32189,
-     "comments": 9599,
-     "x": 2.21
+     "eng": 32610,
+     "comments": 9733,
+     "x": 2.56
     },
     {
      "t": "2026-08-06 17:52",
      "dow": 3,
      "hour": 17,
      "type": "FEED",
-     "eng": 16539,
-     "comments": 4695,
-     "x": 1.14
+     "eng": 16548,
+     "comments": 4700,
+     "x": 1.3
     },
     {
      "t": "2026-08-12 20:33",
      "dow": 2,
      "hour": 20,
      "type": "REELS",
-     "eng": 21582,
-     "comments": 6501,
-     "x": 1.48
+     "eng": 21849,
+     "comments": 6568,
+     "x": 1.71
     },
     {
      "t": "2026-08-15 11:41",
      "dow": 5,
      "hour": 11,
      "type": "FEED",
-     "eng": 28349,
-     "comments": 8498,
-     "x": 1.95
+     "eng": 28880,
+     "comments": 8671,
+     "x": 2.26
     },
     {
      "t": "2026-08-21 19:47",
      "dow": 4,
      "hour": 19,
      "type": "REELS",
-     "eng": 102636,
-     "comments": 29064,
-     "x": 7.05
+     "eng": 106349,
+     "comments": 30199,
+     "x": 8.34
     },
     {
      "t": "2026-08-31 18:16",
      "dow": 0,
      "hour": 18,
      "type": "FEED",
-     "eng": 2519,
-     "comments": 746,
-     "x": 0.17
+     "eng": 2535,
+     "comments": 752,
+     "x": 0.2
     },
     {
      "t": "2026-09-15 20:57",
      "dow": 1,
      "hour": 20,
      "type": "FEED",
-     "eng": 5592,
-     "comments": 1763,
-     "x": 0.38
+     "eng": 5724,
+     "comments": 1805,
+     "x": 0.45
     },
     {
      "t": "2026-09-22 20:32",
      "dow": 1,
      "hour": 20,
      "type": "REELS",
-     "eng": 18288,
-     "comments": 5792,
-     "x": 1.26
+     "eng": 19388,
+     "comments": 6139,
+     "x": 1.52
     },
     {
      "t": "2026-10-01 23:15",
      "dow": 3,
      "hour": 23,
      "type": "REELS",
-     "eng": 113923,
-     "comments": 34608,
-     "x": 7.82
+     "eng": 115172,
+     "comments": 35007,
+     "x": 9.03
     },
     {
      "t": "2026-10-07 21:19",
      "dow": 2,
      "hour": 21,
      "type": "REELS",
-     "eng": 21098,
-     "comments": 5422,
-     "x": 1.45
+     "eng": 21604,
+     "comments": 5591,
+     "x": 1.69
     },
     {
      "t": "2026-10-16 17:50",
      "dow": 4,
      "hour": 17,
      "type": "REELS",
-     "eng": 57763,
-     "comments": 16976,
-     "x": 3.97
+     "eng": 62529,
+     "comments": 18435,
+     "x": 4.9
     },
     {
      "t": "2026-10-26 19:09",
      "dow": 0,
      "hour": 19,
      "type": "REELS",
-     "eng": 72157,
-     "comments": 20661,
-     "x": 4.95
+     "eng": 77348,
+     "comments": 22142,
+     "x": 6.07
     },
     {
      "t": "2026-10-30 19:10",
      "dow": 4,
      "hour": 19,
      "type": "REELS",
-     "eng": 1296,
-     "comments": 387,
-     "x": 0.09
+     "eng": 1443,
+     "comments": 433,
+     "x": 0.11
     },
     {
      "t": "2026-11-13 01:39",
      "dow": 4,
      "hour": 1,
      "type": "REELS",
-     "eng": 23119,
-     "comments": 7147,
-     "x": 1.59
+     "eng": 49301,
+     "comments": 15388,
+     "x": 3.87
+    },
+    {
+     "t": "2026-11-27 17:10",
+     "dow": 4,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 612,
+     "comments": 168,
+     "x": 0.05
     }
    ]
   },
   "adu.aihub": {
-   "followers": 118555,
-   "media_count": 61,
+   "followers": 118099,
+   "media_count": 62,
    "n": 50,
-   "span_days": 71,
-   "per_week_all": 4.9,
-   "per_week_last28d": 6.2,
-   "reels_share": 0.84,
+   "span_days": 75,
+   "per_week_all": 4.7,
+   "per_week_last28d": 5.8,
+   "reels_share": 0.82,
    "rows": [
-    {
-     "t": "2026-09-04 12:49",
-     "dow": 4,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 10946,
-     "comments": 3416,
-     "x": 22.48
-    },
-    {
-     "t": "2026-09-06 19:40",
-     "dow": 6,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 1607,
-     "comments": 482,
-     "x": 3.3
-    },
-    {
-     "t": "2026-09-08 12:00",
-     "dow": 1,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 493,
-     "comments": 134,
-     "x": 1.01
-    },
-    {
-     "t": "2026-09-09 18:00",
-     "dow": 2,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 1131,
-     "comments": 358,
-     "x": 2.32
-    },
-    {
-     "t": "2026-09-09 21:09",
-     "dow": 2,
-     "hour": 21,
-     "type": "REELS",
-     "eng": 3995,
-     "comments": 1192,
-     "x": 8.2
-    },
-    {
-     "t": "2026-09-09 21:13",
-     "dow": 2,
-     "hour": 21,
-     "type": "REELS",
-     "eng": 39582,
-     "comments": 10188,
-     "x": 81.28
-    },
-    {
-     "t": "2026-09-10 21:27",
-     "dow": 3,
-     "hour": 21,
-     "type": "REELS",
-     "eng": 26604,
-     "comments": 8228,
-     "x": 54.63
-    },
-    {
-     "t": "2026-09-12 18:34",
-     "dow": 5,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 858,
-     "comments": 251,
-     "x": 1.76
-    },
     {
      "t": "2026-09-12 18:38",
      "dow": 5,
@@ -921,133 +858,133 @@
      "type": "REELS",
      "eng": 20,
      "comments": 4,
-     "x": 0.04
+     "x": 0.05
     },
     {
      "t": "2026-09-13 18:34",
      "dow": 6,
      "hour": 18,
      "type": "REELS",
-     "eng": 749,
+     "eng": 744,
      "comments": 203,
-     "x": 1.54
+     "x": 1.9
     },
     {
      "t": "2026-09-18 20:47",
      "dow": 4,
      "hour": 20,
      "type": "REELS",
-     "eng": 910,
+     "eng": 909,
      "comments": 270,
-     "x": 1.87
+     "x": 2.32
     },
     {
      "t": "2026-09-22 18:10",
      "dow": 1,
      "hour": 18,
      "type": "FEED",
-     "eng": 532,
+     "eng": 531,
      "comments": 143,
-     "x": 1.09
+     "x": 1.36
     },
     {
      "t": "2026-09-24 19:45",
      "dow": 3,
      "hour": 19,
      "type": "FEED",
-     "eng": 4135,
-     "comments": 1255,
-     "x": 8.49
+     "eng": 4140,
+     "comments": 1257,
+     "x": 10.57
     },
     {
      "t": "2026-09-26 21:57",
      "dow": 5,
      "hour": 21,
      "type": "REELS",
-     "eng": 2095,
+     "eng": 2091,
      "comments": 623,
-     "x": 4.3
+     "x": 5.34
     },
     {
      "t": "2026-09-28 19:44",
      "dow": 0,
      "hour": 19,
      "type": "REELS",
-     "eng": 532,
+     "eng": 528,
      "comments": 147,
-     "x": 1.09
+     "x": 1.35
     },
     {
      "t": "2026-09-29 20:22",
      "dow": 1,
      "hour": 20,
      "type": "REELS",
-     "eng": 1465,
+     "eng": 1461,
      "comments": 441,
-     "x": 3.01
+     "x": 3.73
     },
     {
      "t": "2026-09-30 09:48",
      "dow": 2,
      "hour": 9,
      "type": "FEED",
-     "eng": 985,
+     "eng": 983,
      "comments": 277,
-     "x": 2.02
+     "x": 2.51
     },
     {
      "t": "2026-10-03 18:34",
      "dow": 5,
      "hour": 18,
      "type": "REELS",
-     "eng": 197,
+     "eng": 194,
      "comments": 44,
-     "x": 0.4
+     "x": 0.5
     },
     {
      "t": "2026-10-06 18:13",
      "dow": 1,
      "hour": 18,
      "type": "REELS",
-     "eng": 408,
-     "comments": 106,
-     "x": 0.84
+     "eng": 414,
+     "comments": 108,
+     "x": 1.06
     },
     {
      "t": "2026-10-06 19:51",
      "dow": 1,
      "hour": 19,
      "type": "REELS",
-     "eng": 428,
+     "eng": 425,
      "comments": 117,
-     "x": 0.88
+     "x": 1.09
     },
     {
      "t": "2026-10-07 11:45",
      "dow": 2,
      "hour": 11,
      "type": "FEED",
-     "eng": 4224,
-     "comments": 1235,
-     "x": 8.67
+     "eng": 4265,
+     "comments": 1249,
+     "x": 10.89
     },
     {
      "t": "2026-10-10 15:50",
      "dow": 5,
      "hour": 15,
      "type": "REELS",
-     "eng": 615,
+     "eng": 613,
      "comments": 172,
-     "x": 1.26
+     "x": 1.57
     },
     {
      "t": "2026-10-12 19:56",
      "dow": 0,
      "hour": 19,
      "type": "REELS",
-     "eng": 1981,
-     "comments": 576,
-     "x": 4.07
+     "eng": 1998,
+     "comments": 583,
+     "x": 5.1
     },
     {
      "t": "2026-10-15 18:10",
@@ -1056,52 +993,52 @@
      "type": "REELS",
      "eng": 78,
      "comments": 14,
-     "x": 0.16
+     "x": 0.2
     },
     {
      "t": "2026-10-17 14:35",
      "dow": 5,
      "hour": 14,
      "type": "FEED",
-     "eng": 16850,
-     "comments": 5228,
-     "x": 34.6
+     "eng": 17130,
+     "comments": 5317,
+     "x": 43.75
     },
     {
      "t": "2026-10-20 20:58",
      "dow": 1,
      "hour": 20,
      "type": "REELS",
-     "eng": 481,
-     "comments": 129,
-     "x": 0.99
+     "eng": 482,
+     "comments": 131,
+     "x": 1.23
     },
     {
      "t": "2026-10-21 18:10",
      "dow": 2,
      "hour": 18,
      "type": "REELS",
-     "eng": 8300,
-     "comments": 2683,
-     "x": 17.04
+     "eng": 8373,
+     "comments": 2707,
+     "x": 21.39
     },
     {
      "t": "2026-10-22 13:47",
      "dow": 3,
      "hour": 13,
      "type": "REELS",
-     "eng": 174,
+     "eng": 172,
      "comments": 41,
-     "x": 0.36
+     "x": 0.44
     },
     {
      "t": "2026-10-22 14:34",
      "dow": 3,
      "hour": 14,
      "type": "FEED",
-     "eng": 830,
-     "comments": 231,
-     "x": 1.7
+     "eng": 850,
+     "comments": 238,
+     "x": 2.17
     },
     {
      "t": "2026-10-23 12:13",
@@ -1110,25 +1047,25 @@
      "type": "REELS",
      "eng": 111,
      "comments": 33,
-     "x": 0.23
+     "x": 0.28
     },
     {
      "t": "2026-10-26 17:59",
      "dow": 0,
      "hour": 17,
      "type": "REELS",
-     "eng": 267,
+     "eng": 264,
      "comments": 68,
-     "x": 0.55
+     "x": 0.67
     },
     {
      "t": "2026-10-27 20:02",
      "dow": 1,
      "hour": 20,
      "type": "REELS",
-     "eng": 128,
+     "eng": 126,
      "comments": 23,
-     "x": 0.26
+     "x": 0.32
     },
     {
      "t": "2026-10-27 20:04",
@@ -1144,9 +1081,9 @@
      "dow": 4,
      "hour": 20,
      "type": "REELS",
-     "eng": 260,
-     "comments": 55,
-     "x": 0.53
+     "eng": 265,
+     "comments": 57,
+     "x": 0.68
     },
     {
      "t": "2026-10-31 10:39",
@@ -1162,18 +1099,18 @@
      "dow": 3,
      "hour": 17,
      "type": "FEED",
-     "eng": 264,
-     "comments": 54,
-     "x": 0.54
+     "eng": 282,
+     "comments": 57,
+     "x": 0.72
     },
     {
      "t": "2026-11-06 08:33",
      "dow": 4,
      "hour": 8,
      "type": "REELS",
-     "eng": 473,
-     "comments": 126,
-     "x": 0.97
+     "eng": 500,
+     "comments": 134,
+     "x": 1.28
     },
     {
      "t": "2026-11-06 17:35",
@@ -1182,16 +1119,7 @@
      "type": "REELS",
      "eng": 31,
      "comments": 10,
-     "x": 0.06
-    },
-    {
-     "t": "2026-11-06 17:37",
-     "dow": 4,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 9,
-     "comments": 2,
-     "x": 0.02
+     "x": 0.08
     },
     {
      "t": "2026-11-06 17:40",
@@ -1200,16 +1128,16 @@
      "type": "REELS",
      "eng": 27,
      "comments": 8,
-     "x": 0.06
+     "x": 0.07
     },
     {
      "t": "2026-11-08 13:28",
      "dow": 6,
      "hour": 13,
      "type": "REELS",
-     "eng": 1703,
-     "comments": 442,
-     "x": 3.5
+     "eng": 2026,
+     "comments": 533,
+     "x": 5.17
     },
     {
      "t": "2026-11-08 13:30",
@@ -1218,821 +1146,659 @@
      "type": "REELS",
      "eng": 41,
      "comments": 8,
-     "x": 0.08
+     "x": 0.1
     },
     {
      "t": "2026-11-10 17:47",
      "dow": 1,
      "hour": 17,
      "type": "REELS",
-     "eng": 190,
-     "comments": 36,
-     "x": 0.39
+     "eng": 195,
+     "comments": 38,
+     "x": 0.5
     },
     {
      "t": "2026-11-11 13:10",
      "dow": 2,
      "hour": 13,
      "type": "REELS",
-     "eng": 9492,
-     "comments": 2060,
-     "x": 19.49
+     "eng": 9665,
+     "comments": 2036,
+     "x": 24.69
     },
     {
      "t": "2026-11-11 13:45",
      "dow": 2,
      "hour": 13,
      "type": "REELS",
-     "eng": 471,
-     "comments": 113,
-     "x": 0.97
+     "eng": 514,
+     "comments": 126,
+     "x": 1.31
     },
     {
      "t": "2026-11-11 18:15",
      "dow": 2,
      "hour": 18,
      "type": "REELS",
-     "eng": 353,
-     "comments": 73,
-     "x": 0.72
+     "eng": 363,
+     "comments": 76,
+     "x": 0.93
     },
     {
      "t": "2026-11-13 07:40",
      "dow": 4,
      "hour": 7,
      "type": "REELS",
-     "eng": 80,
-     "comments": 11,
-     "x": 0.16
+     "eng": 94,
+     "comments": 15,
+     "x": 0.24
     },
     {
      "t": "2026-11-15 11:01",
      "dow": 6,
      "hour": 11,
      "type": "REELS",
-     "eng": 271,
-     "comments": 36,
-     "x": 0.56
-    },
-    {
-     "t": "2026-11-15 11:28",
-     "dow": 6,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 0,
-     "comments": 0,
-     "x": 0.0
+     "eng": 369,
+     "comments": 51,
+     "x": 0.94
     },
     {
      "t": "2026-11-15 12:46",
      "dow": 6,
      "hour": 12,
      "type": "FEED",
-     "eng": 903,
-     "comments": 198,
-     "x": 1.85
+     "eng": 1716,
+     "comments": 392,
+     "x": 4.38
+    },
+    {
+     "t": "2026-11-16 18:07",
+     "dow": 0,
+     "hour": 18,
+     "type": "FEED",
+     "eng": 1313,
+     "comments": 392,
+     "x": 3.35
+    },
+    {
+     "t": "2026-11-17 12:00",
+     "dow": 1,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 1422,
+     "comments": 454,
+     "x": 3.63
+    },
+    {
+     "t": "2026-11-17 18:00",
+     "dow": 1,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 539,
+     "comments": 159,
+     "x": 1.38
+    },
+    {
+     "t": "2026-11-19 19:16",
+     "dow": 3,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 156,
+     "comments": 32,
+     "x": 0.4
+    },
+    {
+     "t": "2026-11-20 18:20",
+     "dow": 4,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 97,
+     "comments": 23,
+     "x": 0.25
+    },
+    {
+     "t": "2026-11-21 20:59",
+     "dow": 5,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 103,
+     "comments": 24,
+     "x": 0.26
+    },
+    {
+     "t": "2026-11-23 12:27",
+     "dow": 0,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 47,
+     "comments": 0,
+     "x": 0.12
+    },
+    {
+     "t": "2026-11-23 18:16",
+     "dow": 0,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 59,
+     "comments": 12,
+     "x": 0.15
+    },
+    {
+     "t": "2026-11-26 12:05",
+     "dow": 3,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 207,
+     "comments": 57,
+     "x": 0.53
+    },
+    {
+     "t": "2026-11-27 18:06",
+     "dow": 4,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 60,
+     "comments": 12,
+     "x": 0.15
     }
    ]
   },
   "ai.trend.kr": {
-   "followers": 272719,
-   "media_count": 934,
+   "followers": 289057,
+   "media_count": 981,
    "n": 50,
-   "span_days": 15,
-   "per_week_all": 23.3,
+   "span_days": 14,
+   "per_week_all": 25.0,
    "per_week_last28d": 12.5,
-   "reels_share": 0.22,
+   "reels_share": 0.38,
    "rows": [
-    {
-     "t": "2026-10-31 16:56",
-     "dow": 5,
-     "hour": 16,
-     "type": "FEED",
-     "eng": 9,
-     "comments": 3,
-     "x": 0.01
-    },
-    {
-     "t": "2026-10-31 18:50",
-     "dow": 5,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 859,
-     "comments": 170,
-     "x": 1.03
-    },
-    {
-     "t": "2026-11-01 10:01",
-     "dow": 6,
-     "hour": 10,
-     "type": "FEED",
-     "eng": 3785,
-     "comments": 471,
-     "x": 4.55
-    },
-    {
-     "t": "2026-11-02 10:04",
-     "dow": 0,
-     "hour": 10,
-     "type": "FEED",
-     "eng": 403,
-     "comments": 91,
-     "x": 0.48
-    },
-    {
-     "t": "2026-11-02 17:37",
-     "dow": 0,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 9,
-     "comments": 3,
-     "x": 0.01
-    },
-    {
-     "t": "2026-11-02 20:57",
-     "dow": 0,
-     "hour": 20,
-     "type": "FEED",
-     "eng": 724,
-     "comments": 148,
-     "x": 0.87
-    },
-    {
-     "t": "2026-11-03 10:00",
-     "dow": 1,
-     "hour": 10,
-     "type": "REELS",
-     "eng": 1357,
-     "comments": 278,
-     "x": 1.63
-    },
-    {
-     "t": "2026-11-03 16:56",
-     "dow": 1,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 36,
-     "comments": 12,
-     "x": 0.04
-    },
-    {
-     "t": "2026-11-03 21:01",
-     "dow": 1,
-     "hour": 21,
-     "type": "FEED",
-     "eng": 484,
-     "comments": 80,
-     "x": 0.58
-    },
-    {
-     "t": "2026-11-04 12:09",
-     "dow": 2,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 2214,
-     "comments": 444,
-     "x": 2.66
-    },
-    {
-     "t": "2026-11-04 16:59",
-     "dow": 2,
-     "hour": 16,
-     "type": "FEED",
-     "eng": 703,
-     "comments": 155,
-     "x": 0.84
-    },
-    {
-     "t": "2026-11-04 22:40",
-     "dow": 2,
-     "hour": 22,
-     "type": "REELS",
-     "eng": 15988,
-     "comments": 179,
-     "x": 19.22
-    },
-    {
-     "t": "2026-11-05 09:53",
-     "dow": 3,
-     "hour": 9,
-     "type": "FEED",
-     "eng": 4364,
-     "comments": 1280,
-     "x": 5.25
-    },
-    {
-     "t": "2026-11-05 17:21",
-     "dow": 3,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 6222,
-     "comments": 1582,
-     "x": 7.48
-    },
-    {
-     "t": "2026-11-05 19:54",
-     "dow": 3,
-     "hour": 19,
-     "type": "FEED",
-     "eng": 441,
-     "comments": 68,
-     "x": 0.53
-    },
-    {
-     "t": "2026-11-06 10:17",
-     "dow": 4,
-     "hour": 10,
-     "type": "FEED",
-     "eng": 5912,
-     "comments": 1537,
-     "x": 7.11
-    },
-    {
-     "t": "2026-11-06 16:58",
-     "dow": 4,
-     "hour": 16,
-     "type": "FEED",
-     "eng": 1948,
-     "comments": 554,
-     "x": 2.34
-    },
-    {
-     "t": "2026-11-07 10:23",
-     "dow": 5,
-     "hour": 10,
-     "type": "FEED",
-     "eng": 3666,
-     "comments": 1082,
-     "x": 4.41
-    },
-    {
-     "t": "2026-11-07 17:04",
-     "dow": 5,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 1417,
-     "comments": 133,
-     "x": 1.7
-    },
-    {
-     "t": "2026-11-08 09:53",
-     "dow": 6,
-     "hour": 9,
-     "type": "REELS",
-     "eng": 2999,
-     "comments": 865,
-     "x": 3.6
-    },
-    {
-     "t": "2026-11-08 17:42",
-     "dow": 6,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 7019,
-     "comments": 2027,
-     "x": 8.44
-    },
-    {
-     "t": "2026-11-08 20:11",
-     "dow": 6,
-     "hour": 20,
-     "type": "FEED",
-     "eng": 519,
-     "comments": 173,
-     "x": 0.62
-    },
-    {
-     "t": "2026-11-09 09:46",
-     "dow": 0,
-     "hour": 9,
-     "type": "FEED",
-     "eng": 4185,
-     "comments": 1194,
-     "x": 5.03
-    },
-    {
-     "t": "2026-11-09 18:51",
-     "dow": 0,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 181,
-     "comments": 34,
-     "x": 0.22
-    },
-    {
-     "t": "2026-11-09 20:45",
-     "dow": 0,
-     "hour": 20,
-     "type": "FEED",
-     "eng": 5914,
-     "comments": 1568,
-     "x": 7.11
-    },
-    {
-     "t": "2026-11-10 10:10",
-     "dow": 1,
-     "hour": 10,
-     "type": "FEED",
-     "eng": 2425,
-     "comments": 366,
-     "x": 2.91
-    },
-    {
-     "t": "2026-11-10 11:59",
-     "dow": 1,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 722,
-     "comments": 194,
-     "x": 0.87
-    },
-    {
-     "t": "2026-11-10 17:20",
-     "dow": 1,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 2222,
-     "comments": 258,
-     "x": 2.67
-    },
-    {
-     "t": "2026-11-10 19:54",
-     "dow": 1,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 2954,
-     "comments": 350,
-     "x": 3.55
-    },
-    {
-     "t": "2026-11-10 20:55",
-     "dow": 1,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 111,
-     "comments": 37,
-     "x": 0.13
-    },
-    {
-     "t": "2026-11-11 10:04",
-     "dow": 2,
-     "hour": 10,
-     "type": "FEED",
-     "eng": 3017,
-     "comments": 706,
-     "x": 3.63
-    },
-    {
-     "t": "2026-11-11 12:03",
-     "dow": 2,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 1711,
-     "comments": 467,
-     "x": 2.06
-    },
-    {
-     "t": "2026-11-11 16:44",
-     "dow": 2,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 246,
-     "comments": 82,
-     "x": 0.3
-    },
-    {
-     "t": "2026-11-11 20:00",
-     "dow": 2,
-     "hour": 20,
-     "type": "FEED",
-     "eng": 696,
-     "comments": 148,
-     "x": 0.84
-    },
-    {
-     "t": "2026-11-12 08:00",
-     "dow": 3,
-     "hour": 8,
-     "type": "FEED",
-     "eng": 219,
-     "comments": 18,
-     "x": 0.26
-    },
-    {
-     "t": "2026-11-12 10:20",
-     "dow": 3,
-     "hour": 10,
-     "type": "FEED",
-     "eng": 4042,
-     "comments": 1244,
-     "x": 4.86
-    },
-    {
-     "t": "2026-11-12 17:00",
-     "dow": 3,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 87,
-     "comments": 29,
-     "x": 0.1
-    },
-    {
-     "t": "2026-11-12 18:26",
-     "dow": 3,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 1810,
-     "comments": 477,
-     "x": 2.18
-    },
-    {
-     "t": "2026-11-13 00:02",
-     "dow": 4,
-     "hour": 0,
-     "type": "REELS",
-     "eng": 531,
-     "comments": 14,
-     "x": 0.64
-    },
-    {
-     "t": "2026-11-13 00:17",
-     "dow": 4,
-     "hour": 0,
-     "type": "FEED",
-     "eng": 464,
-     "comments": 18,
-     "x": 0.56
-    },
-    {
-     "t": "2026-11-13 13:47",
-     "dow": 4,
-     "hour": 13,
-     "type": "FEED",
-     "eng": 805,
-     "comments": 168,
-     "x": 0.97
-    },
-    {
-     "t": "2026-11-13 17:18",
-     "dow": 4,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 30,
-     "comments": 10,
-     "x": 0.04
-    },
-    {
-     "t": "2026-11-13 20:00",
-     "dow": 4,
-     "hour": 20,
-     "type": "FEED",
-     "eng": 291,
-     "comments": 97,
-     "x": 0.35
-    },
-    {
-     "t": "2026-11-14 10:25",
-     "dow": 5,
-     "hour": 10,
-     "type": "FEED",
-     "eng": 2082,
-     "comments": 585,
-     "x": 2.5
-    },
-    {
-     "t": "2026-11-14 15:55",
-     "dow": 5,
-     "hour": 15,
-     "type": "FEED",
-     "eng": 390,
-     "comments": 130,
-     "x": 0.47
-    },
-    {
-     "t": "2026-11-14 18:00",
-     "dow": 5,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 430,
-     "comments": 81,
-     "x": 0.52
-    },
-    {
-     "t": "2026-11-14 20:00",
-     "dow": 5,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 3452,
-     "comments": 68,
-     "x": 4.15
-    },
     {
      "t": "2026-11-15 09:58",
      "dow": 6,
      "hour": 9,
      "type": "FEED",
-     "eng": 414,
-     "comments": 138,
-     "x": 0.5
+     "eng": 850,
+     "comments": 234,
+     "x": 1.16
     },
     {
      "t": "2026-11-15 16:39",
      "dow": 6,
      "hour": 16,
      "type": "FEED",
-     "eng": 1574,
-     "comments": 187,
-     "x": 1.89
+     "eng": 3592,
+     "comments": 452,
+     "x": 4.88
     },
     {
      "t": "2026-11-15 20:00",
      "dow": 6,
      "hour": 20,
      "type": "FEED",
-     "eng": 132,
-     "comments": 44,
+     "eng": 668,
+     "comments": 174,
+     "x": 0.91
+    },
+    {
+     "t": "2026-11-16 10:00",
+     "dow": 0,
+     "hour": 10,
+     "type": "FEED",
+     "eng": 11573,
+     "comments": 3083,
+     "x": 15.73
+    },
+    {
+     "t": "2026-11-16 17:00",
+     "dow": 0,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 383,
+     "comments": 2,
+     "x": 0.52
+    },
+    {
+     "t": "2026-11-17 12:27",
+     "dow": 1,
+     "hour": 12,
+     "type": "FEED",
+     "eng": 189,
+     "comments": 63,
+     "x": 0.26
+    },
+    {
+     "t": "2026-11-17 16:31",
+     "dow": 1,
+     "hour": 16,
+     "type": "FEED",
+     "eng": 1404,
+     "comments": 211,
+     "x": 1.91
+    },
+    {
+     "t": "2026-11-17 20:00",
+     "dow": 1,
+     "hour": 20,
+     "type": "FEED",
+     "eng": 1142,
+     "comments": 220,
+     "x": 1.55
+    },
+    {
+     "t": "2026-11-18 10:02",
+     "dow": 2,
+     "hour": 10,
+     "type": "FEED",
+     "eng": 66799,
+     "comments": 19740,
+     "x": 90.82
+    },
+    {
+     "t": "2026-11-18 16:37",
+     "dow": 2,
+     "hour": 16,
+     "type": "FEED",
+     "eng": 479,
+     "comments": 84,
+     "x": 0.65
+    },
+    {
+     "t": "2026-11-18 20:00",
+     "dow": 2,
+     "hour": 20,
+     "type": "FEED",
+     "eng": 547,
+     "comments": 92,
+     "x": 0.74
+    },
+    {
+     "t": "2026-11-19 10:41",
+     "dow": 3,
+     "hour": 10,
+     "type": "REELS",
+     "eng": 591,
+     "comments": 197,
+     "x": 0.8
+    },
+    {
+     "t": "2026-11-19 18:01",
+     "dow": 3,
+     "hour": 18,
+     "type": "FEED",
+     "eng": 1798,
+     "comments": 487,
+     "x": 2.44
+    },
+    {
+     "t": "2026-11-19 20:36",
+     "dow": 3,
+     "hour": 20,
+     "type": "FEED",
+     "eng": 325,
+     "comments": 6,
+     "x": 0.44
+    },
+    {
+     "t": "2026-11-20 09:59",
+     "dow": 4,
+     "hour": 9,
+     "type": "REELS",
+     "eng": 197,
+     "comments": 11,
+     "x": 0.27
+    },
+    {
+     "t": "2026-11-20 16:32",
+     "dow": 4,
+     "hour": 16,
+     "type": "FEED",
+     "eng": 1748,
+     "comments": 483,
+     "x": 2.38
+    },
+    {
+     "t": "2026-11-20 20:00",
+     "dow": 4,
+     "hour": 20,
+     "type": "FEED",
+     "eng": 1441,
+     "comments": 388,
+     "x": 1.96
+    },
+    {
+     "t": "2026-11-21 10:00",
+     "dow": 5,
+     "hour": 10,
+     "type": "FEED",
+     "eng": 196,
+     "comments": 5,
+     "x": 0.27
+    },
+    {
+     "t": "2026-11-21 15:07",
+     "dow": 5,
+     "hour": 15,
+     "type": "REELS",
+     "eng": 48,
+     "comments": 16,
+     "x": 0.07
+    },
+    {
+     "t": "2026-11-21 17:00",
+     "dow": 5,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 3404,
+     "comments": 824,
+     "x": 4.63
+    },
+    {
+     "t": "2026-11-21 20:00",
+     "dow": 5,
+     "hour": 20,
+     "type": "FEED",
+     "eng": 392,
+     "comments": 14,
+     "x": 0.53
+    },
+    {
+     "t": "2026-11-22 10:56",
+     "dow": 6,
+     "hour": 10,
+     "type": "REELS",
+     "eng": 117,
+     "comments": 39,
      "x": 0.16
+    },
+    {
+     "t": "2026-11-22 17:00",
+     "dow": 6,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 3854,
+     "comments": 495,
+     "x": 5.24
+    },
+    {
+     "t": "2026-11-23 08:21",
+     "dow": 0,
+     "hour": 8,
+     "type": "REELS",
+     "eng": 84794,
+     "comments": 1391,
+     "x": 115.29
+    },
+    {
+     "t": "2026-11-23 18:46",
+     "dow": 0,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 553,
+     "comments": 13,
+     "x": 0.75
+    },
+    {
+     "t": "2026-11-23 21:53",
+     "dow": 0,
+     "hour": 21,
+     "type": "REELS",
+     "eng": 754,
+     "comments": 151,
+     "x": 1.03
+    },
+    {
+     "t": "2026-11-24 05:42",
+     "dow": 1,
+     "hour": 5,
+     "type": "REELS",
+     "eng": 2988,
+     "comments": 45,
+     "x": 4.06
+    },
+    {
+     "t": "2026-11-24 11:58",
+     "dow": 1,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 78,
+     "comments": 26,
+     "x": 0.11
+    },
+    {
+     "t": "2026-11-24 17:14",
+     "dow": 1,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 1040,
+     "comments": 303,
+     "x": 1.41
+    },
+    {
+     "t": "2026-11-24 20:00",
+     "dow": 1,
+     "hour": 20,
+     "type": "FEED",
+     "eng": 29902,
+     "comments": 8594,
+     "x": 40.66
+    },
+    {
+     "t": "2026-11-25 09:57",
+     "dow": 2,
+     "hour": 9,
+     "type": "REELS",
+     "eng": 348,
+     "comments": 116,
+     "x": 0.47
+    },
+    {
+     "t": "2026-11-25 16:23",
+     "dow": 2,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 63,
+     "comments": 21,
+     "x": 0.09
+    },
+    {
+     "t": "2026-11-25 17:02",
+     "dow": 2,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 169,
+     "comments": 4,
+     "x": 0.23
+    },
+    {
+     "t": "2026-11-25 18:42",
+     "dow": 2,
+     "hour": 18,
+     "type": "FEED",
+     "eng": 2307,
+     "comments": 69,
+     "x": 3.14
+    },
+    {
+     "t": "2026-11-25 20:50",
+     "dow": 2,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 285,
+     "comments": 58,
+     "x": 0.39
+    },
+    {
+     "t": "2026-11-26 10:00",
+     "dow": 3,
+     "hour": 10,
+     "type": "REELS",
+     "eng": 1151,
+     "comments": 334,
+     "x": 1.56
+    },
+    {
+     "t": "2026-11-26 12:17",
+     "dow": 3,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 96,
+     "comments": 32,
+     "x": 0.13
+    },
+    {
+     "t": "2026-11-26 16:52",
+     "dow": 3,
+     "hour": 16,
+     "type": "FEED",
+     "eng": 1972,
+     "comments": 512,
+     "x": 2.68
+    },
+    {
+     "t": "2026-11-26 20:07",
+     "dow": 3,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 1049,
+     "comments": 18,
+     "x": 1.43
+    },
+    {
+     "t": "2026-11-27 09:07",
+     "dow": 4,
+     "hour": 9,
+     "type": "FEED",
+     "eng": 353,
+     "comments": 53,
+     "x": 0.48
+    },
+    {
+     "t": "2026-11-27 12:00",
+     "dow": 4,
+     "hour": 12,
+     "type": "FEED",
+     "eng": 2245,
+     "comments": 624,
+     "x": 3.05
+    },
+    {
+     "t": "2026-11-27 16:50",
+     "dow": 4,
+     "hour": 16,
+     "type": "FEED",
+     "eng": 591,
+     "comments": 10,
+     "x": 0.8
+    },
+    {
+     "t": "2026-11-27 20:09",
+     "dow": 4,
+     "hour": 20,
+     "type": "FEED",
+     "eng": 6872,
+     "comments": 1895,
+     "x": 9.34
+    },
+    {
+     "t": "2026-11-28 10:31",
+     "dow": 5,
+     "hour": 10,
+     "type": "FEED",
+     "eng": 717,
+     "comments": 139,
+     "x": 0.97
+    },
+    {
+     "t": "2026-11-28 12:00",
+     "dow": 5,
+     "hour": 12,
+     "type": "FEED",
+     "eng": 1140,
+     "comments": 333,
+     "x": 1.55
+    },
+    {
+     "t": "2026-11-28 18:49",
+     "dow": 5,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 246,
+     "comments": 82,
+     "x": 0.33
+    },
+    {
+     "t": "2026-11-29 10:16",
+     "dow": 6,
+     "hour": 10,
+     "type": "REELS",
+     "eng": 78,
+     "comments": 26,
+     "x": 0.11
+    },
+    {
+     "t": "2026-11-29 14:53",
+     "dow": 6,
+     "hour": 14,
+     "type": "FEED",
+     "eng": 329,
+     "comments": 57,
+     "x": 0.45
+    },
+    {
+     "t": "2026-11-29 17:00",
+     "dow": 6,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 1095,
+     "comments": 39,
+     "x": 1.49
+    },
+    {
+     "t": "2026-11-29 22:00",
+     "dow": 6,
+     "hour": 22,
+     "type": "FEED",
+     "eng": 928,
+     "comments": 190,
+     "x": 1.26
     }
    ]
   },
   "ai_newpd": {
-   "followers": 120665,
-   "media_count": 329,
+   "followers": 120697,
+   "media_count": 356,
    "n": 50,
-   "span_days": 33,
-   "per_week_all": 10.6,
-   "per_week_last28d": 10.2,
-   "reels_share": 0.4,
+   "span_days": 29,
+   "per_week_all": 12.1,
+   "per_week_last28d": 12.0,
+   "reels_share": 0.5,
    "rows": [
-    {
-     "t": "2026-10-12 20:47",
-     "dow": 0,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 180,
-     "comments": 48,
-     "x": 0.37
-    },
-    {
-     "t": "2026-10-13 12:24",
-     "dow": 1,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 2896,
-     "comments": 827,
-     "x": 5.98
-    },
-    {
-     "t": "2026-10-13 17:07",
-     "dow": 1,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 222,
-     "comments": 74,
-     "x": 0.46
-    },
-    {
-     "t": "2026-10-13 19:04",
-     "dow": 1,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 141,
-     "comments": 47,
-     "x": 0.29
-    },
-    {
-     "t": "2026-10-15 12:57",
-     "dow": 3,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 9703,
-     "comments": 2762,
-     "x": 20.03
-    },
-    {
-     "t": "2026-10-15 22:47",
-     "dow": 3,
-     "hour": 22,
-     "type": "REELS",
-     "eng": 604,
-     "comments": 27,
-     "x": 1.25
-    },
-    {
-     "t": "2026-10-16 12:38",
-     "dow": 4,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 2807,
-     "comments": 775,
-     "x": 5.79
-    },
-    {
-     "t": "2026-10-16 19:53",
-     "dow": 4,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 1028,
-     "comments": 302,
-     "x": 2.12
-    },
-    {
-     "t": "2026-10-18 12:42",
-     "dow": 6,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 22874,
-     "comments": 6372,
-     "x": 47.21
-    },
-    {
-     "t": "2026-10-19 18:20",
-     "dow": 0,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 2187,
-     "comments": 542,
-     "x": 4.51
-    },
-    {
-     "t": "2026-10-20 16:48",
-     "dow": 1,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 223,
-     "comments": 6,
-     "x": 0.46
-    },
-    {
-     "t": "2026-10-21 17:50",
-     "dow": 2,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 24939,
-     "comments": 7132,
-     "x": 51.47
-    },
-    {
-     "t": "2026-10-21 20:40",
-     "dow": 2,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 798,
-     "comments": 240,
-     "x": 1.65
-    },
-    {
-     "t": "2026-10-22 12:47",
-     "dow": 3,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 48,
-     "comments": 16,
-     "x": 0.1
-    },
-    {
-     "t": "2026-10-22 20:44",
-     "dow": 3,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 192,
-     "comments": 52,
-     "x": 0.4
-    },
-    {
-     "t": "2026-10-23 18:21",
-     "dow": 4,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 5493,
-     "comments": 1578,
-     "x": 11.34
-    },
-    {
-     "t": "2026-10-24 14:13",
-     "dow": 5,
-     "hour": 14,
-     "type": "FEED",
-     "eng": 698,
-     "comments": 175,
-     "x": 1.44
-    },
-    {
-     "t": "2026-10-25 18:45",
-     "dow": 6,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 10583,
-     "comments": 2952,
-     "x": 21.84
-    },
-    {
-     "t": "2026-10-26 02:29",
-     "dow": 0,
-     "hour": 2,
-     "type": "REELS",
-     "eng": 12,
-     "comments": 4,
-     "x": 0.02
-    },
-    {
-     "t": "2026-10-26 19:51",
-     "dow": 0,
-     "hour": 19,
-     "type": "FEED",
-     "eng": 23,
-     "comments": 0,
-     "x": 0.05
-    },
-    {
-     "t": "2026-10-27 12:45",
-     "dow": 1,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 8316,
-     "comments": 2299,
-     "x": 17.16
-    },
-    {
-     "t": "2026-10-28 18:02",
-     "dow": 2,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 2584,
-     "comments": 738,
-     "x": 5.33
-    },
-    {
-     "t": "2026-10-28 20:58",
-     "dow": 2,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 123,
-     "comments": 41,
-     "x": 0.25
-    },
-    {
-     "t": "2026-10-29 12:56",
-     "dow": 3,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 949,
-     "comments": 264,
-     "x": 1.96
-    },
-    {
-     "t": "2026-10-29 23:39",
-     "dow": 3,
-     "hour": 23,
-     "type": "REELS",
-     "eng": 96,
-     "comments": 32,
-     "x": 0.2
-    },
-    {
-     "t": "2026-10-30 18:40",
-     "dow": 4,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 524,
-     "comments": 140,
-     "x": 1.08
-    },
-    {
-     "t": "2026-10-30 21:50",
-     "dow": 4,
-     "hour": 21,
-     "type": "FEED",
-     "eng": 205,
-     "comments": 53,
-     "x": 0.42
-    },
     {
      "t": "2026-10-31 14:47",
      "dow": 5,
      "hour": 14,
      "type": "REELS",
-     "eng": 286,
-     "comments": 83,
-     "x": 0.59
+     "eng": 289,
+     "comments": 84,
+     "x": 0.73
     },
     {
      "t": "2026-11-01 19:24",
      "dow": 6,
      "hour": 19,
      "type": "FEED",
-     "eng": 3690,
-     "comments": 1067,
-     "x": 7.62
+     "eng": 3779,
+     "comments": 1094,
+     "x": 9.57
     },
     {
      "t": "2026-11-02 21:14",
      "dow": 0,
      "hour": 21,
      "type": "FEED",
-     "eng": 1762,
-     "comments": 539,
-     "x": 3.64
+     "eng": 1799,
+     "comments": 550,
+     "x": 4.55
     },
     {
      "t": "2026-11-03 21:09",
@@ -2041,34 +1807,34 @@
      "type": "REELS",
      "eng": 57,
      "comments": 19,
-     "x": 0.12
+     "x": 0.14
     },
     {
      "t": "2026-11-04 17:05",
      "dow": 2,
      "hour": 17,
      "type": "FEED",
-     "eng": 1384,
-     "comments": 394,
-     "x": 2.86
+     "eng": 1460,
+     "comments": 417,
+     "x": 3.7
     },
     {
      "t": "2026-11-04 20:11",
      "dow": 2,
      "hour": 20,
      "type": "FEED",
-     "eng": 445,
-     "comments": 109,
-     "x": 0.92
+     "eng": 456,
+     "comments": 112,
+     "x": 1.15
     },
     {
      "t": "2026-11-06 17:26",
      "dow": 4,
      "hour": 17,
      "type": "FEED",
-     "eng": 828,
-     "comments": 233,
-     "x": 1.71
+     "eng": 904,
+     "comments": 255,
+     "x": 2.29
     },
     {
      "t": "2026-11-06 19:33",
@@ -2077,342 +1843,405 @@
      "type": "REELS",
      "eng": 24,
      "comments": 8,
-     "x": 0.05
+     "x": 0.06
     },
     {
      "t": "2026-11-07 22:03",
      "dow": 5,
      "hour": 22,
      "type": "FEED",
-     "eng": 2932,
-     "comments": 890,
-     "x": 6.05
+     "eng": 3162,
+     "comments": 960,
+     "x": 8.01
     },
     {
      "t": "2026-11-09 17:20",
      "dow": 0,
      "hour": 17,
      "type": "FEED",
-     "eng": 185,
-     "comments": 39,
-     "x": 0.38
+     "eng": 195,
+     "comments": 40,
+     "x": 0.49
     },
     {
      "t": "2026-11-10 09:07",
      "dow": 1,
      "hour": 9,
      "type": "FEED",
-     "eng": 241,
-     "comments": 63,
-     "x": 0.5
+     "eng": 260,
+     "comments": 68,
+     "x": 0.66
     },
     {
      "t": "2026-11-10 12:40",
      "dow": 1,
      "hour": 12,
      "type": "FEED",
-     "eng": 60,
-     "comments": 20,
-     "x": 0.12
+     "eng": 66,
+     "comments": 22,
+     "x": 0.17
     },
     {
      "t": "2026-11-10 20:44",
      "dow": 1,
      "hour": 20,
      "type": "REELS",
-     "eng": 901,
-     "comments": 257,
-     "x": 1.86
+     "eng": 1030,
+     "comments": 294,
+     "x": 2.61
     },
     {
      "t": "2026-11-11 12:42",
      "dow": 2,
      "hour": 12,
      "type": "FEED",
-     "eng": 415,
-     "comments": 117,
-     "x": 0.86
+     "eng": 506,
+     "comments": 144,
+     "x": 1.28
     },
     {
      "t": "2026-11-11 20:00",
      "dow": 2,
      "hour": 20,
      "type": "REELS",
-     "eng": 68,
-     "comments": 14,
-     "x": 0.14
+     "eng": 77,
+     "comments": 16,
+     "x": 0.19
     },
     {
      "t": "2026-11-12 18:39",
      "dow": 3,
      "hour": 18,
      "type": "FEED",
-     "eng": 3790,
-     "comments": 1132,
-     "x": 7.82
+     "eng": 4547,
+     "comments": 1358,
+     "x": 11.51
     },
     {
      "t": "2026-11-13 09:49",
      "dow": 4,
      "hour": 9,
      "type": "FEED",
-     "eng": 102,
-     "comments": 34,
-     "x": 0.21
+     "eng": 150,
+     "comments": 50,
+     "x": 0.38
     },
     {
      "t": "2026-11-13 14:37",
      "dow": 4,
      "hour": 14,
      "type": "REELS",
-     "eng": 69,
-     "comments": 23,
-     "x": 0.14
+     "eng": 96,
+     "comments": 32,
+     "x": 0.24
     },
     {
      "t": "2026-11-13 17:17",
      "dow": 4,
      "hour": 17,
      "type": "FEED",
-     "eng": 1103,
-     "comments": 304,
-     "x": 2.28
+     "eng": 1284,
+     "comments": 357,
+     "x": 3.25
     },
     {
      "t": "2026-11-13 20:54",
      "dow": 4,
      "hour": 20,
      "type": "REELS",
-     "eng": 130,
-     "comments": 32,
-     "x": 0.27
+     "eng": 148,
+     "comments": 37,
+     "x": 0.37
     },
     {
      "t": "2026-11-14 15:13",
      "dow": 5,
      "hour": 15,
      "type": "FEED",
-     "eng": 259,
-     "comments": 59,
-     "x": 0.53
+     "eng": 351,
+     "comments": 82,
+     "x": 0.89
     },
     {
      "t": "2026-11-14 17:22",
      "dow": 5,
      "hour": 17,
      "type": "REELS",
-     "eng": 92,
-     "comments": 23,
-     "x": 0.19
+     "eng": 112,
+     "comments": 27,
+     "x": 0.28
     },
     {
      "t": "2026-11-15 14:15",
      "dow": 6,
      "hour": 14,
      "type": "FEED",
-     "eng": 2793,
-     "comments": 828,
-     "x": 5.76
+     "eng": 4762,
+     "comments": 1413,
+     "x": 12.06
+    },
+    {
+     "t": "2026-11-16 17:47",
+     "dow": 0,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 2926,
+     "comments": 843,
+     "x": 7.41
+    },
+    {
+     "t": "2026-11-16 21:26",
+     "dow": 0,
+     "hour": 21,
+     "type": "REELS",
+     "eng": 45,
+     "comments": 15,
+     "x": 0.11
+    },
+    {
+     "t": "2026-11-17 12:26",
+     "dow": 1,
+     "hour": 12,
+     "type": "FEED",
+     "eng": 674,
+     "comments": 191,
+     "x": 1.71
+    },
+    {
+     "t": "2026-11-17 17:28",
+     "dow": 1,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 111,
+     "comments": 27,
+     "x": 0.28
+    },
+    {
+     "t": "2026-11-18 12:13",
+     "dow": 2,
+     "hour": 12,
+     "type": "FEED",
+     "eng": 1180,
+     "comments": 335,
+     "x": 2.99
+    },
+    {
+     "t": "2026-11-18 17:01",
+     "dow": 2,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 439,
+     "comments": 125,
+     "x": 1.11
+    },
+    {
+     "t": "2026-11-18 20:03",
+     "dow": 2,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 144,
+     "comments": 33,
+     "x": 0.36
+    },
+    {
+     "t": "2026-11-19 11:55",
+     "dow": 3,
+     "hour": 11,
+     "type": "FEED",
+     "eng": 863,
+     "comments": 246,
+     "x": 2.18
+    },
+    {
+     "t": "2026-11-20 12:33",
+     "dow": 4,
+     "hour": 12,
+     "type": "FEED",
+     "eng": 945,
+     "comments": 259,
+     "x": 2.39
+    },
+    {
+     "t": "2026-11-20 21:31",
+     "dow": 4,
+     "hour": 21,
+     "type": "REELS",
+     "eng": 778,
+     "comments": 191,
+     "x": 1.97
+    },
+    {
+     "t": "2026-11-20 23:45",
+     "dow": 4,
+     "hour": 23,
+     "type": "REELS",
+     "eng": 129,
+     "comments": 29,
+     "x": 0.33
+    },
+    {
+     "t": "2026-11-22 13:30",
+     "dow": 6,
+     "hour": 13,
+     "type": "FEED",
+     "eng": 4794,
+     "comments": 1407,
+     "x": 12.14
+    },
+    {
+     "t": "2026-11-23 12:45",
+     "dow": 0,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 256,
+     "comments": 64,
+     "x": 0.65
+    },
+    {
+     "t": "2026-11-23 17:08",
+     "dow": 0,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 715,
+     "comments": 212,
+     "x": 1.81
+    },
+    {
+     "t": "2026-11-24 17:32",
+     "dow": 1,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 1782,
+     "comments": 513,
+     "x": 4.51
+    },
+    {
+     "t": "2026-11-24 21:22",
+     "dow": 1,
+     "hour": 21,
+     "type": "REELS",
+     "eng": 459,
+     "comments": 133,
+     "x": 1.16
+    },
+    {
+     "t": "2026-11-25 17:33",
+     "dow": 2,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 212,
+     "comments": 42,
+     "x": 0.54
+    },
+    {
+     "t": "2026-11-25 19:52",
+     "dow": 2,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 169,
+     "comments": 37,
+     "x": 0.43
+    },
+    {
+     "t": "2026-11-26 12:42",
+     "dow": 3,
+     "hour": 12,
+     "type": "FEED",
+     "eng": 1446,
+     "comments": 415,
+     "x": 3.66
+    },
+    {
+     "t": "2026-11-26 18:35",
+     "dow": 3,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 703,
+     "comments": 202,
+     "x": 1.78
+    },
+    {
+     "t": "2026-11-26 22:26",
+     "dow": 3,
+     "hour": 22,
+     "type": "REELS",
+     "eng": 24,
+     "comments": 8,
+     "x": 0.06
+    },
+    {
+     "t": "2026-11-27 17:27",
+     "dow": 4,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 185,
+     "comments": 39,
+     "x": 0.47
+    },
+    {
+     "t": "2026-11-27 19:56",
+     "dow": 4,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 322,
+     "comments": 84,
+     "x": 0.82
+    },
+    {
+     "t": "2026-11-28 17:23",
+     "dow": 5,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 691,
+     "comments": 194,
+     "x": 1.75
+    },
+    {
+     "t": "2026-11-28 20:42",
+     "dow": 5,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 72,
+     "comments": 16,
+     "x": 0.18
+    },
+    {
+     "t": "2026-11-29 13:09",
+     "dow": 6,
+     "hour": 13,
+     "type": "REELS",
+     "eng": 27,
+     "comments": 9,
+     "x": 0.07
+    },
+    {
+     "t": "2026-11-29 20:52",
+     "dow": 6,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 70,
+     "comments": 16,
+     "x": 0.18
     }
    ]
   },
   "sebia.ai": {
-   "followers": 60705,
-   "media_count": 76,
+   "followers": 62819,
+   "media_count": 83,
    "n": 50,
-   "span_days": 60,
-   "per_week_all": 5.8,
-   "per_week_last28d": 6.5,
-   "reels_share": 0.7,
+   "span_days": 46,
+   "per_week_all": 7.6,
+   "per_week_last28d": 7.8,
+   "reels_share": 0.78,
    "rows": [
-    {
-     "t": "2026-09-14 11:41",
-     "dow": 0,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 1410,
-     "comments": 402,
-     "x": 2.88
-    },
-    {
-     "t": "2026-09-15 15:32",
-     "dow": 1,
-     "hour": 15,
-     "type": "REELS",
-     "eng": 480,
-     "comments": 138,
-     "x": 0.98
-    },
-    {
-     "t": "2026-09-16 17:51",
-     "dow": 2,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 4276,
-     "comments": 1162,
-     "x": 8.74
-    },
-    {
-     "t": "2026-09-17 11:54",
-     "dow": 3,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 1186,
-     "comments": 358,
-     "x": 2.43
-    },
-    {
-     "t": "2026-09-18 11:41",
-     "dow": 4,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 6746,
-     "comments": 2090,
-     "x": 13.8
-    },
-    {
-     "t": "2026-09-19 14:14",
-     "dow": 5,
-     "hour": 14,
-     "type": "REELS",
-     "eng": 319,
-     "comments": 89,
-     "x": 0.65
-    },
-    {
-     "t": "2026-09-21 11:43",
-     "dow": 0,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 402,
-     "comments": 114,
-     "x": 0.82
-    },
-    {
-     "t": "2026-09-22 12:33",
-     "dow": 1,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 325,
-     "comments": 93,
-     "x": 0.66
-    },
-    {
-     "t": "2026-09-24 13:17",
-     "dow": 3,
-     "hour": 13,
-     "type": "FEED",
-     "eng": 5523,
-     "comments": 1701,
-     "x": 11.29
-    },
-    {
-     "t": "2026-09-28 11:38",
-     "dow": 0,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 2939,
-     "comments": 929,
-     "x": 6.01
-    },
-    {
-     "t": "2026-09-29 12:49",
-     "dow": 1,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 2588,
-     "comments": 801,
-     "x": 5.29
-    },
-    {
-     "t": "2026-09-29 19:24",
-     "dow": 1,
-     "hour": 19,
-     "type": "FEED",
-     "eng": 639,
-     "comments": 191,
-     "x": 1.31
-    },
-    {
-     "t": "2026-10-01 13:33",
-     "dow": 3,
-     "hour": 13,
-     "type": "FEED",
-     "eng": 314,
-     "comments": 91,
-     "x": 0.64
-    },
-    {
-     "t": "2026-10-02 11:35",
-     "dow": 4,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 188,
-     "comments": 45,
-     "x": 0.38
-    },
-    {
-     "t": "2026-10-05 12:13",
-     "dow": 0,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 15382,
-     "comments": 4852,
-     "x": 31.46
-    },
-    {
-     "t": "2026-10-05 14:01",
-     "dow": 0,
-     "hour": 14,
-     "type": "REELS",
-     "eng": 55,
-     "comments": 12,
-     "x": 0.11
-    },
-    {
-     "t": "2026-10-05 17:06",
-     "dow": 0,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 26,
-     "comments": 5,
-     "x": 0.05
-    },
-    {
-     "t": "2026-10-07 11:38",
-     "dow": 2,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 526,
-     "comments": 152,
-     "x": 1.08
-    },
-    {
-     "t": "2026-10-08 11:46",
-     "dow": 3,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 6209,
-     "comments": 1952,
-     "x": 12.7
-    },
-    {
-     "t": "2026-10-10 16:45",
-     "dow": 5,
-     "hour": 16,
-     "type": "FEED",
-     "eng": 3559,
-     "comments": 1129,
-     "x": 7.28
-    },
     {
      "t": "2026-10-14 12:08",
      "dow": 2,
      "hour": 12,
      "type": "REELS",
-     "eng": 567,
-     "comments": 167,
-     "x": 1.16
+     "eng": 580,
+     "comments": 171,
+     "x": 1.09
     },
     {
      "t": "2026-10-14 12:24",
@@ -2430,52 +2259,52 @@
      "type": "REELS",
      "eng": 223,
      "comments": 66,
-     "x": 0.46
+     "x": 0.42
     },
     {
      "t": "2026-10-18 12:37",
      "dow": 6,
      "hour": 12,
      "type": "REELS",
-     "eng": 6523,
-     "comments": 2002,
-     "x": 13.34
+     "eng": 6615,
+     "comments": 2031,
+     "x": 12.42
     },
     {
      "t": "2026-10-19 00:10",
      "dow": 0,
      "hour": 0,
      "type": "REELS",
-     "eng": 321,
-     "comments": 85,
-     "x": 0.66
+     "eng": 329,
+     "comments": 87,
+     "x": 0.62
     },
     {
      "t": "2026-10-19 11:48",
      "dow": 0,
      "hour": 11,
      "type": "REELS",
-     "eng": 11357,
-     "comments": 3562,
-     "x": 23.22
+     "eng": 11647,
+     "comments": 3656,
+     "x": 21.87
     },
     {
      "t": "2026-10-20 10:46",
      "dow": 1,
      "hour": 10,
      "type": "FEED",
-     "eng": 1962,
-     "comments": 599,
-     "x": 4.01
+     "eng": 1981,
+     "comments": 605,
+     "x": 3.72
     },
     {
      "t": "2026-10-22 09:56",
      "dow": 3,
      "hour": 9,
      "type": "REELS",
-     "eng": 2779,
-     "comments": 792,
-     "x": 5.68
+     "eng": 2886,
+     "comments": 820,
+     "x": 5.42
     },
     {
      "t": "2026-10-22 15:21",
@@ -2484,43 +2313,43 @@
      "type": "REELS",
      "eng": 259,
      "comments": 68,
-     "x": 0.53
+     "x": 0.49
     },
     {
      "t": "2026-10-24 11:59",
      "dow": 5,
      "hour": 11,
      "type": "REELS",
-     "eng": 705,
+     "eng": 703,
      "comments": 207,
-     "x": 1.44
+     "x": 1.32
     },
     {
      "t": "2026-10-25 10:17",
      "dow": 6,
      "hour": 10,
      "type": "REELS",
-     "eng": 1210,
-     "comments": 375,
-     "x": 2.47
+     "eng": 1223,
+     "comments": 379,
+     "x": 2.3
     },
     {
      "t": "2026-10-27 08:37",
      "dow": 1,
      "hour": 8,
      "type": "REELS",
-     "eng": 164,
+     "eng": 165,
      "comments": 44,
-     "x": 0.34
+     "x": 0.31
     },
     {
      "t": "2026-10-28 10:52",
      "dow": 2,
      "hour": 10,
      "type": "REELS",
-     "eng": 204,
-     "comments": 57,
-     "x": 0.42
+     "eng": 210,
+     "comments": 59,
+     "x": 0.39
     },
     {
      "t": "2026-10-29 13:04",
@@ -2538,7 +2367,7 @@
      "type": "REELS",
      "eng": 18,
      "comments": 0,
-     "x": 0.04
+     "x": 0.03
     },
     {
      "t": "2026-10-29 13:14",
@@ -2547,51 +2376,51 @@
      "type": "REELS",
      "eng": 82,
      "comments": 15,
-     "x": 0.17
+     "x": 0.15
     },
     {
      "t": "2026-10-30 12:13",
      "dow": 4,
      "hour": 12,
      "type": "REELS",
-     "eng": 293,
-     "comments": 88,
-     "x": 0.6
+     "eng": 298,
+     "comments": 90,
+     "x": 0.56
     },
     {
      "t": "2026-10-31 14:04",
      "dow": 5,
      "hour": 14,
      "type": "REELS",
-     "eng": 532,
-     "comments": 154,
-     "x": 1.09
+     "eng": 560,
+     "comments": 163,
+     "x": 1.05
     },
     {
      "t": "2026-11-01 14:36",
      "dow": 6,
      "hour": 14,
      "type": "REELS",
-     "eng": 894,
-     "comments": 267,
-     "x": 1.83
+     "eng": 959,
+     "comments": 289,
+     "x": 1.8
     },
     {
      "t": "2026-11-03 10:19",
      "dow": 1,
      "hour": 10,
      "type": "REELS",
-     "eng": 498,
-     "comments": 143,
-     "x": 1.02
+     "eng": 532,
+     "comments": 154,
+     "x": 1.0
     },
     {
      "t": "2026-11-04 14:04",
      "dow": 2,
      "hour": 14,
      "type": "REELS",
-     "eng": 377,
-     "comments": 107,
+     "eng": 408,
+     "comments": 115,
      "x": 0.77
     },
     {
@@ -2599,542 +2428,722 @@
      "dow": 3,
      "hour": 13,
      "type": "FEED",
-     "eng": 223,
-     "comments": 61,
-     "x": 0.46
+     "eng": 231,
+     "comments": 63,
+     "x": 0.43
     },
     {
      "t": "2026-11-06 13:14",
      "dow": 4,
      "hour": 13,
      "type": "REELS",
-     "eng": 1551,
-     "comments": 473,
-     "x": 3.17
+     "eng": 1692,
+     "comments": 517,
+     "x": 3.18
     },
     {
      "t": "2026-11-09 11:58",
      "dow": 0,
      "hour": 11,
      "type": "REELS",
-     "eng": 250,
+     "eng": 251,
      "comments": 68,
-     "x": 0.51
+     "x": 0.47
     },
     {
      "t": "2026-11-10 15:20",
      "dow": 1,
      "hour": 15,
      "type": "FEED",
-     "eng": 11295,
-     "comments": 3584,
-     "x": 23.1
+     "eng": 13495,
+     "comments": 4252,
+     "x": 25.34
     },
     {
      "t": "2026-11-11 11:22",
      "dow": 2,
      "hour": 11,
      "type": "REELS",
-     "eng": 145,
+     "eng": 146,
      "comments": 41,
-     "x": 0.3
+     "x": 0.27
     },
     {
      "t": "2026-11-11 16:18",
      "dow": 2,
      "hour": 16,
      "type": "REELS",
-     "eng": 238,
-     "comments": 67,
-     "x": 0.49
+     "eng": 291,
+     "comments": 83,
+     "x": 0.55
     },
     {
      "t": "2026-11-12 11:40",
      "dow": 3,
      "hour": 11,
      "type": "REELS",
-     "eng": 207,
-     "comments": 57,
-     "x": 0.42
+     "eng": 259,
+     "comments": 73,
+     "x": 0.49
     },
     {
      "t": "2026-11-13 13:16",
      "dow": 4,
      "hour": 13,
      "type": "REELS",
-     "eng": 189,
-     "comments": 48,
-     "x": 0.39
+     "eng": 219,
+     "comments": 57,
+     "x": 0.41
     },
     {
-     "t": "2026-11-14 11:25",
-     "dow": 5,
+     "t": "2026-11-17 15:51",
+     "dow": 1,
+     "hour": 15,
+     "type": "REELS",
+     "eng": 186,
+     "comments": 47,
+     "x": 0.35
+    },
+    {
+     "t": "2026-11-18 10:45",
+     "dow": 2,
+     "hour": 10,
+     "type": "FEED",
+     "eng": 220,
+     "comments": 61,
+     "x": 0.41
+    },
+    {
+     "t": "2026-11-18 15:11",
+     "dow": 2,
+     "hour": 15,
+     "type": "REELS",
+     "eng": 533,
+     "comments": 158,
+     "x": 1.0
+    },
+    {
+     "t": "2026-11-19 11:59",
+     "dow": 3,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 96,
+     "comments": 21,
+     "x": 0.18
+    },
+    {
+     "t": "2026-11-19 14:59",
+     "dow": 3,
+     "hour": 14,
+     "type": "FEED",
+     "eng": 666,
+     "comments": 204,
+     "x": 1.25
+    },
+    {
+     "t": "2026-11-20 11:34",
+     "dow": 4,
      "hour": 11,
      "type": "FEED",
-     "eng": 1539,
-     "comments": 473,
-     "x": 3.15
+     "eng": 544,
+     "comments": 163,
+     "x": 1.02
+    },
+    {
+     "t": "2026-11-20 14:03",
+     "dow": 4,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 10084,
+     "comments": 3101,
+     "x": 18.94
+    },
+    {
+     "t": "2026-11-21 12:15",
+     "dow": 5,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 68,
+     "comments": 16,
+     "x": 0.13
+    },
+    {
+     "t": "2026-11-21 14:07",
+     "dow": 5,
+     "hour": 14,
+     "type": "FEED",
+     "eng": 6224,
+     "comments": 1971,
+     "x": 11.69
+    },
+    {
+     "t": "2026-11-22 10:46",
+     "dow": 6,
+     "hour": 10,
+     "type": "REELS",
+     "eng": 3769,
+     "comments": 1179,
+     "x": 7.08
+    },
+    {
+     "t": "2026-11-23 11:40",
+     "dow": 0,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 161,
+     "comments": 44,
+     "x": 0.3
+    },
+    {
+     "t": "2026-11-23 13:40",
+     "dow": 0,
+     "hour": 13,
+     "type": "FEED",
+     "eng": 2742,
+     "comments": 833,
+     "x": 5.15
+    },
+    {
+     "t": "2026-11-24 10:46",
+     "dow": 1,
+     "hour": 10,
+     "type": "REELS",
+     "eng": 1303,
+     "comments": 395,
+     "x": 2.45
+    },
+    {
+     "t": "2026-11-25 12:21",
+     "dow": 2,
+     "hour": 12,
+     "type": "FEED",
+     "eng": 1152,
+     "comments": 355,
+     "x": 2.16
+    },
+    {
+     "t": "2026-11-26 16:38",
+     "dow": 3,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 665,
+     "comments": 199,
+     "x": 1.25
+    },
+    {
+     "t": "2026-11-27 11:32",
+     "dow": 4,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 992,
+     "comments": 303,
+     "x": 1.86
+    },
+    {
+     "t": "2026-11-27 15:35",
+     "dow": 4,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 1499,
+     "comments": 451,
+     "x": 2.82
+    },
+    {
+     "t": "2026-11-27 18:47",
+     "dow": 4,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 363,
+     "comments": 102,
+     "x": 0.68
+    },
+    {
+     "t": "2026-11-28 11:32",
+     "dow": 5,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 868,
+     "comments": 258,
+     "x": 1.63
+    },
+    {
+     "t": "2026-11-28 16:08",
+     "dow": 5,
+     "hour": 16,
+     "type": "FEED",
+     "eng": 628,
+     "comments": 191,
+     "x": 1.18
+    },
+    {
+     "t": "2026-11-29 14:10",
+     "dow": 6,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 80,
+     "comments": 21,
+     "x": 0.15
     }
    ]
   },
   "lazy_owen": {
-   "followers": 125928,
-   "media_count": 75,
+   "followers": 133180,
+   "media_count": 94,
    "n": 50,
-   "span_days": 47,
-   "per_week_all": 7.4,
-   "per_week_last28d": 6.5,
-   "reels_share": 0.76,
+   "span_days": 45,
+   "per_week_all": 7.8,
+   "per_week_last28d": 7.8,
+   "reels_share": 0.96,
    "rows": [
-    {
-     "t": "2026-09-28 19:00",
-     "dow": 0,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 2477,
-     "comments": 756,
-     "x": 0.47
-    },
-    {
-     "t": "2026-09-29 07:00",
-     "dow": 1,
-     "hour": 7,
-     "type": "FEED",
-     "eng": 8154,
-     "comments": 2498,
-     "x": 1.54
-    },
-    {
-     "t": "2026-09-29 19:00",
-     "dow": 1,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 19451,
-     "comments": 5960,
-     "x": 3.68
-    },
-    {
-     "t": "2026-09-30 07:00",
-     "dow": 2,
-     "hour": 7,
-     "type": "FEED",
-     "eng": 7976,
-     "comments": 2518,
-     "x": 1.51
-    },
-    {
-     "t": "2026-09-30 19:14",
-     "dow": 2,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 3030,
-     "comments": 940,
-     "x": 0.57
-    },
-    {
-     "t": "2026-10-01 07:00",
-     "dow": 3,
-     "hour": 7,
-     "type": "FEED",
-     "eng": 3538,
-     "comments": 1017,
-     "x": 0.67
-    },
-    {
-     "t": "2026-10-02 07:00",
-     "dow": 4,
-     "hour": 7,
-     "type": "FEED",
-     "eng": 10524,
-     "comments": 3284,
-     "x": 1.99
-    },
-    {
-     "t": "2026-10-02 19:00",
-     "dow": 4,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 1651,
-     "comments": 510,
-     "x": 0.31
-    },
-    {
-     "t": "2026-10-03 07:00",
-     "dow": 5,
-     "hour": 7,
-     "type": "FEED",
-     "eng": 776,
-     "comments": 112,
-     "x": 0.15
-    },
-    {
-     "t": "2026-10-03 19:00",
-     "dow": 5,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 17480,
-     "comments": 5594,
-     "x": 3.3
-    },
-    {
-     "t": "2026-10-04 19:25",
-     "dow": 6,
-     "hour": 19,
-     "type": "FEED",
-     "eng": 19904,
-     "comments": 6027,
-     "x": 3.76
-    },
-    {
-     "t": "2026-10-05 19:25",
-     "dow": 0,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 27732,
-     "comments": 8608,
-     "x": 5.24
-    },
-    {
-     "t": "2026-10-06 19:25",
-     "dow": 1,
-     "hour": 19,
-     "type": "FEED",
-     "eng": 12090,
-     "comments": 3824,
-     "x": 2.29
-    },
-    {
-     "t": "2026-10-08 15:56",
-     "dow": 3,
-     "hour": 15,
-     "type": "FEED",
-     "eng": 2497,
-     "comments": 755,
-     "x": 0.47
-    },
-    {
-     "t": "2026-10-09 19:03",
-     "dow": 4,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 10814,
-     "comments": 2702,
-     "x": 2.04
-    },
-    {
-     "t": "2026-10-10 19:03",
-     "dow": 5,
-     "hour": 19,
-     "type": "FEED",
-     "eng": 16569,
-     "comments": 5303,
-     "x": 3.13
-    },
-    {
-     "t": "2026-10-11 19:03",
-     "dow": 6,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 4162,
-     "comments": 1287,
-     "x": 0.79
-    },
-    {
-     "t": "2026-10-12 19:03",
-     "dow": 0,
-     "hour": 19,
-     "type": "FEED",
-     "eng": 5238,
-     "comments": 1644,
-     "x": 0.99
-    },
-    {
-     "t": "2026-10-13 19:05",
-     "dow": 1,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 41114,
-     "comments": 10845,
-     "x": 7.77
-    },
     {
      "t": "2026-10-14 19:03",
      "dow": 2,
      "hour": 19,
      "type": "REELS",
-     "eng": 5156,
-     "comments": 1621,
-     "x": 0.97
+     "eng": 5178,
+     "comments": 1629,
+     "x": 2.02
     },
     {
      "t": "2026-10-15 19:03",
      "dow": 3,
      "hour": 19,
      "type": "FEED",
-     "eng": 6556,
-     "comments": 1983,
-     "x": 1.24
+     "eng": 6580,
+     "comments": 1991,
+     "x": 2.57
     },
     {
      "t": "2026-10-16 19:03",
      "dow": 4,
      "hour": 19,
      "type": "REELS",
-     "eng": 34700,
-     "comments": 10766,
-     "x": 6.56
+     "eng": 42460,
+     "comments": 13157,
+     "x": 16.56
     },
     {
      "t": "2026-10-17 19:03",
      "dow": 5,
      "hour": 19,
      "type": "FEED",
-     "eng": 4604,
-     "comments": 1331,
-     "x": 0.87
+     "eng": 4676,
+     "comments": 1351,
+     "x": 1.82
     },
     {
      "t": "2026-10-18 20:02",
      "dow": 6,
      "hour": 20,
      "type": "REELS",
-     "eng": 25621,
-     "comments": 8217,
-     "x": 4.84
+     "eng": 27619,
+     "comments": 8864,
+     "x": 10.77
     },
     {
      "t": "2026-10-20 20:03",
      "dow": 1,
      "hour": 20,
      "type": "REELS",
-     "eng": 43520,
-     "comments": 14054,
-     "x": 8.23
+     "eng": 46235,
+     "comments": 14925,
+     "x": 18.03
     },
     {
      "t": "2026-10-21 20:02",
      "dow": 2,
      "hour": 20,
      "type": "REELS",
-     "eng": 651,
-     "comments": 162,
-     "x": 0.12
+     "eng": 676,
+     "comments": 170,
+     "x": 0.26
     },
     {
      "t": "2026-10-22 17:38",
      "dow": 3,
      "hour": 17,
      "type": "REELS",
-     "eng": 22795,
-     "comments": 7152,
-     "x": 4.31
+     "eng": 26836,
+     "comments": 8397,
+     "x": 10.47
     },
     {
      "t": "2026-10-23 19:59",
      "dow": 4,
      "hour": 19,
      "type": "REELS",
-     "eng": 2551,
-     "comments": 805,
-     "x": 0.48
+     "eng": 2573,
+     "comments": 813,
+     "x": 1.0
     },
     {
      "t": "2026-10-24 16:03",
      "dow": 5,
      "hour": 16,
      "type": "REELS",
-     "eng": 359,
-     "comments": 109,
-     "x": 0.07
+     "eng": 378,
+     "comments": 115,
+     "x": 0.15
     },
     {
      "t": "2026-10-25 17:03",
      "dow": 6,
      "hour": 17,
      "type": "REELS",
-     "eng": 5386,
-     "comments": 1674,
-     "x": 1.02
+     "eng": 5464,
+     "comments": 1700,
+     "x": 2.13
     },
     {
      "t": "2026-10-27 19:39",
      "dow": 1,
      "hour": 19,
      "type": "REELS",
-     "eng": 18508,
-     "comments": 5786,
-     "x": 3.5
+     "eng": 22628,
+     "comments": 7078,
+     "x": 8.83
     },
     {
      "t": "2026-10-28 18:42",
      "dow": 2,
      "hour": 18,
      "type": "REELS",
-     "eng": 10556,
-     "comments": 3250,
-     "x": 2.0
+     "eng": 11769,
+     "comments": 3628,
+     "x": 4.59
     },
     {
      "t": "2026-10-29 01:30",
      "dow": 3,
      "hour": 1,
      "type": "REELS",
-     "eng": 5342,
-     "comments": 1707,
-     "x": 1.01
+     "eng": 5384,
+     "comments": 1721,
+     "x": 2.1
     },
     {
      "t": "2026-10-29 19:41",
      "dow": 3,
      "hour": 19,
      "type": "REELS",
-     "eng": 400,
-     "comments": 120,
-     "x": 0.08
+     "eng": 425,
+     "comments": 128,
+     "x": 0.17
     },
     {
      "t": "2026-10-30 13:30",
      "dow": 4,
      "hour": 13,
      "type": "REELS",
-     "eng": 418,
-     "comments": 116,
-     "x": 0.08
+     "eng": 437,
+     "comments": 122,
+     "x": 0.17
     },
     {
      "t": "2026-10-30 19:43",
      "dow": 4,
      "hour": 19,
      "type": "REELS",
-     "eng": 1430,
-     "comments": 435,
-     "x": 0.27
+     "eng": 1464,
+     "comments": 446,
+     "x": 0.57
     },
     {
      "t": "2026-10-31 19:53",
      "dow": 5,
      "hour": 19,
      "type": "REELS",
-     "eng": 10926,
-     "comments": 3476,
-     "x": 2.07
+     "eng": 11661,
+     "comments": 3711,
+     "x": 4.55
     },
     {
      "t": "2026-11-01 19:56",
      "dow": 6,
      "hour": 19,
      "type": "REELS",
-     "eng": 5611,
-     "comments": 1655,
-     "x": 1.06
+     "eng": 6201,
+     "comments": 1830,
+     "x": 2.42
     },
     {
      "t": "2026-11-02 19:02",
      "dow": 0,
      "hour": 19,
      "type": "REELS",
-     "eng": 10336,
-     "comments": 3319,
-     "x": 1.95
+     "eng": 11247,
+     "comments": 3610,
+     "x": 4.39
     },
     {
      "t": "2026-11-05 18:44",
      "dow": 3,
      "hour": 18,
      "type": "REELS",
-     "eng": 8671,
-     "comments": 2739,
-     "x": 1.64
+     "eng": 9328,
+     "comments": 2951,
+     "x": 3.64
     },
     {
      "t": "2026-11-07 00:39",
      "dow": 5,
      "hour": 0,
      "type": "REELS",
-     "eng": 114,
-     "comments": 28,
-     "x": 0.02
+     "eng": 131,
+     "comments": 32,
+     "x": 0.05
     },
     {
      "t": "2026-11-07 18:38",
      "dow": 5,
      "hour": 18,
      "type": "REELS",
-     "eng": 2171,
-     "comments": 680,
-     "x": 0.41
+     "eng": 2555,
+     "comments": 803,
+     "x": 1.0
     },
     {
      "t": "2026-11-09 14:18",
      "dow": 0,
      "hour": 14,
      "type": "REELS",
-     "eng": 907,
-     "comments": 275,
-     "x": 0.17
+     "eng": 1138,
+     "comments": 349,
+     "x": 0.44
     },
     {
      "t": "2026-11-10 19:02",
      "dow": 1,
      "hour": 19,
      "type": "REELS",
-     "eng": 5753,
-     "comments": 1839,
-     "x": 1.09
+     "eng": 7286,
+     "comments": 2329,
+     "x": 2.84
     },
     {
      "t": "2026-11-12 16:49",
      "dow": 3,
      "hour": 16,
      "type": "REELS",
-     "eng": 2220,
-     "comments": 587,
-     "x": 0.42
+     "eng": 2820,
+     "comments": 739,
+     "x": 1.1
     },
     {
      "t": "2026-11-13 06:15",
      "dow": 4,
      "hour": 6,
      "type": "REELS",
-     "eng": 370,
-     "comments": 111,
-     "x": 0.07
+     "eng": 496,
+     "comments": 150,
+     "x": 0.19
     },
     {
      "t": "2026-11-13 18:27",
      "dow": 4,
      "hour": 18,
      "type": "REELS",
-     "eng": 223,
-     "comments": 58,
-     "x": 0.04
+     "eng": 338,
+     "comments": 92,
+     "x": 0.13
     },
     {
      "t": "2026-11-14 17:32",
      "dow": 5,
      "hour": 17,
      "type": "REELS",
-     "eng": 268,
-     "comments": 78,
-     "x": 0.05
+     "eng": 449,
+     "comments": 132,
+     "x": 0.18
     },
     {
      "t": "2026-11-15 07:02",
      "dow": 6,
      "hour": 7,
      "type": "REELS",
-     "eng": 1010,
-     "comments": 314,
-     "x": 0.19
+     "eng": 1897,
+     "comments": 594,
+     "x": 0.74
     },
     {
      "t": "2026-11-15 18:24",
      "dow": 6,
      "hour": 18,
      "type": "REELS",
-     "eng": 3193,
-     "comments": 1019,
-     "x": 0.6
+     "eng": 10279,
+     "comments": 3295,
+     "x": 4.01
+    },
+    {
+     "t": "2026-11-16 19:05",
+     "dow": 0,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 7704,
+     "comments": 2448,
+     "x": 3.0
+    },
+    {
+     "t": "2026-11-17 11:51",
+     "dow": 1,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 1825,
+     "comments": 535,
+     "x": 0.71
+    },
+    {
+     "t": "2026-11-18 12:22",
+     "dow": 2,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 372,
+     "comments": 97,
+     "x": 0.15
+    },
+    {
+     "t": "2026-11-19 12:17",
+     "dow": 3,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 272,
+     "comments": 64,
+     "x": 0.11
+    },
+    {
+     "t": "2026-11-19 19:58",
+     "dow": 3,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 9024,
+     "comments": 2809,
+     "x": 3.52
+    },
+    {
+     "t": "2026-11-20 18:09",
+     "dow": 4,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 5777,
+     "comments": 1823,
+     "x": 2.25
+    },
+    {
+     "t": "2026-11-21 18:57",
+     "dow": 5,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 182,
+     "comments": 50,
+     "x": 0.07
+    },
+    {
+     "t": "2026-11-22 16:48",
+     "dow": 6,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 6522,
+     "comments": 2043,
+     "x": 2.54
+    },
+    {
+     "t": "2026-11-23 17:29",
+     "dow": 0,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 3715,
+     "comments": 1167,
+     "x": 1.45
+    },
+    {
+     "t": "2026-11-24 06:24",
+     "dow": 1,
+     "hour": 6,
+     "type": "REELS",
+     "eng": 1174,
+     "comments": 352,
+     "x": 0.46
+    },
+    {
+     "t": "2026-11-24 19:01",
+     "dow": 1,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 2296,
+     "comments": 723,
+     "x": 0.9
+    },
+    {
+     "t": "2026-11-25 07:13",
+     "dow": 2,
+     "hour": 7,
+     "type": "REELS",
+     "eng": 159,
+     "comments": 44,
+     "x": 0.06
+    },
+    {
+     "t": "2026-11-25 19:02",
+     "dow": 2,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 796,
+     "comments": 246,
+     "x": 0.31
+    },
+    {
+     "t": "2026-11-26 13:58",
+     "dow": 3,
+     "hour": 13,
+     "type": "REELS",
+     "eng": 825,
+     "comments": 246,
+     "x": 0.32
+    },
+    {
+     "t": "2026-11-26 19:21",
+     "dow": 3,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 5248,
+     "comments": 1572,
+     "x": 2.05
+    },
+    {
+     "t": "2026-11-27 20:22",
+     "dow": 4,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 927,
+     "comments": 286,
+     "x": 0.36
+    },
+    {
+     "t": "2026-11-28 07:40",
+     "dow": 5,
+     "hour": 7,
+     "type": "REELS",
+     "eng": 563,
+     "comments": 164,
+     "x": 0.22
+    },
+    {
+     "t": "2026-11-28 17:36",
+     "dow": 5,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 837,
+     "comments": 260,
+     "x": 0.33
+    },
+    {
+     "t": "2026-11-29 16:13",
+     "dow": 6,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 448,
+     "comments": 134,
+     "x": 0.17
     }
    ]
   },
@@ -3142,8 +3151,8 @@
    "error": "HTTP Error 400: Bad Request"
   },
   "pickit_.official": {
-   "followers": 21728,
-   "media_count": 109,
+   "followers": 28753,
+   "media_count": 138,
    "n": 50,
    "span_days": 22,
    "per_week_all": 15.9,
@@ -3151,1079 +3160,980 @@
    "reels_share": 1.0,
    "rows": [
     {
-     "t": "2026-10-24 14:16",
-     "dow": 5,
-     "hour": 14,
-     "type": "REELS",
-     "eng": 932,
-     "comments": 290,
-     "x": 0.98
-    },
-    {
-     "t": "2026-10-24 15:21",
-     "dow": 5,
-     "hour": 15,
-     "type": "REELS",
-     "eng": 1702,
-     "comments": 508,
-     "x": 1.8
-    },
-    {
-     "t": "2026-10-24 16:27",
-     "dow": 5,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 4092,
-     "comments": 1238,
-     "x": 4.32
-    },
-    {
-     "t": "2026-10-25 16:06",
-     "dow": 6,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 669,
-     "comments": 213,
-     "x": 0.71
-    },
-    {
-     "t": "2026-10-25 17:52",
-     "dow": 6,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 486,
-     "comments": 152,
-     "x": 0.51
-    },
-    {
-     "t": "2026-10-26 11:00",
-     "dow": 0,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 19385,
-     "comments": 6096,
-     "x": 20.47
-    },
-    {
-     "t": "2026-10-26 15:44",
-     "dow": 0,
-     "hour": 15,
-     "type": "REELS",
-     "eng": 760,
-     "comments": 244,
-     "x": 0.8
-    },
-    {
-     "t": "2026-10-26 16:27",
-     "dow": 0,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 221,
-     "comments": 66,
-     "x": 0.23
-    },
-    {
-     "t": "2026-10-27 10:55",
-     "dow": 1,
-     "hour": 10,
-     "type": "REELS",
-     "eng": 2022,
-     "comments": 636,
-     "x": 2.14
-    },
-    {
-     "t": "2026-10-27 14:55",
-     "dow": 1,
-     "hour": 14,
-     "type": "REELS",
-     "eng": 348,
-     "comments": 90,
-     "x": 0.37
-    },
-    {
-     "t": "2026-10-28 07:58",
-     "dow": 2,
-     "hour": 7,
-     "type": "REELS",
-     "eng": 186,
-     "comments": 56,
-     "x": 0.2
-    },
-    {
-     "t": "2026-10-28 15:46",
-     "dow": 2,
-     "hour": 15,
-     "type": "REELS",
-     "eng": 1268,
-     "comments": 393,
-     "x": 1.34
-    },
-    {
-     "t": "2026-10-28 16:55",
-     "dow": 2,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 402,
-     "comments": 124,
-     "x": 0.42
-    },
-    {
-     "t": "2026-10-29 10:17",
-     "dow": 3,
-     "hour": 10,
-     "type": "REELS",
-     "eng": 296,
-     "comments": 90,
-     "x": 0.31
-    },
-    {
-     "t": "2026-10-29 11:48",
-     "dow": 3,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 1265,
-     "comments": 404,
-     "x": 1.34
-    },
-    {
-     "t": "2026-10-29 16:06",
-     "dow": 3,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 2600,
-     "comments": 799,
-     "x": 2.75
-    },
-    {
-     "t": "2026-10-29 20:49",
-     "dow": 3,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 305,
-     "comments": 94,
-     "x": 0.32
-    },
-    {
-     "t": "2026-10-30 03:11",
-     "dow": 4,
-     "hour": 3,
-     "type": "REELS",
-     "eng": 7,
-     "comments": 2,
-     "x": 0.01
-    },
-    {
-     "t": "2026-10-30 13:49",
-     "dow": 4,
-     "hour": 13,
-     "type": "REELS",
-     "eng": 14876,
-     "comments": 4622,
-     "x": 15.71
-    },
-    {
-     "t": "2026-10-30 17:23",
-     "dow": 4,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 8028,
-     "comments": 2552,
-     "x": 8.48
-    },
-    {
-     "t": "2026-10-31 15:28",
-     "dow": 5,
-     "hour": 15,
-     "type": "REELS",
-     "eng": 631,
-     "comments": 190,
-     "x": 0.67
-    },
-    {
-     "t": "2026-11-03 11:33",
-     "dow": 1,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 14439,
-     "comments": 4528,
-     "x": 15.25
-    },
-    {
-     "t": "2026-11-03 15:39",
-     "dow": 1,
-     "hour": 15,
-     "type": "REELS",
-     "eng": 926,
-     "comments": 291,
-     "x": 0.98
-    },
-    {
-     "t": "2026-11-03 19:58",
-     "dow": 1,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 15,
-     "comments": 4,
-     "x": 0.02
-    },
-    {
-     "t": "2026-11-04 12:02",
-     "dow": 2,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 1120,
-     "comments": 347,
-     "x": 1.18
-    },
-    {
-     "t": "2026-11-04 17:47",
-     "dow": 2,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 1995,
-     "comments": 593,
-     "x": 2.11
-    },
-    {
-     "t": "2026-11-05 12:17",
-     "dow": 3,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 5046,
-     "comments": 1600,
-     "x": 5.33
-    },
-    {
-     "t": "2026-11-06 13:28",
-     "dow": 4,
-     "hour": 13,
-     "type": "REELS",
-     "eng": 517,
-     "comments": 163,
-     "x": 0.55
-    },
-    {
-     "t": "2026-11-06 14:51",
-     "dow": 4,
-     "hour": 14,
-     "type": "REELS",
-     "eng": 707,
-     "comments": 221,
-     "x": 0.75
-    },
-    {
      "t": "2026-11-07 18:18",
      "dow": 5,
      "hour": 18,
      "type": "REELS",
-     "eng": 1408,
-     "comments": 404,
-     "x": 1.49
+     "eng": 1619,
+     "comments": 466,
+     "x": 2.06
     },
     {
      "t": "2026-11-07 20:09",
      "dow": 5,
      "hour": 20,
      "type": "REELS",
-     "eng": 1424,
-     "comments": 437,
-     "x": 1.5
+     "eng": 1507,
+     "comments": 465,
+     "x": 1.91
     },
     {
      "t": "2026-11-08 12:26",
      "dow": 6,
      "hour": 12,
      "type": "REELS",
-     "eng": 331,
-     "comments": 104,
-     "x": 0.35
+     "eng": 395,
+     "comments": 124,
+     "x": 0.5
     },
     {
      "t": "2026-11-09 21:20",
      "dow": 0,
      "hour": 21,
      "type": "REELS",
-     "eng": 962,
-     "comments": 310,
-     "x": 1.02
+     "eng": 1309,
+     "comments": 423,
+     "x": 1.66
     },
     {
      "t": "2026-11-09 22:25",
      "dow": 0,
      "hour": 22,
      "type": "REELS",
-     "eng": 1870,
-     "comments": 557,
-     "x": 1.97
+     "eng": 2375,
+     "comments": 707,
+     "x": 3.02
     },
     {
      "t": "2026-11-10 09:38",
      "dow": 1,
      "hour": 9,
      "type": "REELS",
-     "eng": 3236,
-     "comments": 1004,
-     "x": 3.42
+     "eng": 4035,
+     "comments": 1258,
+     "x": 5.12
     },
     {
      "t": "2026-11-10 16:17",
      "dow": 1,
      "hour": 16,
      "type": "REELS",
-     "eng": 22253,
-     "comments": 7022,
-     "x": 23.5
+     "eng": 33002,
+     "comments": 10445,
+     "x": 41.91
     },
     {
      "t": "2026-11-10 18:57",
      "dow": 1,
      "hour": 18,
      "type": "REELS",
-     "eng": 306,
-     "comments": 95,
-     "x": 0.32
+     "eng": 372,
+     "comments": 115,
+     "x": 0.47
     },
     {
      "t": "2026-11-11 10:03",
      "dow": 2,
      "hour": 10,
      "type": "REELS",
-     "eng": 1039,
-     "comments": 318,
-     "x": 1.1
+     "eng": 1510,
+     "comments": 463,
+     "x": 1.92
     },
     {
      "t": "2026-11-11 16:35",
      "dow": 2,
      "hour": 16,
      "type": "REELS",
-     "eng": 3003,
-     "comments": 928,
-     "x": 3.17
+     "eng": 5085,
+     "comments": 1574,
+     "x": 6.46
     },
     {
      "t": "2026-11-12 12:16",
      "dow": 3,
      "hour": 12,
      "type": "REELS",
-     "eng": 1019,
-     "comments": 299,
-     "x": 1.08
+     "eng": 1339,
+     "comments": 397,
+     "x": 1.7
     },
     {
      "t": "2026-11-12 15:07",
      "dow": 3,
      "hour": 15,
      "type": "REELS",
-     "eng": 216,
-     "comments": 65,
-     "x": 0.23
+     "eng": 310,
+     "comments": 95,
+     "x": 0.39
     },
     {
      "t": "2026-11-12 17:41",
      "dow": 3,
      "hour": 17,
      "type": "REELS",
-     "eng": 890,
-     "comments": 266,
-     "x": 0.94
+     "eng": 1113,
+     "comments": 333,
+     "x": 1.41
     },
     {
      "t": "2026-11-13 09:58",
      "dow": 4,
      "hour": 9,
      "type": "REELS",
-     "eng": 350,
-     "comments": 108,
-     "x": 0.37
+     "eng": 569,
+     "comments": 177,
+     "x": 0.72
     },
     {
      "t": "2026-11-13 11:47",
      "dow": 4,
      "hour": 11,
      "type": "REELS",
-     "eng": 8478,
-     "comments": 2638,
-     "x": 8.95
-    },
-    {
-     "t": "2026-11-13 14:17",
-     "dow": 4,
-     "hour": 14,
-     "type": "REELS",
-     "eng": 11257,
-     "comments": 3335,
-     "x": 11.89
+     "eng": 15750,
+     "comments": 4924,
+     "x": 20.0
     },
     {
      "t": "2026-11-14 09:47",
      "dow": 5,
      "hour": 9,
      "type": "REELS",
-     "eng": 282,
-     "comments": 82,
-     "x": 0.3
+     "eng": 609,
+     "comments": 185,
+     "x": 0.77
     },
     {
      "t": "2026-11-14 12:37",
      "dow": 5,
      "hour": 12,
      "type": "REELS",
-     "eng": 4596,
-     "comments": 1404,
-     "x": 4.85
+     "eng": 7131,
+     "comments": 2198,
+     "x": 9.06
     },
     {
      "t": "2026-11-14 14:26",
      "dow": 5,
      "hour": 14,
      "type": "REELS",
-     "eng": 509,
-     "comments": 158,
-     "x": 0.54
+     "eng": 854,
+     "comments": 269,
+     "x": 1.08
     },
     {
      "t": "2026-11-15 16:13",
      "dow": 6,
      "hour": 16,
      "type": "REELS",
-     "eng": 602,
-     "comments": 186,
-     "x": 0.64
+     "eng": 3036,
+     "comments": 945,
+     "x": 3.86
     },
     {
      "t": "2026-11-15 17:09",
      "dow": 6,
      "hour": 17,
      "type": "REELS",
-     "eng": 151,
-     "comments": 41,
-     "x": 0.16
+     "eng": 2128,
+     "comments": 651,
+     "x": 2.7
+    },
+    {
+     "t": "2026-11-16 19:27",
+     "dow": 0,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 989,
+     "comments": 262,
+     "x": 1.26
+    },
+    {
+     "t": "2026-11-16 21:02",
+     "dow": 0,
+     "hour": 21,
+     "type": "REELS",
+     "eng": 624,
+     "comments": 197,
+     "x": 0.79
+    },
+    {
+     "t": "2026-11-16 22:22",
+     "dow": 0,
+     "hour": 22,
+     "type": "REELS",
+     "eng": 426,
+     "comments": 128,
+     "x": 0.54
+    },
+    {
+     "t": "2026-11-17 09:45",
+     "dow": 1,
+     "hour": 9,
+     "type": "REELS",
+     "eng": 1055,
+     "comments": 310,
+     "x": 1.34
+    },
+    {
+     "t": "2026-11-17 12:29",
+     "dow": 1,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 389,
+     "comments": 105,
+     "x": 0.49
+    },
+    {
+     "t": "2026-11-18 12:56",
+     "dow": 2,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 1559,
+     "comments": 420,
+     "x": 1.98
+    },
+    {
+     "t": "2026-11-18 14:06",
+     "dow": 2,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 1355,
+     "comments": 415,
+     "x": 1.72
+    },
+    {
+     "t": "2026-11-18 17:16",
+     "dow": 2,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 341,
+     "comments": 101,
+     "x": 0.43
+    },
+    {
+     "t": "2026-11-19 08:18",
+     "dow": 3,
+     "hour": 8,
+     "type": "REELS",
+     "eng": 281,
+     "comments": 85,
+     "x": 0.36
+    },
+    {
+     "t": "2026-11-19 11:09",
+     "dow": 3,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 789,
+     "comments": 232,
+     "x": 1.0
+    },
+    {
+     "t": "2026-11-19 14:51",
+     "dow": 3,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 2120,
+     "comments": 634,
+     "x": 2.69
+    },
+    {
+     "t": "2026-11-20 17:35",
+     "dow": 4,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 512,
+     "comments": 154,
+     "x": 0.65
+    },
+    {
+     "t": "2026-11-21 09:26",
+     "dow": 5,
+     "hour": 9,
+     "type": "REELS",
+     "eng": 217,
+     "comments": 65,
+     "x": 0.28
+    },
+    {
+     "t": "2026-11-22 17:19",
+     "dow": 6,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 412,
+     "comments": 119,
+     "x": 0.52
+    },
+    {
+     "t": "2026-11-23 07:41",
+     "dow": 0,
+     "hour": 7,
+     "type": "REELS",
+     "eng": 851,
+     "comments": 255,
+     "x": 1.08
+    },
+    {
+     "t": "2026-11-24 14:39",
+     "dow": 1,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 786,
+     "comments": 234,
+     "x": 1.0
+    },
+    {
+     "t": "2026-11-24 16:42",
+     "dow": 1,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 157,
+     "comments": 46,
+     "x": 0.2
+    },
+    {
+     "t": "2026-11-24 18:12",
+     "dow": 1,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 724,
+     "comments": 204,
+     "x": 0.92
+    },
+    {
+     "t": "2026-11-25 12:13",
+     "dow": 2,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 424,
+     "comments": 126,
+     "x": 0.54
+    },
+    {
+     "t": "2026-11-25 14:38",
+     "dow": 2,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 60,
+     "comments": 15,
+     "x": 0.08
+    },
+    {
+     "t": "2026-11-25 16:34",
+     "dow": 2,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 409,
+     "comments": 122,
+     "x": 0.52
+    },
+    {
+     "t": "2026-11-25 18:00",
+     "dow": 2,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 240,
+     "comments": 70,
+     "x": 0.3
+    },
+    {
+     "t": "2026-11-26 15:32",
+     "dow": 3,
+     "hour": 15,
+     "type": "REELS",
+     "eng": 387,
+     "comments": 113,
+     "x": 0.49
+    },
+    {
+     "t": "2026-11-26 17:07",
+     "dow": 3,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 642,
+     "comments": 200,
+     "x": 0.82
+    },
+    {
+     "t": "2026-11-26 18:31",
+     "dow": 3,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 90,
+     "comments": 22,
+     "x": 0.11
+    },
+    {
+     "t": "2026-11-27 16:29",
+     "dow": 4,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 451,
+     "comments": 138,
+     "x": 0.57
+    },
+    {
+     "t": "2026-11-27 19:27",
+     "dow": 4,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 8651,
+     "comments": 2652,
+     "x": 10.99
+    },
+    {
+     "t": "2026-11-27 20:46",
+     "dow": 4,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 298,
+     "comments": 82,
+     "x": 0.38
+    },
+    {
+     "t": "2026-11-29 18:21",
+     "dow": 6,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 3740,
+     "comments": 1106,
+     "x": 4.75
+    },
+    {
+     "t": "2026-11-29 19:58",
+     "dow": 6,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 896,
+     "comments": 269,
+     "x": 1.14
     }
    ]
   },
   "joshproductletter": {
-   "followers": 8029,
-   "media_count": 68,
+   "followers": 9032,
+   "media_count": 142,
    "n": 50,
-   "span_days": 17,
-   "per_week_all": 20.6,
+   "span_days": 8,
+   "per_week_all": 43.8,
    "per_week_last28d": 12.5,
-   "reels_share": 0.58,
+   "reels_share": 0.48,
    "rows": [
     {
-     "t": "2026-10-29 10:00",
-     "dow": 3,
-     "hour": 10,
-     "type": "REELS",
-     "eng": 366,
-     "comments": 115,
-     "x": 1.6
-    },
-    {
-     "t": "2026-10-30 08:02",
-     "dow": 4,
-     "hour": 8,
-     "type": "FEED",
-     "eng": 597,
-     "comments": 185,
-     "x": 2.61
-    },
-    {
-     "t": "2026-10-30 12:07",
-     "dow": 4,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 692,
-     "comments": 219,
-     "x": 3.02
-    },
-    {
-     "t": "2026-10-30 16:00",
-     "dow": 4,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 1271,
-     "comments": 401,
-     "x": 5.55
-    },
-    {
-     "t": "2026-10-31 08:03",
+     "t": "2026-11-21 11:05",
      "dow": 5,
-     "hour": 8,
+     "hour": 11,
      "type": "FEED",
-     "eng": 220,
-     "comments": 69,
-     "x": 0.96
+     "eng": 18,
+     "comments": 4,
+     "x": 0.49
     },
     {
-     "t": "2026-10-31 11:57",
+     "t": "2026-11-21 11:16",
      "dow": 5,
      "hour": 11,
      "type": "REELS",
-     "eng": 1492,
-     "comments": 463,
-     "x": 6.52
-    },
-    {
-     "t": "2026-11-01 11:01",
-     "dow": 6,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 666,
-     "comments": 210,
-     "x": 2.91
-    },
-    {
-     "t": "2026-11-02 11:06",
-     "dow": 0,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 241,
-     "comments": 74,
-     "x": 1.05
-    },
-    {
-     "t": "2026-11-02 17:53",
-     "dow": 0,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 2407,
-     "comments": 738,
-     "x": 10.51
-    },
-    {
-     "t": "2026-11-03 08:32",
-     "dow": 1,
-     "hour": 8,
-     "type": "REELS",
-     "eng": 491,
-     "comments": 152,
-     "x": 2.14
-    },
-    {
-     "t": "2026-11-03 13:30",
-     "dow": 1,
-     "hour": 13,
-     "type": "FEED",
-     "eng": 1351,
-     "comments": 420,
-     "x": 5.9
-    },
-    {
-     "t": "2026-11-04 12:40",
-     "dow": 2,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 149,
-     "comments": 44,
-     "x": 0.65
-    },
-    {
-     "t": "2026-11-04 16:58",
-     "dow": 2,
-     "hour": 16,
-     "type": "FEED",
-     "eng": 253,
-     "comments": 80,
-     "x": 1.1
-    },
-    {
-     "t": "2026-11-04 18:07",
-     "dow": 2,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 218,
-     "comments": 66,
-     "x": 0.95
-    },
-    {
-     "t": "2026-11-04 19:04",
-     "dow": 2,
-     "hour": 19,
-     "type": "FEED",
-     "eng": 324,
-     "comments": 99,
-     "x": 1.41
-    },
-    {
-     "t": "2026-11-05 11:13",
-     "dow": 3,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 57,
-     "comments": 18,
-     "x": 0.25
-    },
-    {
-     "t": "2026-11-05 12:13",
-     "dow": 3,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 63,
-     "comments": 18,
-     "x": 0.28
-    },
-    {
-     "t": "2026-11-05 18:15",
-     "dow": 3,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 368,
-     "comments": 112,
-     "x": 1.61
-    },
-    {
-     "t": "2026-11-06 12:05",
-     "dow": 4,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 491,
-     "comments": 152,
-     "x": 2.14
-    },
-    {
-     "t": "2026-11-06 15:03",
-     "dow": 4,
-     "hour": 15,
-     "type": "FEED",
-     "eng": 389,
-     "comments": 123,
-     "x": 1.7
-    },
-    {
-     "t": "2026-11-07 10:05",
-     "dow": 5,
-     "hour": 10,
-     "type": "FEED",
-     "eng": 408,
-     "comments": 128,
-     "x": 1.78
-    },
-    {
-     "t": "2026-11-08 18:15",
-     "dow": 6,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 165,
-     "comments": 50,
-     "x": 0.72
-    },
-    {
-     "t": "2026-11-09 20:28",
-     "dow": 0,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 90,
-     "comments": 25,
-     "x": 0.39
-    },
-    {
-     "t": "2026-11-10 17:28",
-     "dow": 1,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 26,
-     "comments": 5,
-     "x": 0.11
-    },
-    {
-     "t": "2026-11-10 20:20",
-     "dow": 1,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 363,
-     "comments": 111,
-     "x": 1.59
-    },
-    {
-     "t": "2026-11-11 11:02",
-     "dow": 2,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 712,
-     "comments": 223,
-     "x": 3.11
-    },
-    {
-     "t": "2026-11-11 13:08",
-     "dow": 2,
-     "hour": 13,
-     "type": "REELS",
-     "eng": 274,
-     "comments": 86,
-     "x": 1.2
-    },
-    {
-     "t": "2026-11-11 15:02",
-     "dow": 2,
-     "hour": 15,
-     "type": "FEED",
-     "eng": 75,
-     "comments": 22,
-     "x": 0.33
-    },
-    {
-     "t": "2026-11-11 20:17",
-     "dow": 2,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 417,
-     "comments": 125,
-     "x": 1.82
-    },
-    {
-     "t": "2026-11-12 11:10",
-     "dow": 3,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 576,
-     "comments": 180,
-     "x": 2.52
-    },
-    {
-     "t": "2026-11-12 14:29",
-     "dow": 3,
-     "hour": 14,
-     "type": "REELS",
-     "eng": 50,
+     "eng": 48,
      "comments": 15,
-     "x": 0.22
-    },
-    {
-     "t": "2026-11-12 15:04",
-     "dow": 3,
-     "hour": 15,
-     "type": "FEED",
-     "eng": 138,
-     "comments": 43,
-     "x": 0.6
-    },
-    {
-     "t": "2026-11-12 16:10",
-     "dow": 3,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 311,
-     "comments": 94,
-     "x": 1.36
-    },
-    {
-     "t": "2026-11-12 17:04",
-     "dow": 3,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 53,
-     "comments": 15,
-     "x": 0.23
-    },
-    {
-     "t": "2026-11-12 22:08",
-     "dow": 3,
-     "hour": 22,
-     "type": "FEED",
-     "eng": 78,
-     "comments": 20,
-     "x": 0.34
-    },
-    {
-     "t": "2026-11-12 23:04",
-     "dow": 3,
-     "hour": 23,
-     "type": "REELS",
-     "eng": 69,
-     "comments": 20,
-     "x": 0.3
-    },
-    {
-     "t": "2026-11-13 11:04",
-     "dow": 4,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 210,
-     "comments": 65,
-     "x": 0.92
-    },
-    {
-     "t": "2026-11-13 11:25",
-     "dow": 4,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 183,
-     "comments": 55,
-     "x": 0.8
-    },
-    {
-     "t": "2026-11-13 15:03",
-     "dow": 4,
-     "hour": 15,
-     "type": "FEED",
-     "eng": 70,
-     "comments": 21,
-     "x": 0.31
-    },
-    {
-     "t": "2026-11-13 16:07",
-     "dow": 4,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 25,
-     "comments": 8,
-     "x": 0.11
-    },
-    {
-     "t": "2026-11-13 19:03",
-     "dow": 4,
-     "hour": 19,
-     "type": "FEED",
-     "eng": 94,
-     "comments": 29,
-     "x": 0.41
-    },
-    {
-     "t": "2026-11-13 20:09",
-     "dow": 4,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 163,
-     "comments": 50,
-     "x": 0.71
-    },
-    {
-     "t": "2026-11-14 11:04",
-     "dow": 5,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 39,
-     "comments": 12,
-     "x": 0.17
-    },
-    {
-     "t": "2026-11-14 11:20",
-     "dow": 5,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 286,
-     "comments": 87,
-     "x": 1.25
-    },
-    {
-     "t": "2026-11-14 15:04",
-     "dow": 5,
-     "hour": 15,
-     "type": "FEED",
-     "eng": 302,
-     "comments": 95,
      "x": 1.32
     },
     {
-     "t": "2026-11-14 16:17",
+     "t": "2026-11-21 15:03",
+     "dow": 5,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 51,
+     "comments": 13,
+     "x": 1.4
+    },
+    {
+     "t": "2026-11-21 16:12",
      "dow": 5,
      "hour": 16,
      "type": "REELS",
-     "eng": 238,
-     "comments": 72,
-     "x": 1.04
+     "eng": 72,
+     "comments": 21,
+     "x": 1.97
     },
     {
-     "t": "2026-11-14 19:05",
+     "t": "2026-11-21 19:05",
      "dow": 5,
      "hour": 19,
      "type": "FEED",
-     "eng": 96,
-     "comments": 28,
-     "x": 0.42
+     "eng": 97,
+     "comments": 30,
+     "x": 2.66
     },
     {
-     "t": "2026-11-14 20:09",
+     "t": "2026-11-21 20:11",
      "dow": 5,
      "hour": 20,
      "type": "REELS",
-     "eng": 193,
-     "comments": 60,
-     "x": 0.84
+     "eng": 591,
+     "comments": 185,
+     "x": 16.19
     },
     {
-     "t": "2026-11-15 19:55",
+     "t": "2026-11-22 20:03",
+     "dow": 6,
+     "hour": 20,
+     "type": "FEED",
+     "eng": 35,
+     "comments": 9,
+     "x": 0.96
+    },
+    {
+     "t": "2026-11-22 20:15",
+     "dow": 6,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 82,
+     "comments": 24,
+     "x": 2.25
+    },
+    {
+     "t": "2026-11-22 21:07",
+     "dow": 6,
+     "hour": 21,
+     "type": "FEED",
+     "eng": 37,
+     "comments": 9,
+     "x": 1.01
+    },
+    {
+     "t": "2026-11-23 11:03",
+     "dow": 0,
+     "hour": 11,
+     "type": "FEED",
+     "eng": 55,
+     "comments": 15,
+     "x": 1.51
+    },
+    {
+     "t": "2026-11-23 11:18",
+     "dow": 0,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 13,
+     "comments": 4,
+     "x": 0.36
+    },
+    {
+     "t": "2026-11-23 15:04",
+     "dow": 0,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 38,
+     "comments": 7,
+     "x": 1.04
+    },
+    {
+     "t": "2026-11-23 16:12",
+     "dow": 0,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 59,
+     "comments": 17,
+     "x": 1.62
+    },
+    {
+     "t": "2026-11-23 19:03",
+     "dow": 0,
+     "hour": 19,
+     "type": "FEED",
+     "eng": 243,
+     "comments": 76,
+     "x": 6.66
+    },
+    {
+     "t": "2026-11-23 20:20",
+     "dow": 0,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 46,
+     "comments": 12,
+     "x": 1.26
+    },
+    {
+     "t": "2026-11-24 11:05",
+     "dow": 1,
+     "hour": 11,
+     "type": "FEED",
+     "eng": 14,
+     "comments": 2,
+     "x": 0.38
+    },
+    {
+     "t": "2026-11-24 11:30",
+     "dow": 1,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 198,
+     "comments": 61,
+     "x": 5.42
+    },
+    {
+     "t": "2026-11-24 15:06",
+     "dow": 1,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 98,
+     "comments": 30,
+     "x": 2.68
+    },
+    {
+     "t": "2026-11-24 16:25",
+     "dow": 1,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 115,
+     "comments": 33,
+     "x": 3.15
+    },
+    {
+     "t": "2026-11-24 19:03",
+     "dow": 1,
+     "hour": 19,
+     "type": "FEED",
+     "eng": 5,
+     "comments": 0,
+     "x": 0.14
+    },
+    {
+     "t": "2026-11-24 20:16",
+     "dow": 1,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 28,
+     "comments": 7,
+     "x": 0.77
+    },
+    {
+     "t": "2026-11-25 11:03",
+     "dow": 2,
+     "hour": 11,
+     "type": "FEED",
+     "eng": 215,
+     "comments": 62,
+     "x": 5.89
+    },
+    {
+     "t": "2026-11-25 11:15",
+     "dow": 2,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 47,
+     "comments": 14,
+     "x": 1.29
+    },
+    {
+     "t": "2026-11-25 15:03",
+     "dow": 2,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 11,
+     "comments": 1,
+     "x": 0.3
+    },
+    {
+     "t": "2026-11-25 16:12",
+     "dow": 2,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 91,
+     "comments": 29,
+     "x": 2.49
+    },
+    {
+     "t": "2026-11-25 19:03",
+     "dow": 2,
+     "hour": 19,
+     "type": "FEED",
+     "eng": 20,
+     "comments": 6,
+     "x": 0.55
+    },
+    {
+     "t": "2026-11-25 20:13",
+     "dow": 2,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 13,
+     "comments": 2,
+     "x": 0.36
+    },
+    {
+     "t": "2026-11-26 11:03",
+     "dow": 3,
+     "hour": 11,
+     "type": "FEED",
+     "eng": 83,
+     "comments": 20,
+     "x": 2.27
+    },
+    {
+     "t": "2026-11-26 11:19",
+     "dow": 3,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 16,
+     "comments": 2,
+     "x": 0.44
+    },
+    {
+     "t": "2026-11-26 15:05",
+     "dow": 3,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 50,
+     "comments": 15,
+     "x": 1.37
+    },
+    {
+     "t": "2026-11-26 16:26",
+     "dow": 3,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 39,
+     "comments": 10,
+     "x": 1.07
+    },
+    {
+     "t": "2026-11-26 19:03",
+     "dow": 3,
+     "hour": 19,
+     "type": "FEED",
+     "eng": 16,
+     "comments": 4,
+     "x": 0.44
+    },
+    {
+     "t": "2026-11-26 20:21",
+     "dow": 3,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 4,
+     "comments": 0,
+     "x": 0.11
+    },
+    {
+     "t": "2026-11-27 11:04",
+     "dow": 4,
+     "hour": 11,
+     "type": "FEED",
+     "eng": 158,
+     "comments": 40,
+     "x": 4.33
+    },
+    {
+     "t": "2026-11-27 11:20",
+     "dow": 4,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 14,
+     "comments": 4,
+     "x": 0.38
+    },
+    {
+     "t": "2026-11-27 15:05",
+     "dow": 4,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 36,
+     "comments": 8,
+     "x": 0.99
+    },
+    {
+     "t": "2026-11-27 16:18",
+     "dow": 4,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 23,
+     "comments": 6,
+     "x": 0.63
+    },
+    {
+     "t": "2026-11-27 19:03",
+     "dow": 4,
+     "hour": 19,
+     "type": "FEED",
+     "eng": 4,
+     "comments": 0,
+     "x": 0.11
+    },
+    {
+     "t": "2026-11-28 11:05",
+     "dow": 5,
+     "hour": 11,
+     "type": "FEED",
+     "eng": 29,
+     "comments": 8,
+     "x": 0.79
+    },
+    {
+     "t": "2026-11-28 11:24",
+     "dow": 5,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 40,
+     "comments": 11,
+     "x": 1.1
+    },
+    {
+     "t": "2026-11-28 15:04",
+     "dow": 5,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 31,
+     "comments": 8,
+     "x": 0.85
+    },
+    {
+     "t": "2026-11-28 16:12",
+     "dow": 5,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 17,
+     "comments": 4,
+     "x": 0.47
+    },
+    {
+     "t": "2026-11-28 19:06",
+     "dow": 5,
+     "hour": 19,
+     "type": "FEED",
+     "eng": 17,
+     "comments": 4,
+     "x": 0.47
+    },
+    {
+     "t": "2026-11-28 20:23",
+     "dow": 5,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 32,
+     "comments": 8,
+     "x": 0.88
+    },
+    {
+     "t": "2026-11-29 11:05",
+     "dow": 6,
+     "hour": 11,
+     "type": "FEED",
+     "eng": 4,
+     "comments": 0,
+     "x": 0.11
+    },
+    {
+     "t": "2026-11-29 11:20",
+     "dow": 6,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 42,
+     "comments": 11,
+     "x": 1.15
+    },
+    {
+     "t": "2026-11-29 15:05",
+     "dow": 6,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 32,
+     "comments": 9,
+     "x": 0.88
+    },
+    {
+     "t": "2026-11-29 16:12",
+     "dow": 6,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 57,
+     "comments": 17,
+     "x": 1.56
+    },
+    {
+     "t": "2026-11-29 19:05",
      "dow": 6,
      "hour": 19,
-     "type": "REELS",
-     "eng": 60,
-     "comments": 18,
-     "x": 0.26
+     "type": "FEED",
+     "eng": 26,
+     "comments": 6,
+     "x": 0.71
     },
     {
-     "t": "2026-11-15 23:06",
+     "t": "2026-11-29 20:19",
      "dow": 6,
-     "hour": 23,
+     "hour": 20,
      "type": "REELS",
-     "eng": 154,
-     "comments": 44,
-     "x": 0.67
+     "eng": 10,
+     "comments": 2,
+     "x": 0.27
     }
    ]
   },
   "trenddalkak.ai": {
-   "followers": 66723,
-   "media_count": 159,
+   "followers": 67185,
+   "media_count": 167,
    "n": 50,
-   "span_days": 63,
-   "per_week_all": 5.6,
-   "per_week_last28d": 5.8,
-   "reels_share": 0.32,
+   "span_days": 64,
+   "per_week_all": 5.5,
+   "per_week_last28d": 5.5,
+   "reels_share": 0.38,
    "rows": [
-    {
-     "t": "2026-09-11 18:08",
-     "dow": 4,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 4696,
-     "comments": 1231,
-     "x": 5.54
-    },
-    {
-     "t": "2026-09-14 11:52",
-     "dow": 0,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 512,
-     "comments": 115,
-     "x": 0.6
-    },
-    {
-     "t": "2026-09-15 11:08",
-     "dow": 1,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 1192,
-     "comments": 181,
-     "x": 1.41
-    },
-    {
-     "t": "2026-09-15 18:19",
-     "dow": 1,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 2925,
-     "comments": 838,
-     "x": 3.45
-    },
-    {
-     "t": "2026-09-16 11:49",
-     "dow": 2,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 4802,
-     "comments": 1389,
-     "x": 5.67
-    },
-    {
-     "t": "2026-09-17 17:40",
-     "dow": 3,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 3923,
-     "comments": 983,
-     "x": 4.63
-    },
-    {
-     "t": "2026-09-21 17:45",
-     "dow": 0,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 7580,
-     "comments": 1811,
-     "x": 8.94
-    },
-    {
-     "t": "2026-09-21 18:46",
-     "dow": 0,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 1569,
-     "comments": 45,
-     "x": 1.85
-    },
-    {
-     "t": "2026-09-22 20:11",
-     "dow": 1,
-     "hour": 20,
-     "type": "FEED",
-     "eng": 12622,
-     "comments": 3163,
-     "x": 14.89
-    },
-    {
-     "t": "2026-09-23 12:54",
-     "dow": 2,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 507,
-     "comments": 87,
-     "x": 0.6
-    },
-    {
-     "t": "2026-09-23 18:54",
-     "dow": 2,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 308,
-     "comments": 5,
-     "x": 0.36
-    },
     {
      "t": "2026-09-24 14:54",
      "dow": 3,
      "hour": 14,
      "type": "FEED",
-     "eng": 2845,
+     "eng": 2842,
      "comments": 756,
-     "x": 3.36
+     "x": 4.77
     },
     {
      "t": "2026-09-28 20:43",
      "dow": 0,
      "hour": 20,
      "type": "FEED",
-     "eng": 1433,
-     "comments": 432,
-     "x": 1.69
+     "eng": 1427,
+     "comments": 430,
+     "x": 2.39
     },
     {
      "t": "2026-09-29 18:33",
      "dow": 1,
      "hour": 18,
      "type": "REELS",
-     "eng": 4475,
-     "comments": 200,
-     "x": 5.28
+     "eng": 4487,
+     "comments": 204,
+     "x": 7.53
     },
     {
      "t": "2026-10-01 12:27",
      "dow": 3,
      "hour": 12,
      "type": "FEED",
-     "eng": 2684,
-     "comments": 664,
-     "x": 3.17
+     "eng": 2671,
+     "comments": 661,
+     "x": 4.48
     },
     {
      "t": "2026-10-01 18:24",
      "dow": 3,
      "hour": 18,
      "type": "FEED",
-     "eng": 1455,
-     "comments": 336,
-     "x": 1.72
+     "eng": 1450,
+     "comments": 335,
+     "x": 2.43
     },
     {
      "t": "2026-10-05 12:57",
      "dow": 0,
      "hour": 12,
      "type": "REELS",
-     "eng": 245,
+     "eng": 246,
      "comments": 58,
-     "x": 0.29
+     "x": 0.41
     },
     {
      "t": "2026-10-06 17:31",
@@ -4232,43 +4142,43 @@
      "type": "FEED",
      "eng": 903,
      "comments": 175,
-     "x": 1.07
+     "x": 1.52
     },
     {
      "t": "2026-10-07 10:58",
      "dow": 2,
      "hour": 10,
      "type": "REELS",
-     "eng": 3083,
+     "eng": 3084,
      "comments": 107,
-     "x": 3.64
+     "x": 5.17
     },
     {
      "t": "2026-10-12 19:14",
      "dow": 0,
      "hour": 19,
      "type": "REELS",
-     "eng": 713,
+     "eng": 715,
      "comments": 22,
-     "x": 0.84
+     "x": 1.2
     },
     {
      "t": "2026-10-12 21:04",
      "dow": 0,
      "hour": 21,
      "type": "FEED",
-     "eng": 7164,
-     "comments": 2090,
-     "x": 8.45
+     "eng": 7169,
+     "comments": 2093,
+     "x": 12.03
     },
     {
      "t": "2026-10-13 19:17",
      "dow": 1,
      "hour": 19,
      "type": "REELS",
-     "eng": 638,
+     "eng": 641,
      "comments": 28,
-     "x": 0.75
+     "x": 1.08
     },
     {
      "t": "2026-10-14 10:10",
@@ -4277,7 +4187,7 @@
      "type": "REELS",
      "eng": 238,
      "comments": 18,
-     "x": 0.28
+     "x": 0.4
     },
     {
      "t": "2026-10-14 11:10",
@@ -4286,7 +4196,7 @@
      "type": "FEED",
      "eng": 85,
      "comments": 3,
-     "x": 0.1
+     "x": 0.14
     },
     {
      "t": "2026-10-14 20:28",
@@ -4295,70 +4205,70 @@
      "type": "FEED",
      "eng": 1618,
      "comments": 311,
-     "x": 1.91
+     "x": 2.71
     },
     {
      "t": "2026-10-15 18:38",
      "dow": 3,
      "hour": 18,
      "type": "FEED",
-     "eng": 90,
+     "eng": 91,
      "comments": 7,
-     "x": 0.11
+     "x": 0.15
     },
     {
      "t": "2026-10-16 18:20",
      "dow": 4,
      "hour": 18,
      "type": "REELS",
-     "eng": 2014,
-     "comments": 533,
-     "x": 2.38
+     "eng": 2232,
+     "comments": 599,
+     "x": 3.74
     },
     {
      "t": "2026-10-20 18:33",
      "dow": 1,
      "hour": 18,
      "type": "FEED",
-     "eng": 3660,
-     "comments": 959,
-     "x": 4.32
+     "eng": 3695,
+     "comments": 970,
+     "x": 6.2
     },
     {
      "t": "2026-10-21 21:56",
      "dow": 2,
      "hour": 21,
      "type": "FEED",
-     "eng": 1130,
-     "comments": 293,
-     "x": 1.33
+     "eng": 1158,
+     "comments": 302,
+     "x": 1.94
     },
     {
      "t": "2026-10-22 18:35",
      "dow": 3,
      "hour": 18,
      "type": "FEED",
-     "eng": 402,
+     "eng": 401,
      "comments": 108,
-     "x": 0.47
+     "x": 0.67
     },
     {
      "t": "2026-10-23 18:17",
      "dow": 4,
      "hour": 18,
      "type": "FEED",
-     "eng": 1256,
+     "eng": 1258,
      "comments": 234,
-     "x": 1.48
+     "x": 2.11
     },
     {
      "t": "2026-10-26 17:03",
      "dow": 0,
      "hour": 17,
      "type": "REELS",
-     "eng": 247,
-     "comments": 63,
-     "x": 0.29
+     "eng": 268,
+     "comments": 69,
+     "x": 0.45
     },
     {
      "t": "2026-10-26 18:57",
@@ -4367,52 +4277,52 @@
      "type": "FEED",
      "eng": 293,
      "comments": 5,
-     "x": 0.35
+     "x": 0.49
     },
     {
      "t": "2026-10-27 16:13",
      "dow": 1,
      "hour": 16,
      "type": "FEED",
-     "eng": 669,
+     "eng": 676,
      "comments": 97,
-     "x": 0.79
+     "x": 1.13
     },
     {
      "t": "2026-10-28 12:51",
      "dow": 2,
      "hour": 12,
      "type": "FEED",
-     "eng": 338,
+     "eng": 339,
      "comments": 40,
-     "x": 0.4
+     "x": 0.57
     },
     {
      "t": "2026-10-29 12:19",
      "dow": 3,
      "hour": 12,
      "type": "REELS",
-     "eng": 145,
-     "comments": 36,
-     "x": 0.17
+     "eng": 157,
+     "comments": 40,
+     "x": 0.26
     },
     {
      "t": "2026-10-29 15:18",
      "dow": 3,
      "hour": 15,
      "type": "FEED",
-     "eng": 3726,
-     "comments": 942,
-     "x": 4.4
+     "eng": 3819,
+     "comments": 969,
+     "x": 6.41
     },
     {
      "t": "2026-10-31 18:17",
      "dow": 5,
      "hour": 18,
      "type": "FEED",
-     "eng": 4344,
-     "comments": 1018,
-     "x": 5.13
+     "eng": 4606,
+     "comments": 1069,
+     "x": 7.73
     },
     {
      "t": "2026-11-01 17:14",
@@ -4421,33 +4331,42 @@
      "type": "REELS",
      "eng": 26,
      "comments": 2,
-     "x": 0.03
+     "x": 0.04
     },
     {
      "t": "2026-11-03 08:00",
      "dow": 1,
      "hour": 8,
      "type": "REELS",
-     "eng": 536,
-     "comments": 107,
-     "x": 0.63
+     "eng": 551,
+     "comments": 111,
+     "x": 0.92
     },
     {
      "t": "2026-11-03 21:19",
      "dow": 1,
      "hour": 21,
      "type": "FEED",
-     "eng": 374,
-     "comments": 72,
-     "x": 0.44
+     "eng": 384,
+     "comments": 74,
+     "x": 0.64
     },
     {
      "t": "2026-11-06 21:16",
      "dow": 4,
      "hour": 21,
      "type": "FEED",
-     "eng": 483,
-     "comments": 90,
+     "eng": 532,
+     "comments": 97,
+     "x": 0.89
+    },
+    {
+     "t": "2026-11-09 18:00",
+     "dow": 0,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 338,
+     "comments": 29,
      "x": 0.57
     },
     {
@@ -4455,688 +4374,643 @@
      "dow": 1,
      "hour": 12,
      "type": "FEED",
-     "eng": 5185,
-     "comments": 1463,
-     "x": 6.12
+     "eng": 5297,
+     "comments": 1487,
+     "x": 8.89
     },
     {
      "t": "2026-11-10 18:47",
      "dow": 1,
      "hour": 18,
      "type": "FEED",
-     "eng": 58,
-     "comments": 9,
-     "x": 0.07
+     "eng": 66,
+     "comments": 10,
+     "x": 0.11
     },
     {
      "t": "2026-11-11 10:59",
      "dow": 2,
      "hour": 10,
      "type": "FEED",
-     "eng": 83,
-     "comments": 9,
-     "x": 0.1
+     "eng": 90,
+     "comments": 10,
+     "x": 0.15
     },
     {
      "t": "2026-11-11 19:03",
      "dow": 2,
      "hour": 19,
      "type": "REELS",
-     "eng": 1087,
-     "comments": 279,
-     "x": 1.28
+     "eng": 1239,
+     "comments": 317,
+     "x": 2.08
     },
     {
      "t": "2026-11-11 19:19",
      "dow": 2,
      "hour": 19,
      "type": "REELS",
-     "eng": 13,
-     "comments": 2,
-     "x": 0.02
+     "eng": 17,
+     "comments": 3,
+     "x": 0.03
     },
     {
      "t": "2026-11-12 14:34",
      "dow": 3,
      "hour": 14,
      "type": "FEED",
-     "eng": 792,
-     "comments": 212,
-     "x": 0.93
-    },
-    {
-     "t": "2026-11-13 18:25",
-     "dow": 4,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 48,
-     "comments": 3,
-     "x": 0.06
+     "eng": 974,
+     "comments": 262,
+     "x": 1.63
     },
     {
      "t": "2026-11-13 19:56",
      "dow": 4,
      "hour": 19,
      "type": "FEED",
-     "eng": 314,
+     "eng": 385,
+     "comments": 7,
+     "x": 0.65
+    },
+    {
+     "t": "2026-11-18 13:00",
+     "dow": 2,
+     "hour": 13,
+     "type": "FEED",
+     "eng": 1007,
+     "comments": 125,
+     "x": 1.69
+    },
+    {
+     "t": "2026-11-18 19:27",
+     "dow": 2,
+     "hour": 19,
+     "type": "FEED",
+     "eng": 3898,
+     "comments": 1172,
+     "x": 6.54
+    },
+    {
+     "t": "2026-11-19 20:07",
+     "dow": 3,
+     "hour": 20,
+     "type": "FEED",
+     "eng": 402,
+     "comments": 56,
+     "x": 0.67
+    },
+    {
+     "t": "2026-11-20 12:37",
+     "dow": 4,
+     "hour": 12,
+     "type": "FEED",
+     "eng": 143,
+     "comments": 5,
+     "x": 0.24
+    },
+    {
+     "t": "2026-11-20 19:35",
+     "dow": 4,
+     "hour": 19,
+     "type": "FEED",
+     "eng": 1091,
+     "comments": 316,
+     "x": 1.83
+    },
+    {
+     "t": "2026-11-23 20:32",
+     "dow": 0,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 191,
      "comments": 6,
-     "x": 0.37
+     "x": 0.32
+    },
+    {
+     "t": "2026-11-23 21:18",
+     "dow": 0,
+     "hour": 21,
+     "type": "REELS",
+     "eng": 410,
+     "comments": 14,
+     "x": 0.69
+    },
+    {
+     "t": "2026-11-23 21:34",
+     "dow": 0,
+     "hour": 21,
+     "type": "REELS",
+     "eng": 74,
+     "comments": 2,
+     "x": 0.12
+    },
+    {
+     "t": "2026-11-24 18:52",
+     "dow": 1,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 325,
+     "comments": 87,
+     "x": 0.55
+    },
+    {
+     "t": "2026-11-25 08:00",
+     "dow": 2,
+     "hour": 8,
+     "type": "REELS",
+     "eng": 2190,
+     "comments": 35,
+     "x": 3.67
+    },
+    {
+     "t": "2026-11-27 19:27",
+     "dow": 4,
+     "hour": 19,
+     "type": "FEED",
+     "eng": 407,
+     "comments": 111,
+     "x": 0.68
     }
    ]
   },
   "prompt_what": {
-   "followers": 250290,
-   "media_count": 488,
+   "followers": 265710,
+   "media_count": 532,
    "n": 50,
-   "span_days": 11,
-   "per_week_all": 31.8,
+   "span_days": 9,
+   "per_week_all": 38.9,
    "per_week_last28d": 12.5,
-   "reels_share": 0.64,
+   "reels_share": 0.68,
    "rows": [
     {
-     "t": "2026-11-04 17:55",
-     "dow": 2,
-     "hour": 17,
+     "t": "2026-11-20 18:54",
+     "dow": 4,
+     "hour": 18,
      "type": "REELS",
-     "eng": 184,
-     "comments": 34,
-     "x": 0.32
-    },
-    {
-     "t": "2026-11-04 21:07",
-     "dow": 2,
-     "hour": 21,
-     "type": "FEED",
-     "eng": 2602,
-     "comments": 552,
-     "x": 4.59
-    },
-    {
-     "t": "2026-11-05 07:37",
-     "dow": 3,
-     "hour": 7,
-     "type": "FEED",
-     "eng": 2061,
-     "comments": 372,
-     "x": 3.63
-    },
-    {
-     "t": "2026-11-05 12:04",
-     "dow": 3,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 554,
-     "comments": 137,
-     "x": 0.98
-    },
-    {
-     "t": "2026-11-05 16:30",
-     "dow": 3,
-     "hour": 16,
-     "type": "FEED",
-     "eng": 735,
-     "comments": 139,
-     "x": 1.3
-    },
-    {
-     "t": "2026-11-05 17:22",
-     "dow": 3,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 7,
+     "eng": 5,
      "comments": 1,
      "x": 0.01
     },
     {
-     "t": "2026-11-05 21:59",
+     "t": "2026-11-20 19:08",
+     "dow": 4,
+     "hour": 19,
+     "type": "FEED",
+     "eng": 240,
+     "comments": 45,
+     "x": 0.48
+    },
+    {
+     "t": "2026-11-21 12:25",
+     "dow": 5,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 57,
+     "comments": 2,
+     "x": 0.11
+    },
+    {
+     "t": "2026-11-21 14:53",
+     "dow": 5,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 13,
+     "comments": 0,
+     "x": 0.03
+    },
+    {
+     "t": "2026-11-21 18:19",
+     "dow": 5,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 1548,
+     "comments": 265,
+     "x": 3.1
+    },
+    {
+     "t": "2026-11-21 19:04",
+     "dow": 5,
+     "hour": 19,
+     "type": "FEED",
+     "eng": 419,
+     "comments": 11,
+     "x": 0.84
+    },
+    {
+     "t": "2026-11-22 12:49",
+     "dow": 6,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 7941,
+     "comments": 1953,
+     "x": 15.9
+    },
+    {
+     "t": "2026-11-22 13:05",
+     "dow": 6,
+     "hour": 13,
+     "type": "FEED",
+     "eng": 577,
+     "comments": 136,
+     "x": 1.16
+    },
+    {
+     "t": "2026-11-22 22:05",
+     "dow": 6,
+     "hour": 22,
+     "type": "FEED",
+     "eng": 697,
+     "comments": 77,
+     "x": 1.4
+    },
+    {
+     "t": "2026-11-23 12:29",
+     "dow": 0,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 11,
+     "comments": 2,
+     "x": 0.02
+    },
+    {
+     "t": "2026-11-23 14:16",
+     "dow": 0,
+     "hour": 14,
+     "type": "FEED",
+     "eng": 1237,
+     "comments": 215,
+     "x": 2.48
+    },
+    {
+     "t": "2026-11-23 17:13",
+     "dow": 0,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 1098,
+     "comments": 240,
+     "x": 2.2
+    },
+    {
+     "t": "2026-11-23 17:30",
+     "dow": 0,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 575,
+     "comments": 163,
+     "x": 1.15
+    },
+    {
+     "t": "2026-11-24 14:27",
+     "dow": 1,
+     "hour": 14,
+     "type": "FEED",
+     "eng": 1511,
+     "comments": 348,
+     "x": 3.03
+    },
+    {
+     "t": "2026-11-24 16:18",
+     "dow": 1,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 307,
+     "comments": 58,
+     "x": 0.61
+    },
+    {
+     "t": "2026-11-24 19:04",
+     "dow": 1,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 1993,
+     "comments": 499,
+     "x": 3.99
+    },
+    {
+     "t": "2026-11-24 19:30",
+     "dow": 1,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 2839,
+     "comments": 746,
+     "x": 5.68
+    },
+    {
+     "t": "2026-11-24 21:02",
+     "dow": 1,
+     "hour": 21,
+     "type": "REELS",
+     "eng": 100,
+     "comments": 14,
+     "x": 0.2
+    },
+    {
+     "t": "2026-11-24 22:04",
+     "dow": 1,
+     "hour": 22,
+     "type": "REELS",
+     "eng": 11,
+     "comments": 3,
+     "x": 0.02
+    },
+    {
+     "t": "2026-11-25 09:03",
+     "dow": 2,
+     "hour": 9,
+     "type": "REELS",
+     "eng": 171,
+     "comments": 38,
+     "x": 0.34
+    },
+    {
+     "t": "2026-11-25 11:32",
+     "dow": 2,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 42,
+     "comments": 11,
+     "x": 0.08
+    },
+    {
+     "t": "2026-11-25 12:39",
+     "dow": 2,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 325,
+     "comments": 90,
+     "x": 0.65
+    },
+    {
+     "t": "2026-11-25 15:47",
+     "dow": 2,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 3141,
+     "comments": 495,
+     "x": 6.29
+    },
+    {
+     "t": "2026-11-25 16:38",
+     "dow": 2,
+     "hour": 16,
+     "type": "FEED",
+     "eng": 13953,
+     "comments": 3521,
+     "x": 27.93
+    },
+    {
+     "t": "2026-11-25 19:03",
+     "dow": 2,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 7083,
+     "comments": 1929,
+     "x": 14.18
+    },
+    {
+     "t": "2026-11-25 19:24",
+     "dow": 2,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 99,
+     "comments": 23,
+     "x": 0.2
+    },
+    {
+     "t": "2026-11-26 09:47",
+     "dow": 3,
+     "hour": 9,
+     "type": "REELS",
+     "eng": 1838,
+     "comments": 482,
+     "x": 3.68
+    },
+    {
+     "t": "2026-11-26 12:25",
+     "dow": 3,
+     "hour": 12,
+     "type": "FEED",
+     "eng": 560,
+     "comments": 121,
+     "x": 1.12
+    },
+    {
+     "t": "2026-11-26 18:19",
+     "dow": 3,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 112,
+     "comments": 19,
+     "x": 0.22
+    },
+    {
+     "t": "2026-11-26 19:08",
+     "dow": 3,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 442,
+     "comments": 116,
+     "x": 0.88
+    },
+    {
+     "t": "2026-11-26 21:04",
      "dow": 3,
      "hour": 21,
      "type": "REELS",
-     "eng": 581,
-     "comments": 152,
-     "x": 1.02
+     "eng": 368,
+     "comments": 107,
+     "x": 0.74
     },
     {
-     "t": "2026-11-06 10:38",
+     "t": "2026-11-27 04:28",
      "dow": 4,
-     "hour": 10,
+     "hour": 4,
      "type": "REELS",
-     "eng": 932,
-     "comments": 281,
-     "x": 1.64
+     "eng": 1154,
+     "comments": 329,
+     "x": 2.31
     },
     {
-     "t": "2026-11-06 13:36",
+     "t": "2026-11-27 11:19",
+     "dow": 4,
+     "hour": 11,
+     "type": "FEED",
+     "eng": 652,
+     "comments": 168,
+     "x": 1.31
+    },
+    {
+     "t": "2026-11-27 13:46",
      "dow": 4,
      "hour": 13,
      "type": "REELS",
-     "eng": 21,
+     "eng": 557,
+     "comments": 152,
+     "x": 1.12
+    },
+    {
+     "t": "2026-11-27 19:03",
+     "dow": 4,
+     "hour": 19,
+     "type": "REELS",
+     "eng": 173,
+     "comments": 43,
+     "x": 0.35
+    },
+    {
+     "t": "2026-11-27 20:36",
+     "dow": 4,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 10,
+     "comments": 1,
+     "x": 0.02
+    },
+    {
+     "t": "2026-11-27 21:04",
+     "dow": 4,
+     "hour": 21,
+     "type": "REELS",
+     "eng": 97,
+     "comments": 20,
+     "x": 0.19
+    },
+    {
+     "t": "2026-11-28 11:14",
+     "dow": 5,
+     "hour": 11,
+     "type": "REELS",
+     "eng": 20,
      "comments": 3,
      "x": 0.04
     },
     {
-     "t": "2026-11-06 19:37",
-     "dow": 4,
-     "hour": 19,
-     "type": "FEED",
-     "eng": 148,
-     "comments": 26,
-     "x": 0.26
-    },
-    {
-     "t": "2026-11-07 15:16",
+     "t": "2026-11-28 14:03",
      "dow": 5,
-     "hour": 15,
-     "type": "REELS",
-     "eng": 5362,
-     "comments": 1653,
-     "x": 9.45
-    },
-    {
-     "t": "2026-11-07 19:59",
-     "dow": 5,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 1657,
-     "comments": 486,
-     "x": 2.92
-    },
-    {
-     "t": "2026-11-07 20:07",
-     "dow": 5,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 1,
-     "comments": 0,
-     "x": 0.0
-    },
-    {
-     "t": "2026-11-08 09:09",
-     "dow": 6,
-     "hour": 9,
-     "type": "REELS",
-     "eng": 738,
-     "comments": 209,
-     "x": 1.3
-    },
-    {
-     "t": "2026-11-08 15:01",
-     "dow": 6,
-     "hour": 15,
-     "type": "FEED",
-     "eng": 913,
-     "comments": 58,
-     "x": 1.61
-    },
-    {
-     "t": "2026-11-09 01:02",
-     "dow": 0,
-     "hour": 1,
-     "type": "REELS",
-     "eng": 158,
-     "comments": 30,
-     "x": 0.28
-    },
-    {
-     "t": "2026-11-09 13:35",
-     "dow": 0,
-     "hour": 13,
-     "type": "REELS",
-     "eng": 71,
-     "comments": 15,
-     "x": 0.13
-    },
-    {
-     "t": "2026-11-09 15:59",
-     "dow": 0,
-     "hour": 15,
-     "type": "FEED",
-     "eng": 9113,
-     "comments": 2543,
-     "x": 16.06
-    },
-    {
-     "t": "2026-11-09 19:49",
-     "dow": 0,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 66200,
-     "comments": 145,
-     "x": 116.65
-    },
-    {
-     "t": "2026-11-09 20:04",
-     "dow": 0,
-     "hour": 20,
-     "type": "FEED",
-     "eng": 1086,
-     "comments": 83,
-     "x": 1.91
-    },
-    {
-     "t": "2026-11-10 08:41",
-     "dow": 1,
-     "hour": 8,
-     "type": "FEED",
-     "eng": 1030,
-     "comments": 181,
-     "x": 1.81
-    },
-    {
-     "t": "2026-11-10 10:42",
-     "dow": 1,
-     "hour": 10,
-     "type": "REELS",
-     "eng": 3628,
-     "comments": 1008,
-     "x": 6.39
-    },
-    {
-     "t": "2026-11-10 12:47",
-     "dow": 1,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 4867,
-     "comments": 646,
-     "x": 8.58
-    },
-    {
-     "t": "2026-11-10 14:08",
-     "dow": 1,
      "hour": 14,
-     "type": "REELS",
-     "eng": 1,
-     "comments": 0,
-     "x": 0.0
-    },
-    {
-     "t": "2026-11-10 20:01",
-     "dow": 1,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 6810,
-     "comments": 1122,
-     "x": 12.0
-    },
-    {
-     "t": "2026-11-10 20:45",
-     "dow": 1,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 86,
-     "comments": 17,
-     "x": 0.15
-    },
-    {
-     "t": "2026-11-11 11:02",
-     "dow": 2,
-     "hour": 11,
-     "type": "FEED",
-     "eng": 1642,
-     "comments": 349,
-     "x": 2.89
-    },
-    {
-     "t": "2026-11-11 12:06",
-     "dow": 2,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 960,
-     "comments": 124,
-     "x": 1.69
-    },
-    {
-     "t": "2026-11-11 12:46",
-     "dow": 2,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 461,
-     "comments": 90,
-     "x": 0.81
-    },
-    {
-     "t": "2026-11-11 14:15",
-     "dow": 2,
-     "hour": 14,
-     "type": "FEED",
-     "eng": 660,
-     "comments": 83,
-     "x": 1.16
-    },
-    {
-     "t": "2026-11-11 21:14",
-     "dow": 2,
-     "hour": 21,
-     "type": "FEED",
-     "eng": 730,
-     "comments": 102,
-     "x": 1.29
-    },
-    {
-     "t": "2026-11-12 06:54",
-     "dow": 3,
-     "hour": 6,
-     "type": "REELS",
-     "eng": 90,
-     "comments": 1,
-     "x": 0.16
-    },
-    {
-     "t": "2026-11-12 11:30",
-     "dow": 3,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 133,
-     "comments": 32,
-     "x": 0.23
-    },
-    {
-     "t": "2026-11-12 17:29",
-     "dow": 3,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 49,
-     "comments": 9,
-     "x": 0.09
-    },
-    {
-     "t": "2026-11-12 18:24",
-     "dow": 3,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 1395,
-     "comments": 171,
-     "x": 2.46
-    },
-    {
-     "t": "2026-11-12 21:53",
-     "dow": 3,
-     "hour": 21,
-     "type": "REELS",
-     "eng": 152,
-     "comments": 35,
-     "x": 0.27
-    },
-    {
-     "t": "2026-11-13 06:46",
-     "dow": 4,
-     "hour": 6,
-     "type": "REELS",
-     "eng": 41,
-     "comments": 6,
-     "x": 0.07
-    },
-    {
-     "t": "2026-11-13 07:58",
-     "dow": 4,
-     "hour": 7,
      "type": "REELS",
      "eng": 4,
      "comments": 1,
      "x": 0.01
     },
     {
-     "t": "2026-11-13 10:15",
-     "dow": 4,
+     "t": "2026-11-28 17:02",
+     "dow": 5,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 3263,
+     "comments": 460,
+     "x": 6.53
+    },
+    {
+     "t": "2026-11-28 17:32",
+     "dow": 5,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 769,
+     "comments": 196,
+     "x": 1.54
+    },
+    {
+     "t": "2026-11-28 18:23",
+     "dow": 5,
+     "hour": 18,
+     "type": "FEED",
+     "eng": 1089,
+     "comments": 97,
+     "x": 2.18
+    },
+    {
+     "t": "2026-11-28 20:02",
+     "dow": 5,
+     "hour": 20,
+     "type": "REELS",
+     "eng": 1,
+     "comments": 0,
+     "x": 0.0
+    },
+    {
+     "t": "2026-11-29 10:49",
+     "dow": 6,
      "hour": 10,
      "type": "REELS",
-     "eng": 33,
-     "comments": 5,
-     "x": 0.06
+     "eng": 1,
+     "comments": 0,
+     "x": 0.0
     },
     {
-     "t": "2026-11-13 12:27",
-     "dow": 4,
-     "hour": 12,
-     "type": "FEED",
-     "eng": 2472,
-     "comments": 347,
-     "x": 4.36
-    },
-    {
-     "t": "2026-11-13 14:59",
-     "dow": 4,
-     "hour": 14,
-     "type": "REELS",
-     "eng": 205,
-     "comments": 47,
-     "x": 0.36
-    },
-    {
-     "t": "2026-11-13 21:55",
-     "dow": 4,
-     "hour": 21,
-     "type": "REELS",
-     "eng": 7,
-     "comments": 2,
-     "x": 0.01
-    },
-    {
-     "t": "2026-11-14 11:17",
-     "dow": 5,
+     "t": "2026-11-29 11:50",
+     "dow": 6,
      "hour": 11,
-     "type": "REELS",
-     "eng": 3725,
-     "comments": 817,
-     "x": 6.56
-    },
-    {
-     "t": "2026-11-14 18:29",
-     "dow": 5,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 87,
-     "comments": 20,
-     "x": 0.15
-    },
-    {
-     "t": "2026-11-14 18:39",
-     "dow": 5,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 9,
-     "comments": 2,
-     "x": 0.02
-    },
-    {
-     "t": "2026-11-15 09:14",
-     "dow": 6,
-     "hour": 9,
      "type": "FEED",
-     "eng": 80,
-     "comments": 3,
-     "x": 0.14
+     "eng": 1054,
+     "comments": 124,
+     "x": 2.11
     },
     {
-     "t": "2026-11-15 12:57",
+     "t": "2026-11-29 12:28",
      "dow": 6,
      "hour": 12,
      "type": "REELS",
-     "eng": 1468,
-     "comments": 438,
-     "x": 2.59
+     "eng": 25,
+     "comments": 2,
+     "x": 0.05
     },
     {
-     "t": "2026-11-15 18:28",
+     "t": "2026-11-29 15:02",
+     "dow": 6,
+     "hour": 15,
+     "type": "REELS",
+     "eng": 1584,
+     "comments": 131,
+     "x": 3.17
+    },
+    {
+     "t": "2026-11-29 16:23",
+     "dow": 6,
+     "hour": 16,
+     "type": "FEED",
+     "eng": 693,
+     "comments": 42,
+     "x": 1.39
+    },
+    {
+     "t": "2026-11-29 18:20",
      "dow": 6,
      "hour": 18,
      "type": "FEED",
-     "eng": 1159,
-     "comments": 290,
-     "x": 2.04
+     "eng": 8626,
+     "comments": 968,
+     "x": 17.27
     },
     {
-     "t": "2026-11-15 19:43",
+     "t": "2026-11-29 22:08",
      "dow": 6,
-     "hour": 19,
-     "type": "REELS",
-     "eng": 147,
-     "comments": 18,
-     "x": 0.26
-    },
-    {
-     "t": "2026-11-15 21:21",
-     "dow": 6,
-     "hour": 21,
+     "hour": 22,
      "type": "FEED",
-     "eng": 179,
-     "comments": 5,
+     "eng": 161,
+     "comments": 8,
      "x": 0.32
     }
    ]
   },
   "roy.branding": {
-   "followers": 49300,
-   "media_count": 50,
+   "followers": 58445,
+   "media_count": 60,
    "n": 50,
-   "span_days": 95,
-   "per_week_all": 3.7,
-   "per_week_last28d": 3.5,
+   "span_days": 80,
+   "per_week_all": 4.4,
+   "per_week_last28d": 5.8,
    "reels_share": 0.98,
    "rows": [
-    {
-     "t": "2026-08-10 10:15",
-     "dow": 0,
-     "hour": 10,
-     "type": "REELS",
-     "eng": 1473,
-     "comments": 228,
-     "x": 1.26
-    },
-    {
-     "t": "2026-08-11 17:34",
-     "dow": 1,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 1302,
-     "comments": 82,
-     "x": 1.11
-    },
-    {
-     "t": "2026-08-12 12:18",
-     "dow": 2,
-     "hour": 12,
-     "type": "REELS",
-     "eng": 5805,
-     "comments": 1459,
-     "x": 4.97
-    },
-    {
-     "t": "2026-08-13 16:14",
-     "dow": 3,
-     "hour": 16,
-     "type": "REELS",
-     "eng": 3563,
-     "comments": 157,
-     "x": 3.05
-    },
-    {
-     "t": "2026-08-14 20:18",
-     "dow": 4,
-     "hour": 20,
-     "type": "REELS",
-     "eng": 142,
-     "comments": 9,
-     "x": 0.12
-    },
-    {
-     "t": "2026-08-17 10:20",
-     "dow": 0,
-     "hour": 10,
-     "type": "REELS",
-     "eng": 70456,
-     "comments": 19973,
-     "x": 60.3
-    },
-    {
-     "t": "2026-08-19 11:01",
-     "dow": 2,
-     "hour": 11,
-     "type": "REELS",
-     "eng": 44666,
-     "comments": 14013,
-     "x": 38.23
-    },
-    {
-     "t": "2026-08-23 13:05",
-     "dow": 6,
-     "hour": 13,
-     "type": "REELS",
-     "eng": 386,
-     "comments": 12,
-     "x": 0.33
-    },
-    {
-     "t": "2026-08-24 18:35",
-     "dow": 0,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 2452,
-     "comments": 179,
-     "x": 2.1
-    },
-    {
-     "t": "2026-08-26 17:41",
-     "dow": 2,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 6952,
-     "comments": 1960,
-     "x": 5.95
-    },
-    {
-     "t": "2026-08-28 14:47",
-     "dow": 4,
-     "hour": 14,
-     "type": "REELS",
-     "eng": 18392,
-     "comments": 4524,
-     "x": 15.74
-    },
-    {
-     "t": "2026-08-30 17:52",
-     "dow": 6,
-     "hour": 17,
-     "type": "REELS",
-     "eng": 1143,
-     "comments": 167,
-     "x": 0.98
-    },
-    {
-     "t": "2026-09-02 18:01",
-     "dow": 2,
-     "hour": 18,
-     "type": "REELS",
-     "eng": 8230,
-     "comments": 238,
-     "x": 7.04
-    },
-    {
-     "t": "2026-09-03 15:12",
-     "dow": 3,
-     "hour": 15,
-     "type": "REELS",
-     "eng": 6426,
-     "comments": 197,
-     "x": 5.5
-    },
-    {
-     "t": "2026-09-07 10:23",
-     "dow": 0,
-     "hour": 10,
-     "type": "REELS",
-     "eng": 954,
-     "comments": 39,
-     "x": 0.82
-    },
     {
      "t": "2026-09-09 12:13",
      "dow": 2,
      "hour": 12,
      "type": "REELS",
-     "eng": 1194,
-     "comments": 57,
-     "x": 1.02
+     "eng": 1222,
+     "comments": 59,
+     "x": 1.66
     },
     {
      "t": "2026-09-11 14:34",
@@ -5145,16 +5019,16 @@
      "type": "REELS",
      "eng": 6301,
      "comments": 1910,
-     "x": 5.39
+     "x": 8.56
     },
     {
      "t": "2026-09-12 13:29",
      "dow": 5,
      "hour": 13,
      "type": "REELS",
-     "eng": 1855,
-     "comments": 48,
-     "x": 1.59
+     "eng": 1884,
+     "comments": 51,
+     "x": 2.56
     },
     {
      "t": "2026-09-13 15:57",
@@ -5163,124 +5037,124 @@
      "type": "REELS",
      "eng": 699,
      "comments": 91,
-     "x": 0.6
+     "x": 0.95
     },
     {
      "t": "2026-09-15 14:31",
      "dow": 1,
      "hour": 14,
      "type": "REELS",
-     "eng": 2379,
-     "comments": 731,
-     "x": 2.04
+     "eng": 2387,
+     "comments": 734,
+     "x": 3.24
     },
     {
      "t": "2026-09-17 18:01",
      "dow": 3,
      "hour": 18,
      "type": "REELS",
-     "eng": 15919,
-     "comments": 4878,
-     "x": 13.62
+     "eng": 16114,
+     "comments": 4936,
+     "x": 21.89
     },
     {
      "t": "2026-09-20 17:19",
      "dow": 6,
      "hour": 17,
      "type": "FEED",
-     "eng": 107,
+     "eng": 112,
      "comments": 6,
-     "x": 0.09
+     "x": 0.15
     },
     {
      "t": "2026-09-21 18:04",
      "dow": 0,
      "hour": 18,
      "type": "REELS",
-     "eng": 598,
-     "comments": 21,
-     "x": 0.51
+     "eng": 604,
+     "comments": 22,
+     "x": 0.82
     },
     {
      "t": "2026-09-22 12:23",
      "dow": 1,
      "hour": 12,
      "type": "REELS",
-     "eng": 14259,
-     "comments": 4215,
-     "x": 12.2
+     "eng": 14896,
+     "comments": 4399,
+     "x": 20.24
     },
     {
      "t": "2026-09-22 12:30",
      "dow": 1,
      "hour": 12,
      "type": "REELS",
-     "eng": 8695,
-     "comments": 2567,
-     "x": 7.44
+     "eng": 10422,
+     "comments": 3071,
+     "x": 14.16
     },
     {
      "t": "2026-09-23 13:11",
      "dow": 2,
      "hour": 13,
      "type": "REELS",
-     "eng": 6540,
-     "comments": 1946,
-     "x": 5.6
+     "eng": 6980,
+     "comments": 2070,
+     "x": 9.48
     },
     {
      "t": "2026-09-25 17:46",
      "dow": 4,
      "hour": 17,
      "type": "REELS",
-     "eng": 673,
-     "comments": 46,
-     "x": 0.58
+     "eng": 675,
+     "comments": 47,
+     "x": 0.92
     },
     {
      "t": "2026-09-29 19:56",
      "dow": 1,
      "hour": 19,
      "type": "REELS",
-     "eng": 297,
-     "comments": 14,
-     "x": 0.25
+     "eng": 304,
+     "comments": 16,
+     "x": 0.41
     },
     {
      "t": "2026-09-30 18:19",
      "dow": 2,
      "hour": 18,
      "type": "REELS",
-     "eng": 3106,
-     "comments": 902,
-     "x": 2.66
+     "eng": 3160,
+     "comments": 918,
+     "x": 4.29
     },
     {
      "t": "2026-10-02 19:07",
      "dow": 4,
      "hour": 19,
      "type": "REELS",
-     "eng": 2852,
-     "comments": 370,
-     "x": 2.44
+     "eng": 2992,
+     "comments": 398,
+     "x": 4.07
     },
     {
      "t": "2026-10-05 15:47",
      "dow": 0,
      "hour": 15,
      "type": "REELS",
-     "eng": 3906,
-     "comments": 619,
-     "x": 3.34
+     "eng": 4124,
+     "comments": 669,
+     "x": 5.6
     },
     {
      "t": "2026-10-08 18:28",
      "dow": 3,
      "hour": 18,
      "type": "REELS",
-     "eng": 596,
-     "comments": 53,
-     "x": 0.51
+     "eng": 648,
+     "comments": 61,
+     "x": 0.88
     },
     {
      "t": "2026-10-10 17:23",
@@ -5289,244 +5163,307 @@
      "type": "REELS",
      "eng": 150,
      "comments": 9,
-     "x": 0.13
+     "x": 0.2
     },
     {
      "t": "2026-10-11 18:26",
      "dow": 6,
      "hour": 18,
      "type": "REELS",
-     "eng": 241,
-     "comments": 17,
-     "x": 0.21
+     "eng": 249,
+     "comments": 19,
+     "x": 0.34
     },
     {
      "t": "2026-10-13 13:23",
      "dow": 1,
      "hour": 13,
      "type": "REELS",
-     "eng": 511,
-     "comments": 63,
-     "x": 0.44
+     "eng": 524,
+     "comments": 66,
+     "x": 0.71
     },
     {
      "t": "2026-10-14 18:22",
      "dow": 2,
      "hour": 18,
      "type": "REELS",
-     "eng": 744,
-     "comments": 62,
-     "x": 0.64
+     "eng": 784,
+     "comments": 64,
+     "x": 1.07
     },
     {
      "t": "2026-10-19 10:40",
      "dow": 0,
      "hour": 10,
      "type": "REELS",
-     "eng": 125,
+     "eng": 127,
      "comments": 6,
-     "x": 0.11
+     "x": 0.17
     },
     {
      "t": "2026-10-21 20:05",
      "dow": 2,
      "hour": 20,
      "type": "REELS",
-     "eng": 705,
-     "comments": 200,
-     "x": 0.6
+     "eng": 773,
+     "comments": 222,
+     "x": 1.05
     },
     {
      "t": "2026-10-22 14:20",
      "dow": 3,
      "hour": 14,
      "type": "REELS",
-     "eng": 1799,
-     "comments": 349,
-     "x": 1.54
+     "eng": 2114,
+     "comments": 417,
+     "x": 2.87
     },
     {
      "t": "2026-10-22 18:05",
      "dow": 3,
      "hour": 18,
      "type": "REELS",
-     "eng": 162,
-     "comments": 15,
-     "x": 0.14
+     "eng": 174,
+     "comments": 17,
+     "x": 0.24
     },
     {
      "t": "2026-10-24 17:39",
      "dow": 5,
      "hour": 17,
      "type": "REELS",
-     "eng": 99,
+     "eng": 100,
      "comments": 4,
-     "x": 0.08
+     "x": 0.14
     },
     {
      "t": "2026-10-31 13:00",
      "dow": 5,
      "hour": 13,
      "type": "REELS",
-     "eng": 1001,
-     "comments": 176,
-     "x": 0.86
+     "eng": 1133,
+     "comments": 210,
+     "x": 1.54
     },
     {
      "t": "2026-11-04 14:45",
      "dow": 2,
      "hour": 14,
      "type": "REELS",
-     "eng": 3090,
-     "comments": 944,
-     "x": 2.64
+     "eng": 4013,
+     "comments": 1225,
+     "x": 5.45
     },
     {
      "t": "2026-11-05 14:59",
      "dow": 3,
      "hour": 14,
      "type": "REELS",
-     "eng": 303,
-     "comments": 15,
-     "x": 0.26
+     "eng": 326,
+     "comments": 20,
+     "x": 0.44
     },
     {
      "t": "2026-11-09 11:26",
      "dow": 0,
      "hour": 11,
      "type": "REELS",
-     "eng": 155,
-     "comments": 10,
-     "x": 0.13
+     "eng": 230,
+     "comments": 22,
+     "x": 0.31
     },
     {
      "t": "2026-11-10 20:03",
      "dow": 1,
      "hour": 20,
      "type": "REELS",
-     "eng": 5222,
-     "comments": 1394,
-     "x": 4.47
+     "eng": 10461,
+     "comments": 2853,
+     "x": 14.21
     },
     {
      "t": "2026-11-12 16:36",
      "dow": 3,
      "hour": 16,
      "type": "REELS",
-     "eng": 178,
-     "comments": 17,
-     "x": 0.15
+     "eng": 263,
+     "comments": 30,
+     "x": 0.36
     },
     {
      "t": "2026-11-12 22:35",
      "dow": 3,
      "hour": 22,
      "type": "REELS",
-     "eng": 96,
+     "eng": 119,
      "comments": 0,
-     "x": 0.08
+     "x": 0.16
     },
     {
      "t": "2026-11-13 11:21",
      "dow": 4,
      "hour": 11,
      "type": "REELS",
-     "eng": 184,
+     "eng": 208,
      "comments": 2,
-     "x": 0.16
+     "x": 0.28
     },
     {
      "t": "2026-11-13 12:25",
      "dow": 4,
      "hour": 12,
      "type": "REELS",
-     "eng": 141,
+     "eng": 203,
      "comments": 5,
-     "x": 0.12
+     "x": 0.28
+    },
+    {
+     "t": "2026-11-16 14:06",
+     "dow": 0,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 1321,
+     "comments": 71,
+     "x": 1.79
+    },
+    {
+     "t": "2026-11-16 17:19",
+     "dow": 0,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 683,
+     "comments": 51,
+     "x": 0.93
+    },
+    {
+     "t": "2026-11-18 17:27",
+     "dow": 2,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 5004,
+     "comments": 600,
+     "x": 6.8
+    },
+    {
+     "t": "2026-11-20 18:19",
+     "dow": 4,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 3153,
+     "comments": 944,
+     "x": 4.28
+    },
+    {
+     "t": "2026-11-21 17:08",
+     "dow": 5,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 168,
+     "comments": 25,
+     "x": 0.23
+    },
+    {
+     "t": "2026-11-22 16:31",
+     "dow": 6,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 2538,
+     "comments": 761,
+     "x": 3.45
+    },
+    {
+     "t": "2026-11-23 16:31",
+     "dow": 0,
+     "hour": 16,
+     "type": "REELS",
+     "eng": 1477,
+     "comments": 428,
+     "x": 2.01
+    },
+    {
+     "t": "2026-11-24 12:42",
+     "dow": 1,
+     "hour": 12,
+     "type": "REELS",
+     "eng": 6421,
+     "comments": 1543,
+     "x": 8.72
+    },
+    {
+     "t": "2026-11-24 18:24",
+     "dow": 1,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 2536,
+     "comments": 753,
+     "x": 3.45
+    },
+    {
+     "t": "2026-11-26 14:48",
+     "dow": 3,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 208,
+     "comments": 4,
+     "x": 0.28
+    },
+    {
+     "t": "2026-11-26 17:44",
+     "dow": 3,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 304,
+     "comments": 45,
+     "x": 0.41
+    },
+    {
+     "t": "2026-11-27 15:29",
+     "dow": 4,
+     "hour": 15,
+     "type": "REELS",
+     "eng": 365,
+     "comments": 84,
+     "x": 0.5
+    },
+    {
+     "t": "2026-11-27 17:52",
+     "dow": 4,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 447,
+     "comments": 105,
+     "x": 0.61
+    },
+    {
+     "t": "2026-11-28 14:54",
+     "dow": 5,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 2824,
+     "comments": 853,
+     "x": 3.84
+    },
+    {
+     "t": "2026-11-29 10:58",
+     "dow": 6,
+     "hour": 10,
+     "type": "REELS",
+     "eng": 241,
+     "comments": 48,
+     "x": 0.33
     }
    ]
   },
   "mart_eting": {
-   "followers": 50356,
-   "media_count": 563,
+   "followers": 50639,
+   "media_count": 571,
    "n": 50,
    "span_days": 76,
    "per_week_all": 4.6,
    "per_week_last28d": 4.0,
-   "reels_share": 0.32,
+   "reels_share": 0.34,
    "rows": [
-    {
-     "t": "2026-08-31 08:30",
-     "dow": 0,
-     "hour": 8,
-     "type": "FEED",
-     "eng": 1325,
-     "comments": 10,
-     "x": 51.96
-    },
-    {
-     "t": "2026-09-01 17:00",
-     "dow": 1,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 9,
-     "comments": 3,
-     "x": 0.35
-    },
-    {
-     "t": "2026-09-03 08:30",
-     "dow": 3,
-     "hour": 8,
-     "type": "FEED",
-     "eng": 12,
-     "comments": 4,
-     "x": 0.47
-    },
-    {
-     "t": "2026-09-05 15:29",
-     "dow": 5,
-     "hour": 15,
-     "type": "REELS",
-     "eng": 94,
-     "comments": 3,
-     "x": 3.69
-    },
-    {
-     "t": "2026-09-06 15:00",
-     "dow": 6,
-     "hour": 15,
-     "type": "FEED",
-     "eng": 282,
-     "comments": 9,
-     "x": 11.06
-    },
-    {
-     "t": "2026-09-08 08:30",
-     "dow": 1,
-     "hour": 8,
-     "type": "FEED",
-     "eng": 9,
-     "comments": 3,
-     "x": 0.35
-    },
-    {
-     "t": "2026-09-09 17:00",
-     "dow": 2,
-     "hour": 17,
-     "type": "FEED",
-     "eng": 303,
-     "comments": 3,
-     "x": 11.88
-    },
-    {
-     "t": "2026-09-11 18:10",
-     "dow": 4,
-     "hour": 18,
-     "type": "FEED",
-     "eng": 24,
-     "comments": 8,
-     "x": 0.94
-    },
     {
      "t": "2026-09-13 15:00",
      "dow": 6,
@@ -5534,7 +5471,7 @@
      "type": "REELS",
      "eng": 9,
      "comments": 3,
-     "x": 0.35
+     "x": 0.33
     },
     {
      "t": "2026-09-18 17:30",
@@ -5543,16 +5480,16 @@
      "type": "FEED",
      "eng": 24,
      "comments": 8,
-     "x": 0.94
+     "x": 0.89
     },
     {
      "t": "2026-09-19 15:10",
      "dow": 5,
      "hour": 15,
      "type": "FEED",
-     "eng": 790,
+     "eng": 793,
      "comments": 6,
-     "x": 30.98
+     "x": 29.37
     },
     {
      "t": "2026-09-21 13:40",
@@ -5561,7 +5498,7 @@
      "type": "FEED",
      "eng": 6,
      "comments": 2,
-     "x": 0.24
+     "x": 0.22
     },
     {
      "t": "2026-09-22 17:00",
@@ -5570,7 +5507,7 @@
      "type": "FEED",
      "eng": 6,
      "comments": 2,
-     "x": 0.24
+     "x": 0.22
     },
     {
      "t": "2026-09-23 14:00",
@@ -5579,7 +5516,7 @@
      "type": "FEED",
      "eng": 405,
      "comments": 135,
-     "x": 15.88
+     "x": 15.0
     },
     {
      "t": "2026-09-24 13:00",
@@ -5588,7 +5525,7 @@
      "type": "FEED",
      "eng": 6,
      "comments": 2,
-     "x": 0.24
+     "x": 0.22
     },
     {
      "t": "2026-09-26 14:47",
@@ -5597,16 +5534,16 @@
      "type": "REELS",
      "eng": 18,
      "comments": 6,
-     "x": 0.71
+     "x": 0.67
     },
     {
      "t": "2026-09-27 13:03",
      "dow": 6,
      "hour": 13,
      "type": "FEED",
-     "eng": 286,
-     "comments": 3,
-     "x": 11.22
+     "eng": 282,
+     "comments": 2,
+     "x": 10.44
     },
     {
      "t": "2026-09-28 17:00",
@@ -5615,7 +5552,7 @@
      "type": "FEED",
      "eng": 9,
      "comments": 3,
-     "x": 0.35
+     "x": 0.33
     },
     {
      "t": "2026-09-29 18:00",
@@ -5624,7 +5561,7 @@
      "type": "FEED",
      "eng": 808,
      "comments": 12,
-     "x": 31.69
+     "x": 29.93
     },
     {
      "t": "2026-10-01 12:32",
@@ -5633,7 +5570,7 @@
      "type": "FEED",
      "eng": 9,
      "comments": 3,
-     "x": 0.35
+     "x": 0.33
     },
     {
      "t": "2026-10-02 08:30",
@@ -5642,25 +5579,25 @@
      "type": "REELS",
      "eng": 12,
      "comments": 4,
-     "x": 0.47
+     "x": 0.44
     },
     {
      "t": "2026-10-03 16:14",
      "dow": 5,
      "hour": 16,
      "type": "REELS",
-     "eng": 7535,
+     "eng": 7532,
      "comments": 46,
-     "x": 295.49
+     "x": 278.96
     },
     {
      "t": "2026-10-03 18:05",
      "dow": 5,
      "hour": 18,
      "type": "REELS",
-     "eng": 361,
+     "eng": 360,
      "comments": 3,
-     "x": 14.16
+     "x": 13.33
     },
     {
      "t": "2026-10-03 20:55",
@@ -5669,16 +5606,16 @@
      "type": "REELS",
      "eng": 6,
      "comments": 2,
-     "x": 0.24
+     "x": 0.22
     },
     {
      "t": "2026-10-04 15:25",
      "dow": 6,
      "hour": 15,
      "type": "REELS",
-     "eng": 196,
+     "eng": 198,
      "comments": 10,
-     "x": 7.69
+     "x": 7.33
     },
     {
      "t": "2026-10-04 20:38",
@@ -5687,7 +5624,7 @@
      "type": "REELS",
      "eng": 264,
      "comments": 7,
-     "x": 10.35
+     "x": 9.78
     },
     {
      "t": "2026-10-05 13:00",
@@ -5696,16 +5633,16 @@
      "type": "FEED",
      "eng": 6,
      "comments": 2,
-     "x": 0.24
+     "x": 0.22
     },
     {
      "t": "2026-10-05 17:13",
      "dow": 0,
      "hour": 17,
      "type": "REELS",
-     "eng": 342,
+     "eng": 344,
      "comments": 8,
-     "x": 13.41
+     "x": 12.74
     },
     {
      "t": "2026-10-07 08:30",
@@ -5714,16 +5651,16 @@
      "type": "FEED",
      "eng": 6,
      "comments": 2,
-     "x": 0.24
+     "x": 0.22
     },
     {
      "t": "2026-10-10 15:00",
      "dow": 5,
      "hour": 15,
      "type": "FEED",
-     "eng": 7775,
+     "eng": 7860,
      "comments": 21,
-     "x": 304.9
+     "x": 291.11
     },
     {
      "t": "2026-10-12 08:30",
@@ -5732,34 +5669,34 @@
      "type": "FEED",
      "eng": 9,
      "comments": 3,
-     "x": 0.35
+     "x": 0.33
     },
     {
      "t": "2026-10-16 17:30",
      "dow": 4,
      "hour": 17,
      "type": "REELS",
-     "eng": 2101,
+     "eng": 2103,
      "comments": 13,
-     "x": 82.39
+     "x": 77.89
     },
     {
      "t": "2026-10-17 14:00",
      "dow": 5,
      "hour": 14,
      "type": "FEED",
-     "eng": 1885,
-     "comments": 361,
-     "x": 73.92
+     "eng": 1872,
+     "comments": 357,
+     "x": 69.33
     },
     {
      "t": "2026-10-18 15:57",
      "dow": 6,
      "hour": 15,
      "type": "FEED",
-     "eng": 580,
+     "eng": 579,
      "comments": 13,
-     "x": 22.75
+     "x": 21.44
     },
     {
      "t": "2026-10-19 17:30",
@@ -5768,7 +5705,7 @@
      "type": "REELS",
      "eng": 9,
      "comments": 3,
-     "x": 0.35
+     "x": 0.33
     },
     {
      "t": "2026-10-20 12:24",
@@ -5777,34 +5714,34 @@
      "type": "REELS",
      "eng": 6,
      "comments": 2,
-     "x": 0.24
+     "x": 0.22
     },
     {
      "t": "2026-10-21 17:00",
      "dow": 2,
      "hour": 17,
      "type": "FEED",
-     "eng": 427,
+     "eng": 430,
      "comments": 2,
-     "x": 16.75
+     "x": 15.93
     },
     {
      "t": "2026-10-23 17:00",
      "dow": 4,
      "hour": 17,
      "type": "FEED",
-     "eng": 286,
+     "eng": 295,
      "comments": 2,
-     "x": 11.22
+     "x": 10.93
     },
     {
      "t": "2026-10-27 17:00",
      "dow": 1,
      "hour": 17,
      "type": "FEED",
-     "eng": 1425,
+     "eng": 1455,
      "comments": 12,
-     "x": 55.88
+     "x": 53.89
     },
     {
      "t": "2026-10-29 14:54",
@@ -5813,7 +5750,7 @@
      "type": "FEED",
      "eng": 6,
      "comments": 2,
-     "x": 0.24
+     "x": 0.22
     },
     {
      "t": "2026-10-31 17:25",
@@ -5822,16 +5759,16 @@
      "type": "FEED",
      "eng": 6,
      "comments": 2,
-     "x": 0.24
+     "x": 0.22
     },
     {
      "t": "2026-11-01 13:00",
      "dow": 6,
      "hour": 13,
      "type": "FEED",
-     "eng": 249,
+     "eng": 253,
      "comments": 2,
-     "x": 9.76
+     "x": 9.37
     },
     {
      "t": "2026-11-05 17:30",
@@ -5840,7 +5777,7 @@
      "type": "REELS",
      "eng": 9,
      "comments": 3,
-     "x": 0.35
+     "x": 0.33
     },
     {
      "t": "2026-11-09 17:46",
@@ -5849,7 +5786,7 @@
      "type": "FEED",
      "eng": 9,
      "comments": 3,
-     "x": 0.35
+     "x": 0.33
     },
     {
      "t": "2026-11-11 08:30",
@@ -5858,108 +5795,144 @@
      "type": "FEED",
      "eng": 24,
      "comments": 8,
-     "x": 0.94
+     "x": 0.89
     },
     {
      "t": "2026-11-11 17:00",
      "dow": 2,
      "hour": 17,
      "type": "FEED",
-     "eng": 27,
-     "comments": 9,
-     "x": 1.06
+     "eng": 30,
+     "comments": 10,
+     "x": 1.11
     },
     {
      "t": "2026-11-13 17:30",
      "dow": 4,
      "hour": 17,
      "type": "REELS",
-     "eng": 180,
-     "comments": 60,
-     "x": 7.06
+     "eng": 225,
+     "comments": 75,
+     "x": 8.33
     },
     {
      "t": "2026-11-14 15:00",
      "dow": 5,
      "hour": 15,
      "type": "FEED",
-     "eng": 228,
-     "comments": 4,
-     "x": 8.94
+     "eng": 307,
+     "comments": 5,
+     "x": 11.37
     },
     {
      "t": "2026-11-15 13:00",
      "dow": 6,
      "hour": 13,
      "type": "FEED",
-     "eng": 342,
-     "comments": 30,
-     "x": 13.41
+     "eng": 612,
+     "comments": 72,
+     "x": 22.67
     },
     {
      "t": "2026-11-15 17:26",
      "dow": 6,
      "hour": 17,
      "type": "REELS",
+     "eng": 238,
+     "comments": 3,
+     "x": 8.81
+    },
+    {
+     "t": "2026-11-18 17:30",
+     "dow": 2,
+     "hour": 17,
+     "type": "FEED",
      "eng": 9,
      "comments": 3,
-     "x": 0.35
+     "x": 0.33
+    },
+    {
+     "t": "2026-11-19 17:59",
+     "dow": 3,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 147,
+     "comments": 4,
+     "x": 5.44
+    },
+    {
+     "t": "2026-11-21 15:00",
+     "dow": 5,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 9,
+     "comments": 3,
+     "x": 0.33
+    },
+    {
+     "t": "2026-11-23 17:00",
+     "dow": 0,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 555,
+     "comments": 6,
+     "x": 20.56
+    },
+    {
+     "t": "2026-11-25 17:00",
+     "dow": 2,
+     "hour": 17,
+     "type": "FEED",
+     "eng": 12,
+     "comments": 4,
+     "x": 0.44
+    },
+    {
+     "t": "2026-11-26 17:30",
+     "dow": 3,
+     "hour": 17,
+     "type": "REELS",
+     "eng": 9,
+     "comments": 3,
+     "x": 0.33
+    },
+    {
+     "t": "2026-11-28 15:29",
+     "dow": 5,
+     "hour": 15,
+     "type": "FEED",
+     "eng": 9,
+     "comments": 3,
+     "x": 0.33
+    },
+    {
+     "t": "2026-11-29 13:00",
+     "dow": 6,
+     "hour": 13,
+     "type": "FEED",
+     "eng": 449,
+     "comments": 5,
+     "x": 16.63
     }
    ]
   },
   "theaigeekk": {
-   "followers": 22408,
-   "media_count": 53,
+   "followers": 23915,
+   "media_count": 56,
    "n": 50,
-   "span_days": 110,
-   "per_week_all": 3.2,
+   "span_days": 125,
+   "per_week_all": 2.8,
    "per_week_last28d": 2.0,
    "reels_share": 1.0,
    "rows": [
-    {
-     "t": "2026-07-22 22:53",
-     "dow": 2,
-     "hour": 22,
-     "type": "REELS",
-     "eng": 1,
-     "comments": 0,
-     "x": 0.0
-    },
-    {
-     "t": "2026-07-23 07:09",
-     "dow": 3,
-     "hour": 7,
-     "type": "REELS",
-     "eng": 959,
-     "comments": 221,
-     "x": 2.02
-    },
-    {
-     "t": "2026-07-24 10:50",
-     "dow": 4,
-     "hour": 10,
-     "type": "REELS",
-     "eng": 944,
-     "comments": 252,
-     "x": 1.99
-    },
-    {
-     "t": "2026-07-24 10:53",
-     "dow": 4,
-     "hour": 10,
-     "type": "REELS",
-     "eng": 116,
-     "comments": 27,
-     "x": 0.24
-    },
     {
      "t": "2026-07-25 03:32",
      "dow": 5,
      "hour": 3,
      "type": "REELS",
-     "eng": 186,
+     "eng": 187,
      "comments": 43,
-     "x": 0.39
+     "x": 0.38
     },
     {
      "t": "2026-07-25 03:34",
@@ -5975,18 +5948,18 @@
      "dow": 2,
      "hour": 9,
      "type": "REELS",
-     "eng": 180,
+     "eng": 181,
      "comments": 48,
-     "x": 0.38
+     "x": 0.37
     },
     {
      "t": "2026-07-29 09:22",
      "dow": 2,
      "hour": 9,
      "type": "REELS",
-     "eng": 1664,
-     "comments": 366,
-     "x": 3.51
+     "eng": 1654,
+     "comments": 364,
+     "x": 3.4
     },
     {
      "t": "2026-07-30 08:32",
@@ -5995,7 +5968,7 @@
      "type": "REELS",
      "eng": 358,
      "comments": 94,
-     "x": 0.76
+     "x": 0.74
     },
     {
      "t": "2026-07-30 08:38",
@@ -6004,14 +5977,14 @@
      "type": "REELS",
      "eng": 160,
      "comments": 37,
-     "x": 0.34
+     "x": 0.33
     },
     {
      "t": "2026-07-31 22:22",
      "dow": 4,
      "hour": 22,
      "type": "REELS",
-     "eng": 86,
+     "eng": 87,
      "comments": 18,
      "x": 0.18
     },
@@ -6020,7 +5993,7 @@
      "dow": 5,
      "hour": 5,
      "type": "REELS",
-     "eng": 119,
+     "eng": 120,
      "comments": 30,
      "x": 0.25
     },
@@ -6029,45 +6002,45 @@
      "dow": 0,
      "hour": 2,
      "type": "REELS",
-     "eng": 408,
+     "eng": 409,
      "comments": 91,
-     "x": 0.86
+     "x": 0.84
     },
     {
      "t": "2026-08-05 09:50",
      "dow": 2,
      "hour": 9,
      "type": "REELS",
-     "eng": 18184,
-     "comments": 5079,
-     "x": 38.36
+     "eng": 18152,
+     "comments": 5072,
+     "x": 37.35
     },
     {
      "t": "2026-08-08 10:16",
      "dow": 5,
      "hour": 10,
      "type": "REELS",
-     "eng": 4434,
-     "comments": 827,
-     "x": 9.35
+     "eng": 4437,
+     "comments": 829,
+     "x": 9.13
     },
     {
      "t": "2026-08-11 10:25",
      "dow": 1,
      "hour": 10,
      "type": "REELS",
-     "eng": 5890,
-     "comments": 1113,
-     "x": 12.43
+     "eng": 5898,
+     "comments": 1118,
+     "x": 12.14
     },
     {
      "t": "2026-08-17 08:17",
      "dow": 0,
      "hour": 8,
      "type": "REELS",
-     "eng": 555,
+     "eng": 553,
      "comments": 168,
-     "x": 1.17
+     "x": 1.14
     },
     {
      "t": "2026-08-17 09:21",
@@ -6085,16 +6058,16 @@
      "type": "REELS",
      "eng": 89,
      "comments": 19,
-     "x": 0.19
+     "x": 0.18
     },
     {
      "t": "2026-08-22 10:39",
      "dow": 5,
      "hour": 10,
      "type": "REELS",
-     "eng": 616,
+     "eng": 618,
      "comments": 168,
-     "x": 1.3
+     "x": 1.27
     },
     {
      "t": "2026-08-23 03:29",
@@ -6110,9 +6083,9 @@
      "dow": 1,
      "hour": 2,
      "type": "REELS",
-     "eng": 8039,
-     "comments": 1894,
-     "x": 16.96
+     "eng": 8035,
+     "comments": 1897,
+     "x": 16.53
     },
     {
      "t": "2026-08-25 02:40",
@@ -6121,7 +6094,7 @@
      "type": "REELS",
      "eng": 241,
      "comments": 52,
-     "x": 0.51
+     "x": 0.5
     },
     {
      "t": "2026-08-29 00:20",
@@ -6130,7 +6103,7 @@
      "type": "REELS",
      "eng": 586,
      "comments": 133,
-     "x": 1.24
+     "x": 1.21
     },
     {
      "t": "2026-08-29 00:29",
@@ -6146,16 +6119,16 @@
      "dow": 4,
      "hour": 4,
      "type": "REELS",
-     "eng": 533,
+     "eng": 534,
      "comments": 147,
-     "x": 1.12
+     "x": 1.1
     },
     {
      "t": "2026-09-11 07:44",
      "dow": 4,
      "hour": 7,
      "type": "REELS",
-     "eng": 75,
+     "eng": 78,
      "comments": 7,
      "x": 0.16
     },
@@ -6164,17 +6137,17 @@
      "dow": 1,
      "hour": 5,
      "type": "REELS",
-     "eng": 263,
-     "comments": 64,
-     "x": 0.55
+     "eng": 271,
+     "comments": 66,
+     "x": 0.56
     },
     {
      "t": "2026-09-17 09:39",
      "dow": 3,
      "hour": 9,
      "type": "REELS",
-     "eng": 880,
-     "comments": 264,
+     "eng": 905,
+     "comments": 272,
      "x": 1.86
     },
     {
@@ -6182,18 +6155,18 @@
      "dow": 4,
      "hour": 9,
      "type": "REELS",
-     "eng": 7764,
-     "comments": 2367,
-     "x": 16.38
+     "eng": 7780,
+     "comments": 2372,
+     "x": 16.01
     },
     {
      "t": "2026-09-19 09:34",
      "dow": 5,
      "hour": 9,
      "type": "REELS",
-     "eng": 1306,
-     "comments": 314,
-     "x": 2.76
+     "eng": 1323,
+     "comments": 319,
+     "x": 2.72
     },
     {
      "t": "2026-09-19 09:40",
@@ -6202,43 +6175,43 @@
      "type": "REELS",
      "eng": 119,
      "comments": 19,
-     "x": 0.25
+     "x": 0.24
     },
     {
      "t": "2026-09-21 09:24",
      "dow": 0,
      "hour": 9,
      "type": "REELS",
-     "eng": 746,
-     "comments": 223,
-     "x": 1.57
+     "eng": 754,
+     "comments": 226,
+     "x": 1.55
     },
     {
      "t": "2026-09-25 09:55",
      "dow": 4,
      "hour": 9,
      "type": "REELS",
-     "eng": 301,
+     "eng": 302,
      "comments": 82,
-     "x": 0.64
+     "x": 0.62
     },
     {
      "t": "2026-09-27 10:12",
      "dow": 6,
      "hour": 10,
      "type": "REELS",
-     "eng": 32102,
-     "comments": 9724,
-     "x": 67.73
+     "eng": 32123,
+     "comments": 9732,
+     "x": 66.1
     },
     {
      "t": "2026-09-30 10:16",
      "dow": 2,
      "hour": 10,
      "type": "REELS",
-     "eng": 1342,
+     "eng": 1345,
      "comments": 395,
-     "x": 2.83
+     "x": 2.77
     },
     {
      "t": "2026-10-03 15:19",
@@ -6254,18 +6227,18 @@
      "dow": 6,
      "hour": 10,
      "type": "REELS",
-     "eng": 34502,
-     "comments": 9082,
-     "x": 72.79
+     "eng": 34781,
+     "comments": 9160,
+     "x": 71.57
     },
     {
      "t": "2026-10-07 10:12",
      "dow": 2,
      "hour": 10,
      "type": "REELS",
-     "eng": 5789,
-     "comments": 1362,
-     "x": 12.21
+     "eng": 5875,
+     "comments": 1388,
+     "x": 12.09
     },
     {
      "t": "2026-10-10 05:21",
@@ -6281,284 +6254,320 @@
      "dow": 6,
      "hour": 10,
      "type": "REELS",
-     "eng": 35409,
-     "comments": 10966,
-     "x": 74.7
+     "eng": 39044,
+     "comments": 12091,
+     "x": 80.34
     },
     {
      "t": "2026-10-14 10:32",
      "dow": 2,
      "hour": 10,
      "type": "REELS",
-     "eng": 892,
-     "comments": 271,
-     "x": 1.88
+     "eng": 917,
+     "comments": 278,
+     "x": 1.89
     },
     {
      "t": "2026-10-21 04:00",
      "dow": 2,
      "hour": 4,
      "type": "REELS",
-     "eng": 415,
-     "comments": 109,
-     "x": 0.88
+     "eng": 438,
+     "comments": 116,
+     "x": 0.9
     },
     {
      "t": "2026-10-24 00:22",
      "dow": 5,
      "hour": 0,
      "type": "REELS",
-     "eng": 20551,
-     "comments": 5735,
-     "x": 43.36
+     "eng": 20985,
+     "comments": 5864,
+     "x": 43.18
     },
     {
      "t": "2026-10-28 19:48",
      "dow": 2,
      "hour": 19,
      "type": "REELS",
-     "eng": 151,
-     "comments": 30,
-     "x": 0.32
+     "eng": 187,
+     "comments": 38,
+     "x": 0.38
     },
     {
      "t": "2026-10-29 00:51",
      "dow": 3,
      "hour": 0,
      "type": "REELS",
-     "eng": 256,
-     "comments": 59,
-     "x": 0.54
+     "eng": 273,
+     "comments": 61,
+     "x": 0.56
     },
     {
      "t": "2026-11-05 06:04",
      "dow": 3,
      "hour": 6,
      "type": "REELS",
-     "eng": 81994,
-     "comments": 19727,
-     "x": 172.98
+     "eng": 84454,
+     "comments": 20353,
+     "x": 173.77
     },
     {
      "t": "2026-11-05 07:18",
      "dow": 3,
      "hour": 7,
      "type": "REELS",
-     "eng": 992,
-     "comments": 306,
-     "x": 2.09
+     "eng": 1213,
+     "comments": 375,
+     "x": 2.5
     },
     {
      "t": "2026-11-08 20:30",
      "dow": 6,
      "hour": 20,
      "type": "REELS",
-     "eng": 731,
-     "comments": 200,
-     "x": 1.54
+     "eng": 741,
+     "comments": 204,
+     "x": 1.52
     },
     {
      "t": "2026-11-10 10:49",
      "dow": 1,
      "hour": 10,
      "type": "REELS",
-     "eng": 117,
-     "comments": 39,
-     "x": 0.25
+     "eng": 186,
+     "comments": 62,
+     "x": 0.38
+    },
+    {
+     "t": "2026-11-19 18:19",
+     "dow": 3,
+     "hour": 18,
+     "type": "REELS",
+     "eng": 18621,
+     "comments": 3078,
+     "x": 38.31
+    },
+    {
+     "t": "2026-11-20 14:58",
+     "dow": 4,
+     "hour": 14,
+     "type": "REELS",
+     "eng": 8542,
+     "comments": 2202,
+     "x": 17.58
+    },
+    {
+     "t": "2026-11-22 10:17",
+     "dow": 6,
+     "hour": 10,
+     "type": "REELS",
+     "eng": 209,
+     "comments": 51,
+     "x": 0.43
+    },
+    {
+     "t": "2026-11-27 03:37",
+     "dow": 4,
+     "hour": 3,
+     "type": "REELS",
+     "eng": 102,
+     "comments": 34,
+     "x": 0.21
     }
    ]
   }
  },
  "pooled": {
-  "n": 690,
+  "n": 691,
   "by_dow": {
    "월": {
-    "posts": 88,
-    "share": 0.128,
-    "median_x": 0.86,
-    "top_rate": 0.33
+    "posts": 87,
+    "share": 0.126,
+    "median_x": 0.93,
+    "top_rate": 0.29
    },
    "화": {
-    "posts": 109,
-    "share": 0.158,
-    "median_x": 0.99,
-    "top_rate": 0.37
-   },
-   "수": {
-    "posts": 108,
-    "share": 0.157,
-    "median_x": 1.29,
+    "posts": 100,
+    "share": 0.145,
+    "median_x": 1.19,
     "top_rate": 0.38
    },
+   "수": {
+    "posts": 107,
+    "share": 0.155,
+    "median_x": 1.07,
+    "top_rate": 0.35
+   },
    "목": {
-    "posts": 111,
-    "share": 0.161,
-    "median_x": 0.76,
-    "top_rate": 0.31
+    "posts": 105,
+    "share": 0.152,
+    "median_x": 0.72,
+    "top_rate": 0.3
    },
    "금": {
-    "posts": 109,
-    "share": 0.158,
-    "median_x": 0.6,
+    "posts": 107,
+    "share": 0.155,
+    "median_x": 0.68,
     "top_rate": 0.29
    },
    "토": {
-    "posts": 96,
-    "share": 0.139,
-    "median_x": 1.06,
-    "top_rate": 0.33
+    "posts": 103,
+    "share": 0.149,
+    "median_x": 1.0,
+    "top_rate": 0.32
    },
    "일": {
-    "posts": 69,
-    "share": 0.1,
+    "posts": 82,
+    "share": 0.119,
     "median_x": 1.54,
-    "top_rate": 0.41
+    "top_rate": 0.46
    }
   },
   "by_hour": {
    "00시": {
-    "posts": 9,
-    "share": 0.013,
+    "posts": 7,
+    "share": 0.01,
     "median_x": 0.56,
-    "top_rate": 0.11
+    "top_rate": 0.14
    },
    "01시": {
-    "posts": 3,
-    "share": 0.004,
-    "median_x": 1.01,
-    "top_rate": 0.0
+    "posts": 2,
+    "share": 0.003,
+    "median_x": 2.99,
+    "top_rate": 1.0
    },
    "02시": {
     "posts": 4,
     "share": 0.006,
-    "median_x": 0.69,
+    "median_x": 0.67,
     "top_rate": 0.25
    },
    "03시": {
     "posts": 4,
     "share": 0.006,
-    "median_x": 0.01,
+    "median_x": 0.11,
     "top_rate": 0.0
    },
    "04시": {
-    "posts": 2,
-    "share": 0.003,
-    "median_x": 1.0,
-    "top_rate": 0.0
-   },
-   "05시": {
-    "posts": 3,
-    "share": 0.004,
-    "median_x": 0.25,
-    "top_rate": 0.0
-   },
-   "06시": {
     "posts": 4,
     "share": 0.006,
-    "median_x": 0.12,
+    "median_x": 1.71,
+    "top_rate": 0.5
+   },
+   "05시": {
+    "posts": 4,
+    "share": 0.006,
+    "median_x": 0.41,
     "top_rate": 0.25
    },
+   "06시": {
+    "posts": 3,
+    "share": 0.004,
+    "median_x": 0.46,
+    "top_rate": 0.33
+   },
    "07시": {
-    "posts": 13,
-    "share": 0.019,
-    "median_x": 0.67,
-    "top_rate": 0.23
+    "posts": 8,
+    "share": 0.012,
+    "median_x": 0.23,
+    "top_rate": 0.12
    },
    "08시": {
-    "posts": 19,
-    "share": 0.028,
-    "median_x": 0.76,
-    "top_rate": 0.16
+    "posts": 16,
+    "share": 0.023,
+    "median_x": 0.6,
+    "top_rate": 0.19
    },
    "09시": {
-    "posts": 25,
-    "share": 0.036,
-    "median_x": 1.3,
-    "top_rate": 0.4
-   },
-   "10시": {
-    "posts": 44,
-    "share": 0.064,
-    "median_x": 1.94,
-    "top_rate": 0.48
-   },
-   "11시": {
-    "posts": 44,
-    "share": 0.064,
-    "median_x": 1.42,
-    "top_rate": 0.45
-   },
-   "12시": {
-    "posts": 59,
-    "share": 0.086,
-    "median_x": 1.66,
-    "top_rate": 0.44
-   },
-   "13시": {
-    "posts": 34,
-    "share": 0.049,
-    "median_x": 0.58,
+    "posts": 28,
+    "share": 0.041,
+    "median_x": 0.74,
     "top_rate": 0.29
    },
-   "14시": {
+   "10시": {
     "posts": 36,
     "share": 0.052,
-    "median_x": 0.96,
-    "top_rate": 0.28
-   },
-   "15시": {
-    "posts": 36,
-    "share": 0.052,
-    "median_x": 1.48,
+    "median_x": 1.42,
     "top_rate": 0.42
    },
-   "16시": {
-    "posts": 38,
-    "share": 0.055,
-    "median_x": 0.81,
+   "11시": {
+    "posts": 43,
+    "share": 0.062,
+    "median_x": 0.94,
+    "top_rate": 0.23
+   },
+   "12시": {
+    "posts": 56,
+    "share": 0.081,
+    "median_x": 0.61,
     "top_rate": 0.32
    },
+   "13시": {
+    "posts": 33,
+    "share": 0.048,
+    "median_x": 1.16,
+    "top_rate": 0.39
+   },
+   "14시": {
+    "posts": 41,
+    "share": 0.059,
+    "median_x": 1.75,
+    "top_rate": 0.44
+   },
+   "15시": {
+    "posts": 33,
+    "share": 0.048,
+    "median_x": 1.0,
+    "top_rate": 0.36
+   },
+   "16시": {
+    "posts": 44,
+    "share": 0.064,
+    "median_x": 1.27,
+    "top_rate": 0.36
+   },
    "17시": {
-    "posts": 82,
-    "share": 0.119,
-    "median_x": 0.55,
-    "top_rate": 0.33
+    "posts": 87,
+    "share": 0.126,
+    "median_x": 0.82,
+    "top_rate": 0.32
    },
    "18시": {
     "posts": 73,
     "share": 0.106,
-    "median_x": 1.48,
-    "top_rate": 0.4
+    "median_x": 1.07,
+    "top_rate": 0.42
    },
    "19시": {
-    "posts": 65,
-    "share": 0.094,
-    "median_x": 0.99,
-    "top_rate": 0.37
-   },
-   "20시": {
-    "posts": 54,
-    "share": 0.078,
-    "median_x": 0.85,
-    "top_rate": 0.19
-   },
-   "21시": {
-    "posts": 23,
-    "share": 0.033,
-    "median_x": 1.29,
+    "posts": 66,
+    "share": 0.096,
+    "median_x": 1.11,
     "top_rate": 0.39
    },
+   "20시": {
+    "posts": 59,
+    "share": 0.085,
+    "median_x": 0.88,
+    "top_rate": 0.27
+   },
+   "21시": {
+    "posts": 24,
+    "share": 0.035,
+    "median_x": 0.95,
+    "top_rate": 0.21
+   },
    "22시": {
-    "posts": 10,
-    "share": 0.014,
-    "median_x": 0.8,
-    "top_rate": 0.3
+    "posts": 12,
+    "share": 0.017,
+    "median_x": 0.5,
+    "top_rate": 0.25
    },
    "23시": {
-    "posts": 6,
-    "share": 0.009,
-    "median_x": 0.48,
-    "top_rate": 0.17
+    "posts": 4,
+    "share": 0.006,
+    "median_x": 4.81,
+    "top_rate": 0.5
    }
   }
  }
