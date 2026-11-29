@@ -56,4 +56,4 @@ for u in ACCOUNTS:
 os.makedirs("research/out", exist_ok=True)
 json.dump(out, open("research/out/bench_content.json", "w"), ensure_ascii=False, indent=1)
 
-# run: 2026-11-30 weekly review W49
+# run: 2026-11-30 weekly review W49 (retry after push race)
