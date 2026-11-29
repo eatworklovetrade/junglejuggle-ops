@@ -32,7 +32,7 @@ def tick():
 def buzz(d=0.22):
     n = int(SR * d); t = np.arange(n) / SR
     return np.sign(np.sin(2 * np.pi * 150 * t)) * (0.5 + 0.5 * np.sin(2 * np.pi * 25 * t)) * np.exp(-t * 3) * .35
-for a in (0.0, 0.45, 0.9, 1.3, 1.65, 1.95, 2.2, 2.4): add(a, buzz(), .5)
+# buzz removed (2026-11-29 14:37 user: overlaps narration)
 for a in (0.2, 0.6, 0.95, 1.3, 1.7, 2.05): add(a, pop(), .45)
 add(2.62, swish(), .75); add(3.0, thump(), .8); add(3.05, ding(2637, .7), .5)
 OFF = -3.15
