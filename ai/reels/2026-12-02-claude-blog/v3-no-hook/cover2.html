@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:P;font-weight:700;src:url(assets/fonts/Pretendard-Bold.woff2)}
+@font-face{font-family:P;font-weight:800;src:url(assets/fonts/Pretendard-ExtraBold.woff2)}
+@font-face{font-family:P;font-weight:900;src:url(assets/fonts/Pretendard-Black.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fff;font-family:P,'Noto Sans CJK KR',sans-serif;color:#111;-webkit-font-smoothing:antialiased}
+#bg{position:absolute;inset:0;background-image:radial-gradient(rgba(17,17,17,.10) 2.2px,transparent 2.6px);background-size:44px 44px}
+#logo{position:absolute;left:0;right:0;top:262px;display:flex;justify-content:center;align-items:center;font:800 46px 'Inter Display','Noto Sans CJK KR',sans-serif;letter-spacing:-2px}
+#logo .ring{display:inline-block;width:30px;height:30px;border:6px solid #111;border-radius:50%;margin:0 .9px;position:relative;top:4.4px}
+#logo .ring.f{background:#111}
+.kick{position:absolute;left:0;right:0;top:350px;text-align:center;font-weight:800;font-size:48px;color:#555;letter-spacing:-.03em}
+.title{position:absolute;left:0;right:0;top:420px;text-align:center;font-weight:900;font-size:124px;line-height:1.1;letter-spacing:-.05em}
+.title b{background:#111;color:#fff;padding:0 22px;border-radius:22px;font-weight:900}
+.in{position:absolute;left:90px;right:90px;top:745px;height:118px;border:6px solid #111;border-radius:30px;background:#fff;display:flex;align-items:center;padding:0 34px;gap:22px;font-weight:800;font-size:46px;box-shadow:9px 9px 0 #111}
+.in .lb{background:#EBEBEB;border-radius:14px;padding:6px 16px;font-size:36px}
+.in .cur{width:5px;height:52px;background:#111;margin-left:-12px}
+.arrow{position:absolute;left:0;right:0;top:878px;text-align:center;font-weight:900;font-size:66px;line-height:1}
+.list{position:absolute;left:90px;right:90px;top:960px;border:6px solid #111;border-radius:30px;background:#fff;box-shadow:9px 9px 0 #111;padding:18px 34px}
+.row{display:flex;align-items:center;gap:26px;height:122px;font-weight:900;font-size:56px;letter-spacing:-.04em;border-bottom:4px dashed #CFCFCF}
+.row:last-child{border-bottom:none}
+.ck{width:70px;height:70px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:44px;flex:none}
+.row small{font-size:38px;font-weight:800;color:#777;margin-left:auto}
+.foot{position:absolute;left:0;right:0;top:1530px;display:flex;justify-content:center;gap:18px}
+.pill{border:5px solid #111;border-radius:999px;padding:14px 30px;font-weight:900;font-size:40px;background:#fff}
+.pill.k{background:#111;color:#fff}
+</style></head><body>
+<div id="bg"></div>
+<div id="logo">C<span class="ring"></span><span class="ring f"></span>gle</div>
+<div class="kick">밤새 쓰던 블로그 글</div>
+<div class="title">주제만 던지면<br>글이 <b>완성</b>돼요</div>
+<div class="in"><span class="lb">주제</span>월급 관리 꿀팁<span class="cur"></span></div>
+<div class="arrow">↓</div>
+<div class="list">
+ <div class="row"><span class="ck">✓</span>글감 5개<small>뽑기</small></div>
+ <div class="row"><span class="ck">✓</span>내 말투 초안<small>쓰기</small></div>
+ <div class="row"><span class="ck">✓</span>어색한 문장<small>검토</small></div>
+ <div class="row"><span class="ck">✓</span>제목·태그<small>정리</small></div>
+</div>
+<div class="foot"><span class="pill k">클로드 스킬 1개</span><span class="pill">무료 플랜 OK</span></div>
+</body></html>
