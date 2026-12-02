@@ -8,7 +8,9 @@
   "zorcha": "live",
   "hook_test": "none (v3 remake 12/2 14:51: 5s hook removed)",
   "automation_name": "12.02 클로드 블로그 스킬 · 블로그 → 노션",
-  "zorcha_target": "next post or reel",
+  "zorcha_target": "attached to 12/2 blog reel (auto via next post)",
   "zorcha_set_at": "2026-11-30T19:35+09:00",
-  "version": "v3-no-hook"
+  "version": "v3-no-hook",
+  "zorcha_id": "6b0d4faa44469bbee10f23d7",
+  "zorcha_note": "12/2 18:10 check: attached, 1 run. Rerun of earlier comments needs paid plan - not used."
 }
