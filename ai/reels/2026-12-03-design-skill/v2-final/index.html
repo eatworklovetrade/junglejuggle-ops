@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+:root{--paper:#FFFFFF;--ink:#111111;--vl:#EBEBEB;--c:#FF4B3E}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper);font-family:Pretendard,'Noto Sans CJK KR',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+html.tr,html.tr body{background:transparent}
+#bg{position:absolute;inset:0;background-color:var(--paper);background-image:radial-gradient(rgba(17,17,17,.13) 2.2px,transparent 2.6px);background-size:44px 44px}
+.doo{position:absolute;width:90px;height:90px}
+/* 로고: brand/coogle/logo_snippet.html 그대로(Inter Display 800, ring + 꽉 찬 원) */
+#logo{position:absolute;left:0;right:0;top:112px;display:flex;justify-content:center;--ink:#111}
+.coogle{display:inline-flex;align-items:center;font:800 50px 'Inter Display';letter-spacing:-.044em;color:var(--ink,#111)}
+.coogle .ring{display:inline-block;width:.652em;height:.652em;border:.13em solid currentColor;border-radius:50%;box-sizing:border-box;margin:0 .018em;position:relative;top:.096em}
+.coogle .ring.f{background:currentColor}
+.S{position:absolute;inset:0;display:none}
+.kick{position:absolute;left:0;right:0;top:238px;text-align:center;font-size:46px;font-weight:800;color:#555;letter-spacing:-.03em}
+.title{isolation:isolate;position:absolute;left:40px;right:40px;top:310px;text-align:center;font-size:96px;font-weight:900;letter-spacing:-.055em;line-height:1.06}
+v{color:#fff;position:relative;display:inline-block;padding:0 .14em .04em}
+v::after{content:'';position:absolute;left:0;right:0;top:.02em;bottom:-.08em;background:var(--ink);z-index:-1;border-radius:.16em;transform:rotate(-1.2deg)}
+.card{position:absolute;background:#fff;border:6px solid var(--ink);border-radius:30px;box-shadow:12px 12px 0 var(--ink)}
+.win{position:absolute;left:90px;top:590px;width:900px;background:#fff;border:6px solid var(--ink);border-radius:30px;box-shadow:14px 14px 0 var(--ink);overflow:hidden}
+.win .bar{height:58px;border-bottom:6px solid var(--ink);display:flex;align-items:center;gap:12px;padding:0 20px;background:var(--vl)}
+.win .bar i{width:22px;height:22px;border-radius:50%;border:4px solid var(--ink);background:#fff}
+.win .bar i:last-of-type{background:var(--ink)}
+.win .bar span{margin-left:14px;font-size:24px;font-weight:800;color:#3a3a3a;background:#fff;border:3px solid var(--ink);border-radius:999px;padding:0 20px;line-height:34px}
+.vw{position:relative;overflow:hidden;background:#fff}
+.vw>.in{position:absolute;left:0;top:0;transform-origin:0 0}
+.chip{position:absolute;white-space:nowrap;font-size:40px;font-weight:900;letter-spacing:-.03em;padding:14px 30px 16px;border-radius:999px;background:#fff;border:5px solid var(--ink);box-shadow:7px 7px 0 var(--ink)}
+.chip.k{background:var(--ink);color:#fff}
+.lab{position:absolute;white-space:nowrap;font-size:40px;font-weight:900;letter-spacing:-.04em;padding:10px 26px 14px;border-radius:14px;background:var(--ink);color:#fff;box-shadow:6px 6px 0 #fff,6px 6px 0 2px var(--ink)}
+.stamp{position:absolute;font-size:44px;font-weight:900;padding:4px 20px 8px;border:8px solid var(--c);color:var(--c);border-radius:16px;background:rgba(255,255,255,.92);letter-spacing:-.04em}
+.pen{position:absolute;border:8px solid var(--c);border-radius:50%}
+#cap{position:absolute;left:0;right:0;top:1395px;display:flex;justify-content:center}
+#capIn{max-width:980px;text-align:center;word-break:keep-all;text-wrap:balance;font-size:58px;font-weight:900;letter-spacing:-.04em;line-height:1.2;background:#fff;border:5px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--ink);padding:16px 34px 20px}
+#capIn b{white-space:nowrap;color:#fff;background:var(--ink);border-radius:10px;padding:0 10px 2px;margin:0 2px}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+svg{overflow:visible}
+/* 러다이트 클립 카드 구멍(.cc). 실제 렌더에서는 투명 + #bg clip-path 구멍, 보드에서는 .ph 자리표시자 */
+.cc{position:absolute;border:6px solid var(--ink);border-radius:30px;box-shadow:14px 14px 0 var(--ink);overflow:hidden;background:#fff}
+.cc .ph{display:none;position:absolute;inset:0;background-image:radial-gradient(rgba(17,17,17,.13) 2.2px,transparent 2.6px);background-size:44px 44px;padding:6% 8% 0}
+html.still .cc .ph{display:block}
+html.tr .cc{background:transparent}
+html.tr .cc .tag{display:none}
+.cc .tag{position:absolute;left:14px;bottom:12px;font-size:26px;font-weight:800;color:#666;background:#EBEBEB;border-radius:999px;padding:2px 16px 4px}
+.xx{position:absolute;pointer-events:none}
+.pd{height:62px;border-radius:999px;border:5px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900;background:#fff;padding:0 22px;white-space:nowrap;box-shadow:5px 5px 0 var(--ink)}
+.pd.on{background:var(--ink);color:#fff}
+#prog{position:absolute;left:50px;top:238px;display:none;gap:14px}
+.mood{position:absolute;top:620px;width:290px;height:430px;border:6px solid var(--ink);border-radius:26px;background:#fff;box-shadow:9px 9px 0 var(--ink);text-align:center;overflow:hidden}
+.mood .pv{height:290px;border-bottom:6px solid var(--ink);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.mood .nm{font-size:38px;font-weight:900;letter-spacing:-.05em;margin-top:30px}
+.sm{position:absolute;width:420px;height:440px;border:6px solid var(--ink);border-radius:30px;box-shadow:12px 12px 0 var(--ink);overflow:hidden;background:#fff;text-align:center}
+.sw{width:120px;height:64px;border-radius:999px;border:6px solid var(--ink);position:relative;background:#fff;flex:none}
+.sw i{position:absolute;top:5px;left:6px;width:42px;height:42px;border-radius:50%;background:var(--ink)}
+.tg{position:absolute;font-size:30px;font-weight:900;color:#666;white-space:nowrap}
+</style></head><body>
+<div id="bg"></div><div id="doos"></div>
+<div id="logo"><span class="coogle">C<span class="ring"></span><span class="ring f"></span>gle</span></div>
+
+<!-- 1 훅 (0초부터 큰 제목 + BEFORE) -->
+<div class="S" id="s1">
+ <div class="title" data-a="-1" style="top:262px;font-size:116px;line-height:1.06">클로드가 만든 화면<br>딱 <v>티</v> 나요</div>
+ <div class="win" id="w1" style="left:50px;top:610px;width:640px;transform-origin:0 0"><div class="bar"><i></i><i></i><i></i><span>acme.ai</span></div><div class="vw" style="height:420px"><div class="in" data-mock="B" style="transform:scale(.69)"></div></div></div>
+ <div class="pen" data-a="0.5" style="left:100px;top:760px;width:430px;height:190px;transform:rotate(-6deg)"></div>
+ <div class="stamp" data-a="0.9" style="left:420px;top:680px;transform:rotate(9deg)">AI 티</div>
+ <div class="cc" id="c1" data-a="0.2" style="left:630px;top:920px;width:400px;height:420px"><div class="ph" data-ph="A"></div><div class="tag">러다이트 클립 A</div></div>
+</div>
+
+<!-- 2 콜아웃 -->
+<div class="S" id="s2">
+ <div class="kick" data-a="0">딱 두 가지예요</div><div class="title" data-a="0.05">그라데이션 + <v>같은 글꼴</v></div>
+ <div class="win" id="w2" style="top:560px;width:900px"><div class="bar"><i></i><i></i><i></i><span>acme.ai</span></div><div class="vw" style="height:680px"><div class="in" data-mock="B" style="transform:scale(.987)"></div></div></div>
+ <div class="pen" data-a="0.7" style="left:130px;top:760px;width:820px;height:300px;transform:rotate(-2deg)"></div>
+ <div class="lab" data-a="0.9" style="left:40px;top:700px;transform:rotate(-4deg)">보라 그라데이션</div>
+ <div class="lab" data-a="1.3" style="left:560px;top:1100px;transform:rotate(3deg)">다 똑같은 글꼴</div>
+</div>
+
+<!-- 3 앤트로픽 블로그 -->
+<div class="S" id="s3">
+ <div class="kick" data-a="0">앤트로픽이 직접 밝힌 이유</div><div class="title" data-a="0.05"><v>공식 블로그</v>에 있어요</div>
+ <div class="win" id="w3" style="top:590px;transform-origin:0 0"><div class="bar"><i></i><i></i><i></i><span>claude.com/blog</span></div>
+  <div style="padding:30px 40px 34px;height:640px">
+   <div style="font-size:26px;font-weight:800;color:#777;letter-spacing:.06em">BLOG · 2025.11.12</div>
+   <div style="font-family:Lora,'Noto Serif CJK KR',serif;font-size:62px;font-weight:700;line-height:1.1;letter-spacing:-.02em;margin-top:14px">Improving frontend design through Skills</div>
+   <div style="font-size:26px;font-weight:700;color:#555;margin-top:16px">by Anthropic</div>
+   <div style="margin-top:34px;border-left:12px solid var(--ink);padding-left:28px;font-family:Lora,'Noto Serif CJK KR',serif;font-style:italic;font-size:44px;line-height:1.3">“…<span id="qt" style="background:linear-gradient(var(--ink),var(--ink)) no-repeat 0 100%/0 100%;color:#111">Inter fonts, purple gradients on white backgrounds</span>…”</div>
+  </div></div>
+</div>
+
+<!-- 4 종 곡선 -->
+<div class="S" id="s4">
+ <div class="kick" data-a="0">왜 다 똑같냐면</div><div class="title" data-a="0.05"><v>무난한 쪽</v>으로 쏠려서</div>
+ <div class="card" style="left:70px;top:590px;width:940px;height:690px"></div>
+ <svg id="bell" width="940" height="690" viewBox="0 0 940 690" style="position:absolute;left:70px;top:590px">
+  <path d="M60 560 H880" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+  <path id="curve" d="M60 560 C220 556 330 540 400 330 C440 190 500 190 540 330 C610 540 720 556 880 560" fill="#fff" stroke="#111" stroke-width="9" stroke-linejoin="round"/>
+  <g id="dots"></g>
+  <text x="470" y="620" text-anchor="middle" font-size="34" font-weight="900" fill="#555" font-family="Noto Sans CJK KR">← 개성 있는 디자인 · 무난한 디자인 · 개성 있는 디자인 →</text>
+ </svg>
+ <div class="lab" data-a="0.6" style="left:330px;top:640px;transform:rotate(-2deg)">제일 무난한 디자인</div>
+ <svg id="arr" width="300" height="200" viewBox="0 0 300 200" style="position:absolute;left:130px;top:850px"><path d="M10 20 C60 20 160 40 230 150" fill="none" stroke="#111" stroke-width="12" stroke-linecap="round"/><path d="M185 140 L238 164 L240 104" fill="none" stroke="#111" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div class="chip k" data-a="1.0" style="left:50px;top:760px;font-size:36px;transform:rotate(-3deg)">자꾸 여기로 쏠려요</div>
+</div>
+
+<!-- 5 공식 디자인 스킬 + 클립 B -->
+<div class="S" id="s5">
+ <div class="kick" data-a="0">그래서 만든 게</div><div class="title" data-a="0.05"><v>공식 디자인 스킬</v></div>
+ <div class="win" id="w5" style="top:560px"><div class="bar"><i></i><i></i><i></i><span>frontend-design / SKILL.md</span></div>
+  <div style="padding:20px 34px 24px;font-family:'Noto Sans Mono','DejaVu Sans Mono','Noto Sans CJK KR',monospace;font-size:34px;font-weight:700;line-height:1.5"><div>name: <b style="background:#111;color:#fff;padding:0 8px;border-radius:6px">frontend-design</b></div></div></div>
+ <div class="chip" data-a="0.5" style="left:50%;top:790px;transform:translateX(-50%);font-size:34px;box-shadow:none;border-width:4px">화면 만들 때 켜지는 디자인 설명서</div>
+ <div class="cc" id="c5" data-a="0.3" style="left:340px;top:880px;width:460px;height:470px"><div class="ph" data-ph="B"></div><div class="tag">러다이트 클립 B</div></div>
+ <div class="stamp" data-a="0.9" style="left:60px;top:1000px;transform:rotate(-8deg);border-color:var(--ink);color:var(--ink);background:#fff;font-size:40px">앤트로픽 공식</div>
+</div>
+
+<!-- 6 전체 화면 숫자 -->
+<div class="S" id="s6">
+ <div class="kick" data-a="0" style="top:380px">벌써 설치가</div>
+ <div id="big" style="position:absolute;left:100px;right:100px;top:520px;text-align:center"><span style="display:inline-block;background:var(--ink);color:#fff;font-size:330px;font-weight:900;letter-spacing:-.06em;line-height:1;padding:20px 60px 40px;border-radius:50px;box-shadow:20px 20px 0 #fff,20px 20px 0 6px var(--ink)">6만+</span></div>
+ <div class="chip" data-a="0.9" style="left:50%;top:1010px;transform:translateX(-50%);font-size:46px">설치 (skills.sh 기준)</div>
+ <div class="stamp" data-a="1.3" style="left:140px;top:1130px;transform:rotate(-7deg);border-color:var(--ink);color:var(--ink);background:#fff">frontend-design</div>
+</div>
+
+<!-- 7 분위기 -->
+<div class="S" id="s7">
+ <div class="kick" data-a="0">화면 만들기 전에</div><div class="title" data-a="0.05"><v>분위기</v>부터 정해요</div>
+ <div class="mood" id="m0" style="left:50px"><div class="pv" style="background:#EBEBEB"><span style="font:italic 700 120px Lora,'Noto Serif CJK KR',serif">Aa</span></div><div class="nm">에디토리얼</div></div>
+ <div class="mood" id="m1" style="left:395px"><div class="pv" style="background:repeating-linear-gradient(0deg,#111 0 8px,#fff 8px 24px)"><span style="font:400 90px 'DejaVu Sans Mono',monospace;background:#fff;border:6px solid #111;padding:4px 14px;border-radius:10px">&gt;_</span></div><div class="nm">레트로</div></div>
+ <div class="mood" id="m2" style="left:740px"><div class="pv" style="background:#fff"><span style="font:900 100px 'Archivo Black',Inter,sans-serif;border:10px solid #111;padding:6px 22px;box-shadow:14px 14px 0 #111;background:#fff">AB</span></div><div class="nm" style="font-size:33px;letter-spacing:-.06em;white-space:nowrap">미니멀 브루탈</div></div>
+ <div class="chip k" id="pick" style="left:50%;top:1140px;transform:translateX(-50%)">이 분위기로 갈게요 ✓</div>
+ <svg id="cur" width="80" height="90" viewBox="0 0 80 90" style="position:absolute;left:600px;top:900px"><path d="M10 6 L10 70 L28 56 L40 84 L52 78 L40 52 L64 52Z" fill="#111" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg>
+</div>
+
+<!-- 8 글꼴 -->
+<div class="S" id="s8">
+ <div class="title" data-a="0.05" style="top:330px"><v>글꼴</v>부터 바꿔요</div>
+ <div class="sm" style="left:60px;top:640px" data-a="0.2"><div style="font:800 190px Inter,sans-serif;margin-top:70px;letter-spacing:-.04em">Aa</div><div style="font-size:36px;font-weight:900;color:#777;margin-top:20px">Inter · Roboto</div></div>
+ <svg id="x8" class="xx" width="440" height="460" viewBox="0 0 440 460" style="left:50px;top:630px"><path d="M30 40 L410 420 M410 40 L30 420" stroke="#FF4B3E" stroke-width="18" stroke-linecap="round"/></svg>
+ <svg width="120" height="90" viewBox="0 0 120 90" style="position:absolute;left:480px;top:810px"><path d="M10 45 H100 M66 14 L102 45 L66 76" fill="none" stroke="#111" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div class="sm" id="r8" style="left:600px;top:640px;background:#EBEBEB"><div style="font:italic 700 190px Lora,'Noto Serif CJK KR',serif;margin-top:70px;letter-spacing:-.04em">Aa</div><div style="font-size:36px;font-weight:900;color:#111;margin-top:20px">개성 있는 글꼴</div></div>
+</div>
+
+<!-- 9 배경 -->
+<div class="S" id="s9">
+ <div class="title" data-a="0.05"><v>배경</v>에 질감과 깊이</div>
+ <div class="sm" style="left:60px;top:640px" data-a="0.2"><div style="position:absolute;left:50px;top:70px;width:320px;height:230px;background:#EBEBEB;border-radius:10px"></div><div style="position:absolute;left:0;right:0;top:340px;font-size:36px;font-weight:900;color:#777">단색 배경</div></div>
+ <svg id="x9" class="xx" width="440" height="460" viewBox="0 0 440 460" style="left:50px;top:630px"><path d="M30 40 L410 420 M410 40 L30 420" stroke="#FF4B3E" stroke-width="18" stroke-linecap="round"/></svg>
+ <svg width="120" height="90" viewBox="0 0 120 90" style="position:absolute;left:480px;top:810px"><path d="M10 45 H100 M66 14 L102 45 L66 76" fill="none" stroke="#111" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div class="sm" id="r9" style="left:600px;top:640px;background:#EBEBEB">
+  <div class="gr" style="position:absolute;inset:0"></div>
+  <div style="position:absolute;left:70px;top:60px;width:260px;height:200px;background:#fff;border:5px solid #111;box-shadow:20px 20px 0 #111,38px 38px 0 #fff,38px 38px 0 5px #111"></div>
+  <div style="position:absolute;left:30px;top:290px;width:230px;height:70px;background:#111;border-radius:10px;transform:rotate(-4deg)"></div>
+  <div style="position:absolute;left:0;right:0;top:368px;font-size:36px;font-weight:900;color:#111">질감 + 깊이</div></div>
+</div>
+
+<!-- 10 움직임 + 클립 C -->
+<div class="S" id="s10">
+ <div class="title" data-a="0.05"><v>움직임</v>도 착착</div>
+ <div class="win" id="w10" style="top:560px"><div class="bar"><i></i><i></i><i></i><span>acme.ai</span></div>
+  <div class="vw" style="height:330px">
+   <div id="g0" style="position:absolute;left:40px;top:30px;width:820px;height:70px;border:5px solid #111;border-radius:14px;background:#111"></div>
+   <div id="g1" style="position:absolute;left:40px;top:128px;width:520px;height:170px;border:5px solid #111;border-radius:14px;background:#EBEBEB"></div>
+   <div id="g2" style="position:absolute;left:600px;top:128px;width:260px;height:80px;border:5px solid #111;border-radius:14px;background:#fff"></div>
+   <div id="g3" style="position:absolute;left:600px;top:226px;width:260px;height:72px;border:5px solid #111;border-radius:14px;background:#111"></div>
+  </div></div>
+ <div class="cc" id="c10" data-a="0.3" style="left:330px;top:930px;width:420px;height:420px"><div class="ph" data-ph="C"></div><div class="tag">러다이트 클립 C</div></div>
+ <div class="chip k" data-a="1.3" style="left:60px;top:1000px;font-size:34px;transform:rotate(-5deg)">하나씩 순서대로</div>
+</div>
+
+<!-- 11 전체 화면 BEFORE vs AFTER -->
+<div class="S" id="s11">
+ <div class="win" id="wb" style="left:90px;top:200px"><div class="bar"><i></i><i></i><i></i><span>BEFORE</span></div><div class="vw" style="height:380px"><div class="in" data-mock="B" style="transform:scale(.987)"></div></div></div>
+ <div class="pen" data-a="0.5" style="left:200px;top:330px;width:700px;height:210px;transform:rotate(-3deg)"></div>
+ <div class="stamp" data-a="0.8" style="left:700px;top:215px;transform:rotate(8deg)">AI 티</div>
+ <div class="lab" id="vs" style="left:50%;top:706px;font-size:62px;transform:translateX(-50%) rotate(-2deg)">똑같이 부탁했는데</div>
+ <div class="win" id="wa" style="left:90px;top:850px"><div class="bar"><i></i><i></i><i></i><span>AFTER</span></div><div class="vw" style="height:380px"><div class="in" data-mock="A" style="transform:scale(.987)"></div></div></div>
+</div>
+
+<!-- 12 무료 플랜 -->
+<div class="S" id="s12">
+ <div class="kick" data-a="0">무료 플랜도 OK</div><div class="title" data-a="0.05">설정에서 <v>하나만</v> 켜기</div>
+ <div class="win" id="w12" style="top:620px"><div class="bar"><i></i><i></i><i></i><span>설정 > 기능</span></div>
+  <div style="padding:30px 34px 34px"><div style="display:flex;align-items:center;gap:20px"><div style="flex:1"><div style="font-size:42px;font-weight:900">코드 실행 및 파일 생성</div><div style="font-size:28px;color:#666;margin-top:8px">스킬을 쓰려면 켜 두세요</div></div><span class="sw" id="sw"><i id="knob"></i></span></div>
+  <div style="font-size:30px;color:#666;margin-top:26px;border-top:4px solid #EBEBEB;padding-top:20px">무료 플랜부터 유료 플랜까지 다 돼요</div></div></div>
+ <div class="chip k" data-a="1.0" style="left:50%;top:1100px;transform:translateX(-50%)">설정 > 기능</div>
+</div>
+
+<!-- 13 CTA 팔로우·댓글 -->
+<div class="S" id="s13">
+ <div class="kick" data-a="0">팔로우하고 댓글에</div><div class="title" data-a="0.05"><v>'디자인'</v> 남기면</div>
+ <div class="chip" id="fol" style="left:50%;top:640px;font-size:52px;padding:18px 70px;transform:translateX(-50%)">팔로우</div>
+ <div class="card" id="cbox" style="left:90px;top:840px;width:900px;height:150px;display:flex;align-items:center;padding:0 34px;font-size:56px;font-weight:900"><span style="width:84px;height:84px;border-radius:50%;background:#EBEBEB;border:5px solid #111;margin-right:24px;flex:none"></span><span id="typed"></span><span id="caret" style="display:inline-block;width:5px;height:58px;background:#111;margin-left:6px"></span><span style="margin-left:auto;font-size:36px">게시</span></div>
+</div>
+
+<!-- 14 CTA DM 도착 + 클립 D -->
+<div class="S" id="s14">
+ <div class="kick" data-a="0">DM으로 바로</div><div class="title" data-a="0.05"><v>도착!</v></div>
+ <div class="card" id="dm" style="left:110px;top:580px;width:860px;padding:28px 32px;background:#EBEBEB">
+  <div style="display:flex;align-items:center;gap:16px;font-size:32px;font-weight:900"><span style="width:62px;height:62px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px">C</span>coogle.ai<span style="margin-left:auto;font-size:26px;color:#666">방금</span></div>
+  <div style="margin-top:16px;background:#fff;border:5px solid #111;border-radius:22px;padding:16px 24px;font-size:38px;font-weight:900;line-height:1.35">디자인 스킬 넣는 방법이 도착했어요</div></div>
+ <div class="cc" id="c14" data-a="0.5" style="left:360px;top:900px;width:380px;height:430px"><div class="ph" data-ph="D"></div><div class="tag">러다이트 클립 D</div></div>
+</div>
+
+<div id="prog"><span class="pd">① 글꼴</span><span class="pd">② 배경</span><span class="pd">③ 움직임</span></div>
+<div id="cap"><div id="capIn"></div></div>
+<div id="flash"></div>
+<script src="mocks.js"></script>
+<script src="main.js"></script>
+</body></html>
