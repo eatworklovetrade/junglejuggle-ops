@@ -1,0 +1,7179 @@
+{
+ "collected_at": "2026-12-02T22:16:45+00:00",
+ "accounts": {
+  "ekke.now": {
+   "followers_count": 413512,
+   "media_count": 7197,
+   "posts": [
+    {
+     "id": "18136225714683648",
+     "comments_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgcSjwfIEV_/",
+     "timestamp": "2026-12-02T10:00:02+0000",
+     "slides": 10,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "📊 올해 다들 어디에 투자했나 함 볼까~",
+      "last_question": "(koreainvestment-event.com/ebiz?tab=trend)",
+      "structure": "해시태그>이모지소제목>항목>문장×4>항목>문장×3>이모지소제목>항목×3>문장>항목×2>문장>항목>문장>항목>문장>항목>문장×2>항목>문장×2>이모지소제목×2>문장",
+      "numbers": [
+       "60%",
+       "73%",
+       "13%",
+       "1",
+       "26년"
+      ],
+      "hashtags": [
+       "#광고"
+      ],
+      "keywords": [
+       "한투",
+       "보유",
+       "올해",
+       "다들",
+       "어디에",
+       "남들은",
+       "사고",
+       "주식",
+       "트렌드",
+       "궁금한",
+       "계좌",
+       "어떻게"
+      ],
+      "series": "",
+      "chars": 736,
+      "lines": 32,
+      "emoji_per_100": 0.54,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": true
+     },
+     "visual": {
+      "cover_text": "결산 PICK 어디에 는지 확인 rue 올해",
+      "cover_chars": 18,
+      "visual": "graphic",
+      "top5_share": 0.631,
+      "n_colors": 54,
+      "face": false,
+      "colors": [
+       "#10D0B0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "17896123134449467",
+     "comments_count": 32,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgcLv42IH2o/",
+     "timestamp": "2026-12-02T09:00:18+0000",
+     "slides": 6,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "💸 버핏이 꼭 지켰던 일상 루틴",
+      "last_question": "",
+      "structure": "이모지소제목>항목×2>문장>결론>번호>항목>번호>항목×3>번호>항목>번호>항목>번호>항목>번호>항목>번호>항목>번호>항목>번호>항목>이모지소제목>항목>이모지소제목>문장>이모지소제목>문장",
+      "numbers": [
+       "1일",
+       "10",
+       "1",
+       "68년",
+       "1958년",
+       "2",
+       "3.17달러",
+       "2.95달러",
+       "2.61달러",
+       "3",
+       "5",
+       "4",
+       "5",
+       "5",
+       "5개"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "시간",
+       "일상",
+       "하루",
+       "루틴",
+       "가지",
+       "집에서",
+       "날엔",
+       "달러",
+       "직접",
+       "매일",
+       "콜라",
+       "읽기"
+      ],
+      "series": "",
+      "chars": 682,
+      "lines": 31,
+      "emoji_per_100": 0.59,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "영원히 10 일상 루틴",
+      "cover_chars": 9,
+      "visual": "graphic",
+      "top5_share": 0.626,
+      "n_colors": 38,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18123914212750843",
+     "comments_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgcJsgmCYNw/",
+     "timestamp": "2026-12-02T08:42:54+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "💸 100억 원에 스테이씨 소속사 품는 SM",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장×4>항목>문장×2>이모지소제목>항목>문장×4>항목>문장>항목×2>문장>항목>문장>이모지소제목×2>문장",
+      "numbers": [
+       "100억",
+       "1일",
+       "100억",
+       "74.6%",
+       "18일",
+       "2023년",
+       "3.0",
+       "5월"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "레이블",
+       "스테이씨",
+       "SM",
+       "소속사",
+       "언차일드의",
+       "지분",
+       "SM이",
+       "멀티",
+       "SM은",
+       "음악",
+       "활용한",
+       "원에"
+      ],
+      "series": "",
+      "chars": 555,
+      "lines": 25,
+      "emoji_per_100": 0.72,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "0 SM",
+      "cover_chars": 3,
+      "visual": "photo",
+      "top5_share": 0.44,
+      "n_colors": 48,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18430501288152777",
+     "comments_count": 5,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgcIm2IoJx7/",
+     "timestamp": "2026-12-02T08:33:15+0000",
+     "slides": 8,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🧵 12.5센트에 빡쳐서 산 회사",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장×2>결론>번호>항목>문장>결론>문장>이모지소제목>항목>문장>항목>문장×3>항목>문장×2>결론>문장>이모지소제목×2>문장",
+      "numbers": [
+       "12.5",
+       "1962년",
+       "11.5달러",
+       "11.375달러",
+       "12.5",
+       "1조",
+       "96",
+       "12월",
+       "1일",
+       "96",
+       "74일",
+       "99%",
+       "393억",
+       "1958년",
+       "18만"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "버크셔",
+       "버핏은",
+       "주식을",
+       "달러",
+       "센트에",
+       "빡쳐서",
+       "해서웨이",
+       "회사가",
+       "세로",
+       "예정임",
+       "회사",
+       "망해가는"
+      ],
+      "series": "",
+      "chars": 570,
+      "lines": 25,
+      "emoji_per_100": 0.7,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "버크셔 워렌 였다? 5541. 2026. 12. 02. MSS 떠난 워렌",
+      "cover_chars": 68,
+      "visual": "graphic",
+      "top5_share": 0.894,
+      "n_colors": 32,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "17911660254596739",
+     "comments_count": 5,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dgbvu1xi-FL/",
+     "timestamp": "2026-12-02T05:30:03+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🌳 버크셔해서웨이는 이렇게 벌고 씁니다",
+      "last_question": "",
+      "structure": "이모지소제목>문장>항목>문장>항목×3>이모지소제목>항목>문장>항목>문장×2>항목>문장>항목×2>문장×2>이모지소제목×2>문장>이모지소제목>문장",
+      "numbers": [
+       "2025년",
+       "2025년",
+       "4,105억",
+       "2,200만",
+       "-3.23%",
+       "920억",
+       "4,900만",
+       "-15.19%",
+       "672억",
+       "6,000만",
+       "-24.9%",
+       "1조",
+       "1965년",
+       "19.7%",
+       "500"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "달러",
+       "워렌",
+       "버핏은",
+       "기준",
+       "마지막",
+       "경영",
+       "실적",
+       "버핏이",
+       "버크셔해서웨이는",
+       "이렇게",
+       "벌고",
+       "씁니다"
+      ],
+      "series": "",
+      "chars": 599,
+      "lines": 24,
+      "emoji_per_100": 0.83,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "이렇게 벌고 쓴다 2025 연결 기준) 매출 비용 HatHaway 2 1",
+      "cover_chars": 107,
+      "visual": "graphic",
+      "top5_share": 0.856,
+      "n_colors": 45,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#509090"
+      ]
+     }
+    },
+    {
+     "id": "18142017040634703",
+     "comments_count": 18,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgbvkT_izaE/",
+     "timestamp": "2026-12-02T04:54:38+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "👔 미래에셋증권 입사 1년 만에 팀장 된 장남",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장×3>항목×6>문장×5>항목>문장×2>이모지소제목>항목>문장>항목>문장×3>항목>문장>이모지소제목×2>문장",
+      "numbers": [
+       "1년",
+       "1년",
+       "1993년",
+       "2020년",
+       "2022년",
+       "2025년",
+       "2026년",
+       "1",
+       "9월",
+       "48%",
+       "2",
+       "2",
+       "2"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "미래에셋증권",
+       "입사",
+       "박현주",
+       "씨가",
+       "PI",
+       "경영은",
+       "만에",
+       "팀장",
+       "장남",
+       "박준범",
+       "자기자본투자",
+       "회사"
+      ],
+      "series": "",
+      "chars": 662,
+      "lines": 31,
+      "emoji_per_100": 0.6,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "MIRAE 64 미래에셋 팀장 박현주 장남",
+      "cover_chars": 18,
+      "visual": "photo",
+      "top5_share": 0.482,
+      "n_colors": 58,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18130212823676279",
+     "comments_count": 23,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgbpzzUoMnU/",
+     "timestamp": "2026-12-02T04:04:08+0000",
+     "slides": 10,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🫂 세상을 떠난 오마하의 현인",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장>항목>문장>항목>문장>이모지소제목×2>문장",
+      "numbers": [
+       "1일",
+       "96"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "워렌",
+       "생전",
+       "세상을",
+       "떠난",
+       "오마하의",
+       "현인",
+       "향년",
+       "세로",
+       "별세한",
+       "버핏",
+       "버크셔해서웨이",
+       "명예회장"
+      ],
+      "series": "",
+      "chars": 207,
+      "lines": 10,
+      "emoji_per_100": 1.45,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "떠났다 워렌 나기 더그",
+      "cover_chars": 9,
+      "visual": "photo",
+      "top5_share": 0.512,
+      "n_colors": 43,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#301010"
+      ]
+     }
+    },
+    {
+     "id": "18149734927574576",
+     "comments_count": 26,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dgbf5PyIFWR/",
+     "timestamp": "2026-12-02T02:37:30+0000",
+     "slides": 2,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "💰 3,002억 원 베팅하겠소",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장>항목>문장×2>번호>결론>문장>항목>문장×2>항목×2>결론>문장>이모지소제목>항목>문장>항목>문장>항목>문장>항목×4>문장>이모지소제목×2>문장",
+      "numbers": [
+       "3,002억",
+       "1일",
+       "3,002억",
+       "50.31%",
+       "1.95%",
+       "52.26%",
+       "2년",
+       "9월",
+       "1조",
+       "2,497억",
+       "8,202억",
+       "2조",
+       "1954년",
+       "1979년",
+       "2004년"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "다올투자증권",
+       "인수",
+       "건빵",
+       "인수에",
+       "유진그룹",
+       "지분",
+       "기준",
+       "자기자본",
+       "유진투자증권",
+       "베팅하겠소",
+       "회사로",
+       "출발한"
+      ],
+      "series": "",
+      "chars": 629,
+      "lines": 31,
+      "emoji_per_100": 0.64,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "타고 20 건빵 에서 메기 그룹",
+      "cover_chars": 12,
+      "visual": "photo",
+      "top5_share": 0.519,
+      "n_colors": 78,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#30D0F0"
+      ]
+     }
+    },
+    {
+     "id": "18112749431633492",
+     "comments_count": 18,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgbeiIaIIA2/",
+     "timestamp": "2026-12-02T02:25:36+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🧐 AI 컨닝 방안을 찾자.",
+      "last_question": "🧪 6,9월 모의평가 테스트로 검증?",
+      "structure": "이모지소제목>항목>문장×3>항목>문장×5>질문>항목>문장×2>항목>문장×5>이모지소제목×2>문장",
+      "numbers": [
+       "1일",
+       "6,9월",
+       "6",
+       "9월"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "AI",
+       "방안을",
+       "차단",
+       "내년",
+       "시험지",
+       "워터마크",
+       "답변",
+       "컨닝",
+       "찾자",
+       "국무총리실과",
+       "관계부처",
+       "등에"
+      ],
+      "series": "",
+      "chars": 563,
+      "lines": 24,
+      "emoji_per_100": 0.71,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "20 답할 AS 정부, 내년 TS 마크 시험지 검토",
+      "cover_chars": 20,
+      "visual": "photo",
+      "top5_share": 0.581,
+      "n_colors": 46,
+      "face": false,
+      "colors": [
+       "#50D0D0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18510205534098279",
+     "comments_count": 40,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgbZxW1IHLc/",
+     "timestamp": "2026-12-02T01:44:00+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "💉 스시자로 이제 그만~~",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장×4>결론>문장>이모지소제목>항목>문장×3>결론>문장×2>항목>문장×3>결론>문장>이모지소제목×2>문장",
+      "numbers": [
+       "200개",
+       "8월",
+       "25%"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "일본",
+       "마운자로를",
+       "대마도",
+       "냉장",
+       "택배",
+       "스시자로",
+       "그만",
+       "싸게",
+       "사려고",
+       "일본을",
+       "찾는",
+       "한국인이"
+      ],
+      "series": "",
+      "chars": 518,
+      "lines": 25,
+      "emoji_per_100": 0.77,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "당뇨병 많아 그만 사러 오시 일본 릴리 제한",
+      "cover_chars": 17,
+      "visual": "graphic",
+      "top5_share": 0.604,
+      "n_colors": 45,
+      "face": false,
+      "colors": [
+       "#50D0D0",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18104416253644365",
+     "comments_count": 3,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgbWIk6H8xb/",
+     "timestamp": "2026-12-02T01:12:13+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🇺🇸 젠슨 황: 간첩? 기밀 정보? 다 ㄴㄴ",
+      "last_question": "🇺🇸 젠슨 황: 간첩? 기밀 정보? 다 ㄴㄴ",
+      "structure": "문장>항목>문장×3>항목>문장×3>항목>문장×3>이모지소제목>항목>문장×3>항목>문장>결론>문장>이모지소제목>항목>문장×2>이모지소제목×2>문장",
+      "numbers": [
+       "1일",
+       "1일",
+       "2일",
+       "3일"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "비공개",
+       "중국",
+       "젠슨",
+       "기밀",
+       "엔비디아",
+       "없다고",
+       "적도",
+       "CEO는",
+       "주장함",
+       "수출",
+       "청문회",
+       "CEO의"
+      ],
+      "series": "",
+      "chars": 681,
+      "lines": 29,
+      "emoji_per_100": 0.59,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "몰랐다 의회 젠슨 이라 하지",
+      "cover_chars": 11,
+      "visual": "graphic",
+      "top5_share": 0.706,
+      "n_colors": 51,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#50D0D0"
+      ]
+     }
+    },
+    {
+     "id": "18118250282069657",
+     "comments_count": 35,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgbQnBaH0zQ/",
+     "timestamp": "2026-12-02T00:23:56+0000",
+     "slides": 2,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🕊️ 하늘의 별이 된 오마하의 현인",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장>항목>문장×4>결론>항목>문장×2>이모지소제목>항목>문장>항목>문장>이모지소제목>문장>이모지소제목>문장×2>이모지소제목×2>문장",
+      "numbers": [
+       "1일",
+       "96",
+       "15일",
+       "11월",
+       "16일",
+       "7조",
+       "6,150",
+       "922만",
+       "5천",
+       "4",
+       "55억",
+       "7조",
+       "4,000억",
+       "369만",
+       "184.5만"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "버핏",
+       "친절은",
+       "워렌",
+       "버크셔해서웨이",
+       "명예회장은",
+       "주식",
+       "클래스B",
+       "운영하는",
+       "전달",
+       "달러",
+       "복리로",
+       "하늘의"
+      ],
+      "series": "",
+      "chars": 626,
+      "lines": 25,
+      "emoji_per_100": 0.96,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "별세 15 재산 7 버핏.",
+      "cover_chars": 10,
+      "visual": "photo",
+      "top5_share": 0.548,
+      "n_colors": 46,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#705030"
+      ]
+     }
+    },
+    {
+     "id": "17906159340378919",
+     "comments_count": 80,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgbKNOACx6r/",
+     "timestamp": "2026-12-01T23:31:25+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "속보) 워렌 버핏 향년 96세로 별세",
+      "last_question": "",
+      "structure": "문장>항목>문장>항목>문장>항목×2>문장>항목>문장>이모지소제목×2>문장",
+      "numbers": [
+       "96",
+       "96",
+       "1일",
+       "1930년",
+       "1965년",
+       "9월"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "워렌",
+       "버핏",
+       "향년",
+       "세로",
+       "명예회장이",
+       "속보",
+       "별세",
+       "버크셔해서웨이",
+       "별세함",
+       "버크셔해서웨이가",
+       "성명을",
+       "내고"
+      ],
+      "series": "",
+      "chars": 294,
+      "lines": 13,
+      "emoji_per_100": 0.68,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "속보) 워렌 별세 향년 96",
+      "cover_chars": 11,
+      "visual": "photo",
+      "top5_share": 0.458,
+      "n_colors": 63,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18107534507377327",
+     "comments_count": 1,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgbGHK1kojy/",
+     "timestamp": "2026-12-01T22:52:13+0000",
+     "slides": 4,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "자는 동안 놓친 뉴스 😴",
+      "last_question": "",
+      "structure": "문장>이모지소제목>문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "자는",
+       "동안",
+       "놓친",
+       "뉴스",
+       "벌기",
+       "모으기",
+       "쓰기와",
+       "관련된",
+       "가장",
+       "트렌디한",
+       "소식",
+       "받아보기"
+      ],
+      "series": "",
+      "chars": 58,
+      "lines": 3,
+      "emoji_per_100": 3.45,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "자는 동안 놓친 뉴스 2026.12.02. Sst 3 강세 에서 교차 정",
+      "cover_chars": 43,
+      "visual": "graphic",
+      "top5_share": 0.979,
+      "n_colors": 14,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#70F0D0"
+      ]
+     }
+    },
+    {
+     "id": "18350144788286140",
+     "comments_count": 19,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgZlixhIOXg/",
+     "timestamp": "2026-12-01T08:48:23+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🦈 국장에서 살아남자..",
+      "last_question": "📉 근데 결말은?",
+      "structure": "이모지소제목>항목>문장×2>항목>문장>항목>문장×2>결론>문장>질문>항목>문장×4>이모지소제목×2>문장",
+      "numbers": [
+       "18%",
+       "3",
+       "4개"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "국장에서",
+       "살아남자",
+       "부산",
+       "북항에",
+       "상어가",
+       "나타나자",
+       "아기상어",
+       "만든",
+       "더핑크퐁컴퍼니가",
+       "장중",
+       "넘게",
+       "급등함"
+      ],
+      "series": "",
+      "chars": 328,
+      "lines": 20,
+      "emoji_per_100": 1.22,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "Bee 북상 작가 별세 ED 선거 민주당 압승",
+      "cover_chars": 18,
+      "visual": "graphic",
+      "top5_share": 0.95,
+      "n_colors": 14,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#10F0D0"
+      ]
+     }
+    },
+    {
+     "id": "18136945282673700",
+     "comments_count": 57,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgZiyOaIOl4/",
+     "timestamp": "2026-12-01T08:24:16+0000",
+     "slides": 2,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🫰🏻 내돈내산 애사심 ><",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장×2>항목>번호>결론>번호>결론>항목×2>문장×2>항목>문장×2>이모지소제목×2>문장",
+      "numbers": [
+       "11월",
+       "30일",
+       "11월",
+       "24일",
+       "1",
+       "52",
+       "234,808원",
+       "1,221만",
+       "16원",
+       "2",
+       "6,000",
+       "35.859",
+       "3,642만",
+       "7,200원",
+       "4,800만"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "삼성전자",
+       "보통주",
+       "배일택",
+       "단가",
+       "내돈내산",
+       "애사심",
+       "공시된",
+       "삼성전자의",
+       "임원",
+       "주요주주",
+       "특정증권",
+       "소유상황보고서에"
+      ],
+      "series": "",
+      "chars": 501,
+      "lines": 19,
+      "emoji_per_100": 0.8,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "종류 증감 234,808 보통주 52 52 6,000 6,000 6.05",
+      "cover_chars": 49,
+      "visual": "graphic",
+      "top5_share": 0.638,
+      "n_colors": 37,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18652426864013080",
+     "comments_count": 12,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgZe3LNoEi9/",
+     "timestamp": "2026-12-01T07:50:02+0000",
+     "slides": 2,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🇰🇵 북한의 경제를 알아보자",
+      "last_question": "",
+      "structure": "문장>항목>문장×3>결론>문장×3>항목>문장×3>항목>문장>이모지소제목>항목>문장×3>항목>문장×3>항목>문장×2>결론>문장×2>이모지소제목×2>문장",
+      "numbers": [
+       "1일",
+       "2023년",
+       "11월",
+       "10",
+       "40배",
+       "20배",
+       "2023년",
+       "3",
+       "3",
+       "7배",
+       "5,842원",
+       "4만",
+       "846원",
+       "20",
+       "80만"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "북한",
+       "물가",
+       "급등",
+       "원에서",
+       "원으로",
+       "한국은행",
+       "시장",
+       "환율이",
+       "평균",
+       "떨어졌다는",
+       "분기",
+       "기준"
+      ],
+      "series": "",
+      "chars": 814,
+      "lines": 33,
+      "emoji_per_100": 0.49,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "4% 4 2 2 후폭풍 쌀값 7 -8 급등",
+      "cover_chars": 15,
+      "visual": "photo",
+      "top5_share": 0.517,
+      "n_colors": 61,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#309090"
+      ]
+     }
+    },
+    {
+     "id": "17884989300630179",
+     "comments_count": 7,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgZaHj5CYCx/",
+     "timestamp": "2026-12-01T07:30:49+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🏔️ 블랙야크는 이렇게 벌고 씁니다",
+      "last_question": "",
+      "structure": "이모지소제목>문장>항목>문장>항목×3>이모지소제목>항목>문장>항목>문장>항목>문장×3>항목>문장×3>이모지소제목×2>문장",
+      "numbers": [
+       "2025년",
+       "2025년",
+       "2,917억",
+       "2.0%",
+       "64억",
+       "70억",
+       "11월",
+       "1위",
+       "2013년",
+       "45만",
+       "40만",
+       "200",
+       "21개"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "블랙야크",
+       "패딩이",
+       "블랙야크는",
+       "브랜드",
+       "적자",
+       "러시아",
+       "MZ",
+       "중임",
+       "이렇게",
+       "벌고",
+       "씁니다",
+       "연결"
+      ],
+      "series": "",
+      "chars": 510,
+      "lines": 23,
+      "emoji_per_100": 0.78,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "이렇게 벌고 쓴다 블래 2025 연결 기준 야크) 매출 이익 비용 손실 ",
+      "cover_chars": 107,
+      "visual": "graphic",
+      "top5_share": 0.829,
+      "n_colors": 37,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#509090"
+      ]
+     }
+    },
+    {
+     "id": "18232892482336095",
+     "comments_count": 8,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgZYGxdiXWk/",
+     "timestamp": "2026-12-01T06:51:54+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "✈️ 한국공항공사 소속 공항 경영실적 (* 매출 기준 순위)",
+      "last_question": "",
+      "structure": "문장>번호>문장>번호>문장>번호>문장>번호>문장>번호>문장>번호>문장>번호>문장>번호>문장>번호>문장>이모지소제목>문장>번호>문장>번호>문장>번호>문장>번호>문장>이모지소제목>항목×4>결론>문장>이모지소제목×2>문장",
+      "numbers": [
+       "1",
+       "3,653억",
+       "313억",
+       "217억",
+       "2",
+       "2,418억",
+       "627억",
+       "581억",
+       "3",
+       "2,388억",
+       "799억",
+       "735억",
+       "4",
+       "456억",
+       "20억"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "매출",
+       "영업손실",
+       "순손실",
+       "영업이익",
+       "순이익",
+       "한국공항공사",
+       "경영실적",
+       "전년",
+       "대비",
+       "소속",
+       "공항",
+       "기준"
+      ],
+      "series": "",
+      "chars": 911,
+      "lines": 39,
+      "emoji_per_100": 0.66,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "공사 소속 공항 매출 이렇게 2025 기준) 매출 이익 순이익 3,653",
+      "cover_chars": 68,
+      "visual": "graphic",
+      "top5_share": 0.871,
+      "n_colors": 36,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#70F0D0"
+      ]
+     }
+    },
+    {
+     "id": "18069709088619686",
+     "comments_count": 4,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgZM7OViJJA/",
+     "timestamp": "2026-12-01T05:13:54+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🏆 원피스의 넘사벽 1위",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장×2>항목>문장>항목>문장>결론>이모지소제목>문장>번호×9>이모지소제목×4>문장",
+      "numbers": [
+       "1위",
+       "11월",
+       "30일",
+       "2026",
+       "345만",
+       "1위",
+       "2년",
+       "2위",
+       "3위",
+       "4위",
+       "5위",
+       "29",
+       "2026",
+       "10",
+       "2025.11"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "연간",
+       "만화",
+       "오리콘",
+       "판매량",
+       "순위가",
+       "정상을",
+       "블루",
+       "킹덤",
+       "주술회전",
+       "장송의",
+       "프리렌",
+       "HUNTER"
+      ],
+      "series": "",
+      "chars": 575,
+      "lines": 25,
+      "emoji_per_100": 1.04,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "JUMP COMICS 원피스 2026",
+      "cover_chars": 17,
+      "visual": "photo",
+      "top5_share": 0.449,
+      "n_colors": 81,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18121076459119935",
+     "comments_count": 4,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgZJJylIGO7/",
+     "timestamp": "2026-12-01T04:40:56+0000",
+     "slides": 2,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🍽️ 연말에 호텔 뷔페 한번 누려보자~",
+      "last_question": "",
+      "structure": "이모지소제목>문장>이모지소제목>항목×3>번호>항목>번호>항목×2>번호>항목>번호>항목>번호>항목>이모지소제목>항목>번호>항목>결론>이모지소제목>문장",
+      "numbers": [
+       "1위",
+       "235,000원",
+       "12.18",
+       "31",
+       "12.19",
+       "31",
+       "12.24",
+       "25",
+       "31",
+       "4",
+       "4위",
+       "234,000원",
+       "12.19",
+       "31",
+       "5"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "서울",
+       "호텔",
+       "연말에",
+       "뷔페",
+       "공동",
+       "라세느",
+       "조선",
+       "웨스틴",
+       "그랜드",
+       "파르나스",
+       "키친",
+       "한번"
+      ],
+      "series": "",
+      "chars": 621,
+      "lines": 24,
+      "emoji_per_100": 0.81,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "가격 11 순위 호텔 가격 호텔 THESHILLA 롯데 서울 조선 서울 ",
+      "cover_chars": 67,
+      "visual": "graphic",
+      "top5_share": 0.96,
+      "n_colors": 15,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#3010F0"
+      ]
+     }
+    },
+    {
+     "id": "18201459544386195",
+     "comments_count": 2,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgY5QVPn--h/",
+     "timestamp": "2026-12-01T02:21:23+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🗳️ 압승했더니 발생한 인력난 ㄷㄷ",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장×2>결론>문장×2>이모지소제목>항목>문장×3>항목>문장>결론>문장>이모지소제목>항목>문장×2>결론>문장×2>이모지소제목×2>문장",
+      "numbers": [
+       "638",
+       "6",
+       "1명",
+       "1,000명",
+       "1,000명",
+       "6",
+       "6,000명",
+       "1,000",
+       "50%"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "최대",
+       "새로",
+       "공화당이",
+       "의원이",
+       "행정",
+       "주지사",
+       "명이",
+       "민주당",
+       "중임",
+       "압승했더니",
+       "발생한",
+       "인력난"
+      ],
+      "series": "",
+      "chars": 568,
+      "lines": 26,
+      "emoji_per_100": 0.88,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "제발 지원 4 AL 발생한 인력 6 급구",
+      "cover_chars": 15,
+      "visual": "graphic",
+      "top5_share": 0.646,
+      "n_colors": 43,
+      "face": false,
+      "colors": [
+       "#103070",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18028765295946542",
+     "comments_count": 38,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgY1rqnH7-I/",
+     "timestamp": "2026-12-01T01:50:10+0000",
+     "slides": 2,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🚨 올겨울 노로바이러스도 심상치 않음",
+      "last_question": "",
+      "structure": "이모지소제목>항목×2>문장×2>결론>항목>문장>항목>문장×4>이모지소제목>항목>문장×3>항목>문장>항목>문장>항목>문장×3>이모지소제목×2>문장",
+      "numbers": [
+       "3",
+       "52.4%",
+       "210",
+       "10월",
+       "82명",
+       "11월",
+       "96명",
+       "105명",
+       "125명",
+       "11월",
+       "15",
+       "21일",
+       "101명",
+       "23.8%",
+       "1월"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "환자",
+       "먹는",
+       "감염",
+       "노로바이러스",
+       "환자가",
+       "전국",
+       "셋째",
+       "수를",
+       "표본",
+       "감시",
+       "가장",
+       "굴은"
+      ],
+      "series": "",
+      "chars": 679,
+      "lines": 29,
+      "emoji_per_100": 0.59,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "생굴 먹고 기와 늘어난",
+      "cover_chars": 9,
+      "visual": "photo",
+      "top5_share": 0.501,
+      "n_colors": 51,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18112871828246202",
+     "comments_count": 34,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgYuW6Fn6Pw/",
+     "timestamp": "2026-12-01T00:46:10+0000",
+     "slides": 3,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🧥 동묘 2만 원 패딩이 러시아에선 40만 원?",
+      "last_question": "🧥 동묘 2만 원 패딩이 러시아에선 40만 원?",
+      "structure": "질문>항목>문장×2>항목>문장×2>항목>문장×2>이모지소제목>항목>문장×3>항목>문장×2>항목>문장×2>항목>문장×4>결론>문장×2>이모지소제목>문장",
+      "numbers": [
+       "2만",
+       "40만",
+       "2만",
+       "30만",
+       "46만",
+       "30만",
+       "2013",
+       "2014년",
+       "2023년",
+       "2,000억",
+       "2,530억",
+       "26.5%"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "빈티지",
+       "아크테릭스",
+       "중고",
+       "패딩이",
+       "블랙야크",
+       "러시아",
+       "익스트림",
+       "피크",
+       "동묘",
+       "러시아에선",
+       "서울",
+       "동묘시장에서"
+      ],
+      "series": "",
+      "chars": 730,
+      "lines": 31,
+      "emoji_per_100": 0.55,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "몸값 40 러시아 패딩",
+      "cover_chars": 9,
+      "visual": "photo",
+      "top5_share": 0.604,
+      "n_colors": 63,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18137317264776330",
+     "comments_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgYhOnHk7cG/",
+     "timestamp": "2026-11-30T22:51:26+0000",
+     "slides": 4,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "자는 동안 놓친 뉴스😴",
+      "last_question": "",
+      "structure": "문장>이모지소제목>문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "자는",
+       "동안",
+       "놓친",
+       "뉴스",
+       "벌기",
+       "모으기",
+       "쓰기와",
+       "관련된",
+       "가장",
+       "트렌디한",
+       "소식",
+       "받아보기"
+      ],
+      "series": "",
+      "chars": 57,
+      "lines": 3,
+      "emoji_per_100": 3.51,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "자는 동안 놓친 뉴스 2026.12.01. Sst 강세 증시 상승 김정은",
+      "cover_chars": 40,
+      "visual": "graphic",
+      "top5_share": 0.979,
+      "n_colors": 13,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#70F0D0"
+      ]
+     }
+    },
+    {
+     "id": "18085832576710503",
+     "comments_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgXJAE0n-9A/",
+     "timestamp": "2026-11-30T10:00:02+0000",
+     "slides": 7,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🤖 갈수록 기특해지는 챗GPT…",
+      "last_question": "⚡ 속도와 디테일까지 챙겼다고?",
+      "structure": "해시태그>이모지소제목>항목>문장>항목>문장×2>항목>문장×2>질문>항목>문장>항목>문장×3>항목>문장×7>이모지소제목×2>문장",
+      "numbers": [
+       "11월",
+       "4일",
+       "2.6",
+       "50%",
+       "2.6",
+       "2.6"
+      ],
+      "hashtags": [
+       "#광고"
+      ],
+      "keywords": [
+       "챗GPT",
+       "이미지",
+       "Images",
+       "생성",
+       "움직임을",
+       "만들",
+       "원하는",
+       "캐릭터",
+       "한층",
+       "기존",
+       "이렇게",
+       "갈수록"
+      ],
+      "series": "",
+      "chars": 565,
+      "lines": 28,
+      "emoji_per_100": 0.71,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": true
+     },
+     "visual": {
+      "cover_text": "갈수록 해지는 AS 이젠 까지 만들어 Tes 근황",
+      "cover_chars": 20,
+      "visual": "graphic",
+      "top5_share": 0.715,
+      "n_colors": 48,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18132354109861949",
+     "comments_count": 296,
+     "like_count": 193,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgW8SBEIIAm/",
+     "timestamp": "2026-11-30T08:09:21+0000",
+     "slides": 7,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🤖 클로드 Ultra 6개월 무료로 뽑아먹자",
+      "last_question": "힉필이 더 궁금해?",
+      "structure": "해시태그>이모지소제목>항목>문장>항목>문장×5>항목>결론>문장>이모지소제목>항목>문장×5>항목>문장>질문>문장>해시태그>이모지소제목×2>문장",
+      "numbers": [
+       "6개",
+       "200",
+       "6개",
+       "11",
+       "30",
+       "75%",
+       "3일"
+      ],
+      "hashtags": [
+       "#광고",
+       "#HiggsfieldCreator"
+      ],
+      "keywords": [
+       "가능함",
+       "클로드",
+       "Ultra",
+       "개월",
+       "Claude",
+       "같은",
+       "Higgsfield",
+       "하루",
+       "사이버먼데이",
+       "무료로",
+       "뽑아먹자",
+       "플랜을"
+      ],
+      "series": "",
+      "chars": 585,
+      "lines": 28,
+      "emoji_per_100": 0.85,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": true
+     },
+     "visual": {
+      "cover_text": "월요일 AM 월요일 시켜줘. 무료 클로드 만든 퇴치제",
+      "cover_chars": 22,
+      "visual": "graphic",
+      "top5_share": 0.636,
+      "n_colors": 37,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18116371835335270",
+     "comments_count": 8,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgW6NWiIHWV/",
+     "timestamp": "2026-11-30T07:51:14+0000",
+     "slides": 2,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🌡️ 이제 사무실에서 패딩 벗음",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장>항목×4>문장×3>항목>문장>이모지소제목>항목>문장×3>번호>항목×3>문장×3>번호>항목×3>결론>이모지소제목×2>문장",
+      "numbers": [
+       "30일",
+       "2",
+       "28",
+       "26",
+       "18",
+       "20",
+       "1980년",
+       "2",
+       "28",
+       "18",
+       "2",
+       "2024년",
+       "2",
+       "1",
+       "28"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "이상",
+       "이하",
+       "업무",
+       "지표",
+       "기준",
+       "효율",
+       "개선",
+       "실내온도",
+       "냉방",
+       "난방",
+       "국가",
+       "최대"
+      ],
+      "series": "",
+      "chars": 738,
+      "lines": 32,
+      "emoji_per_100": 0.54,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "SS 부터 2 기관 냉난방 기준",
+      "cover_chars": 12,
+      "visual": "photo",
+      "top5_share": 0.468,
+      "n_colors": 47,
+      "face": false,
+      "colors": [
+       "#303030",
+       "#50D0D0"
+      ]
+     }
+    },
+    {
+     "id": "18118903949123756",
+     "comments_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgWvkOkoITn/",
+     "timestamp": "2026-11-30T06:18:14+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🏔️ 노스페이스는 이렇게 벌고 씁니다",
+      "last_question": "",
+      "structure": "이모지소제목>문장>항목>문장>항목×3>이모지소제목>항목>문장×4>항목>문장×2>결론>이모지소제목×2>문장",
+      "numbers": [
+       "2025년",
+       "2025년",
+       "1조",
+       "564억",
+       "5.1%",
+       "2,202억",
+       "0.3%",
+       "1,737억",
+       "13.5%",
+       "1992년",
+       "2013년",
+       "1997년",
+       "2003년",
+       "1위",
+       "373억"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "노스페이스를",
+       "매출",
+       "내는",
+       "골드윈이",
+       "노스페이스",
+       "노스페이스는",
+       "이렇게",
+       "벌고",
+       "씁니다",
+       "기준",
+       "법인명",
+       "영원아웃도어"
+      ],
+      "series": "",
+      "chars": 449,
+      "lines": 20,
+      "emoji_per_100": 0.89,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "이렇게 벌고 쓴다 2025 기준 매출 이익 비용 이익 이익 20.8% 매",
+      "cover_chars": 105,
+      "visual": "graphic",
+      "top5_share": 0.803,
+      "n_colors": 39,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#509090"
+      ]
+     }
+    },
+    {
+     "id": "18510146008100520",
+     "comments_count": 14,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgWqjpqiwIj/",
+     "timestamp": "2026-11-30T05:36:05+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🎓 철학 붐은 온다",
+      "last_question": "",
+      "structure": "이모지소제목>항목>문장>항목×4>문장>항목×2>이모지소제목>항목>문장×2>항목>문장>항목>이모지소제목>문장>항목×2>문장>항목>문장>이모지소제목>문장",
+      "numbers": [
+       "2021년",
+       "2025년",
+       "55.6%",
+       "77.3%",
+       "86.8%",
+       "72.6%",
+       "2020",
+       "2026",
+       "9.92",
+       "1",
+       "15.56",
+       "1",
+       "7.59",
+       "1",
+       "4.31"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "철학과",
+       "컴퓨터공학부",
+       "서울대",
+       "졸업생의",
+       "대비",
+       "변화",
+       "경쟁률",
+       "학년도",
+       "AI",
+       "철학자",
+       "철학",
+       "붐은"
+      ],
+      "series": "",
+      "chars": 622,
+      "lines": 26,
+      "emoji_per_100": 0.64,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "서울대 공학부 취업률 변화 철학과 공학부 2021 2025 교육부 알리미",
+      "cover_chars": 32,
+      "visual": "graphic",
+      "top5_share": 0.961,
+      "n_colors": 14,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#70F0D0"
+      ]
+     }
+    }
+   ]
+  },
+  "newneek.official": {
+   "followers_count": 254162,
+   "media_count": 2305,
+   "posts": [
+    {
+     "id": "18116645005896849",
+     "comments_count": 1,
+     "like_count": 69,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dgb-sWnD6rh/",
+     "timestamp": "2026-12-02T07:06:37+0000",
+     "slides": 11,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "뉴니커, 그거 알아요? 2026년이 이제 한 달도 안 남았다는 사실이요..😱 재테크 좀 한다는 사람들은 지금",
+      "last_question": "🧂 솔티라이프? 🧂",
+      "structure": "이모지소제목>문장×3>이모지소제목>문장>이모지소제목×7>문장",
+      "numbers": [
+       "2026년",
+       "1",
+       "2",
+       "3",
+       "3",
+       "4"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "연말정산",
+       "미리보기",
+       "환급금을",
+       "솔티라이프",
+       "STEP",
+       "예상",
+       "방법을",
+       "알려드릴게요",
+       "뉴니커",
+       "그거",
+       "알아요",
+       "년이"
+      ],
+      "series": "",
+      "chars": 617,
+      "lines": 14,
+      "emoji_per_100": 2.76,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "이렇게 해야 정산 받는다 지나면 돌이킬 없어요! 환급금 늘리기",
+      "cover_chars": 26,
+      "visual": "graphic",
+      "top5_share": 0.944,
+      "n_colors": 21,
+      "face": false,
+      "colors": [
+       "#303030",
+       "#30F0B0"
+      ]
+     }
+    },
+    {
+     "id": "18051270494821688",
+     "comments_count": 0,
+     "like_count": 29,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dgb7yWajyQ9/",
+     "timestamp": "2026-12-02T06:41:14+0000",
+     "slides": 6,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "청소년도 이제 교통비 돌려받아요! 🚌",
+      "last_question": "",
+      "structure": "문장×3",
+      "numbers": [
+       "12월",
+       "1일",
+       "13",
+       "18",
+       "19"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "청소년도",
+       "교통비",
+       "이용할",
+       "돌려받아요",
+       "일부터",
+       "대중교통비를",
+       "환급해",
+       "주는",
+       "모두의카드",
+       "있게",
+       "됐어요",
+       "그동안은"
+      ],
+      "series": "",
+      "chars": 234,
+      "lines": 3,
+      "emoji_per_100": 0.85,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "카드 12 부터 가입 연령 이제 HALE 교통비 있게 됐어요 연령별 카드",
+      "cover_chars": 29,
+      "visual": "photo",
+      "top5_share": 0.495,
+      "n_colors": 79,
+      "face": false,
+      "colors": [
+       "#70F0D0",
+       "#70F0F0"
+      ]
+     }
+    },
+    {
+     "id": "17995245612115005",
+     "comments_count": 1,
+     "like_count": 45,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgbWXqVj5Ns/",
+     "timestamp": "2026-12-02T01:14:16+0000",
+     "slides": 7,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "#광고 쑥떡, 쑥국으로만 먹던 쑥의 반전 근황 🌿",
+      "last_question": "💡 오늘부터 위스트로와 함께 위 건강 루틴을 시작해 보고 싶다면?",
+      "structure": "해시태그>문장×2>항목>번호×3>질문>결론>문장×2",
+      "numbers": [
+       "30년"
+      ],
+      "hashtags": [
+       "#광고"
+      ],
+      "keywords": [
+       "건강",
+       "날이",
+       "위스트로",
+       "먹는",
+       "동아제약",
+       "쑥떡",
+       "쑥국으로만",
+       "먹던",
+       "쑥의",
+       "반전",
+       "근황",
+       "자극적인"
+      ],
+      "series": "",
+      "chars": 622,
+      "lines": 11,
+      "emoji_per_100": 1.13,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": true
+     },
+     "visual": {
+      "cover_text": "트로 익산 챙기고 싶다면? 요즘 젊은 특히 즐긴 퇴근 떡볶이, 즐긴다",
+      "cover_chars": 28,
+      "visual": "photo",
+      "top5_share": 0.499,
+      "n_colors": 72,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#50D0D0"
+      ]
+     }
+    },
+    {
+     "id": "18172976407520757",
+     "comments_count": 3,
+     "like_count": 55,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgbHAqODwVo/",
+     "timestamp": "2026-12-01T23:00:02+0000",
+     "slides": 8,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "크리스마스가 한 달 앞으로 다가왔어요! 슬슬 친구나 지인에게 줄 선물을 고민하는 뉴니커들 있죠. 매번 주고받",
+      "last_question": "크리스마스가 한 달 앞으로 다가왔어요! 슬슬 친구나 지인에게 줄 선물을 고민하는 뉴니커들 있죠. 매번 주고받",
+      "structure": "이모지소제목>문장×2>이모지소제목>문장×3>이모지소제목>문장",
+      "numbers": [
+       "5만"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "선물을",
+       "크리스마스",
+       "크리스마스가",
+       "앞으로",
+       "다가왔어요",
+       "슬슬",
+       "친구나",
+       "지인에게",
+       "고민하는",
+       "뉴니커들",
+       "있죠",
+       "매번"
+      ],
+      "series": "",
+      "chars": 367,
+      "lines": 9,
+      "emoji_per_100": 2.18,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "크리스마스 몰래",
+      "cover_chars": 7,
+      "visual": "photo",
+      "top5_share": 0.512,
+      "n_colors": 54,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#707010"
+      ]
+     }
+    },
+    {
+     "id": "17914586874308057",
+     "comments_count": 5,
+     "like_count": 446,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgZnrm9D74g/",
+     "timestamp": "2026-12-01T09:07:04+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "청룡영화상 63년 역사상 처음으로 여성 감독이 감독상을 받았어요. 🏆",
+      "last_question": "",
+      "structure": "문장×3",
+      "numbers": [
+       "63년",
+       "10년"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "여성",
+       "감독이",
+       "윤가은",
+       "청룡영화상",
+       "역사상",
+       "처음으로",
+       "감독상을",
+       "받았어요",
+       "영화",
+       "세계의",
+       "주인",
+       "연출한"
+      ],
+      "series": "",
+      "chars": 239,
+      "lines": 3,
+      "emoji_per_100": 0.84,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "영화상 가은 유독 특별한 이유 47 SSS 화상",
+      "cover_chars": 19,
+      "visual": "photo",
+      "top5_share": 0.352,
+      "n_colors": 79,
+      "face": false,
+      "colors": [
+       "#50D0D0",
+       "#707010"
+      ]
+     }
+    },
+    {
+     "id": "18102568439395937",
+     "comments_count": 1,
+     "like_count": 45,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgZU26OD6yY/",
+     "timestamp": "2026-12-01T06:22:35+0000",
+     "slides": 11,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "모두 잠든 새벽 2시, 누군가는 여전히 일하고 있어요. 야간노동은 우리 일상을 유지하는 데 꼭 필요하지만, ",
+      "last_question": "정부는 야간노동을 줄이는 사업장을 지원하고, 새벽 배송 기사 보호 방안도 별도로 논의하겠다고 밝혔어요. 밤에",
+      "structure": "문장×4",
+      "numbers": [
+       "2",
+       "4"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "새벽",
+       "일하는",
+       "보호",
+       "여전히",
+       "밤에",
+       "사람들의",
+       "배송",
+       "모두",
+       "잠든",
+       "누군가는",
+       "일하고",
+       "있어요"
+      ],
+      "series": "",
+      "chars": 504,
+      "lines": 4,
+      "emoji_per_100": 0.2,
+      "ends_with_question": true,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "근무 노동 부터 실효성 논란: 까지 총정리 15",
+      "cover_chars": 19,
+      "visual": "photo",
+      "top5_share": 0.543,
+      "n_colors": 49,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#50D0D0"
+      ]
+     }
+    },
+    {
+     "id": "17941324086125948",
+     "comments_count": 48,
+     "like_count": 121,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgYwVWZP6Gr/",
+     "timestamp": "2026-12-01T01:05:52+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "#제작지원 🎁 정식품 x 뉴닉 🎁",
+      "last_question": "🥛 또 어떤 비밀이 숨어 있어?",
+      "structure": "해시태그>문장>결론>항목>문장>질문>항목>질문>항목>질문>항목",
+      "numbers": [
+       "59%",
+       "4",
+       "100%",
+       "12",
+       "1.7"
+      ],
+      "hashtags": [
+       "#제작지원"
+      ],
+      "keywords": [
+       "베지밀",
+       "정식품",
+       "맛이",
+       "맞는",
+       "있어",
+       "있어요",
+       "뉴닉",
+       "따뜻한",
+       "병이",
+       "생각나는",
+       "요즘",
+       "뉴니커를"
+      ],
+      "series": "",
+      "chars": 719,
+      "lines": 11,
+      "emoji_per_100": 0.97,
+      "ends_with_question": false,
+      "giveaway": true,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "밝혀낸 6 다른 비밀",
+      "cover_chars": 8,
+      "visual": "graphic",
+      "top5_share": 0.811,
+      "n_colors": 17,
+      "face": false,
+      "colors": [
+       "#303030",
+       "#503030"
+      ]
+     }
+    },
+    {
+     "id": "18061528652656655",
+     "comments_count": 2,
+     "like_count": 354,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgXEG6Jj3Ph/",
+     "timestamp": "2026-11-30T09:17:44+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "세종시의 한 중학교에서 외부인이 흉기를 휘둘러 교직원 2명이 중상을 입는 사건이 발생했어요. 피의자는 과거 ",
+      "last_question": "",
+      "structure": "문장×4",
+      "numbers": [
+       "2명",
+       "7월",
+       "8월"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "스토킹",
+       "피의자는",
+       "과거",
+       "학교",
+       "혐의로",
+       "학교에",
+       "것으로",
+       "경찰은",
+       "사건",
+       "세종시의",
+       "중학교에서",
+       "외부인이"
+      ],
+      "series": "",
+      "chars": 445,
+      "lines": 4,
+      "emoji_per_100": 0.0,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "스토킹 전력 전직 공무원? 에서 일어난 Pais",
+      "cover_chars": 20,
+      "visual": "photo",
+      "top5_share": 0.444,
+      "n_colors": 66,
+      "face": false,
+      "colors": [
+       "#50D0D0",
+       "#70F0F0"
+      ]
+     }
+    },
+    {
+     "id": "18195905179399692",
+     "comments_count": 2,
+     "like_count": 112,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgV9fJdj72b/",
+     "timestamp": "2026-11-29T23:00:04+0000",
+     "slides": 7,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "#제작지원 학교도, 지원도 닿지 않던 고려인 청소년 50명에게 생긴 변화 🤝",
+      "last_question": "⊹ 어떻게 함께할 수 있어?",
+      "structure": "해시태그>문장>질문>문장>질문>번호×4>질문>문장>결론",
+      "numbers": [
+       "50명",
+       "2026년",
+       "3",
+       "144",
+       "60%",
+       "36",
+       "25.8%",
+       "186",
+       "200명",
+       "4.7",
+       "5"
+      ],
+      "hashtags": [
+       "#제작지원"
+      ],
+      "keywords": [
+       "고려인",
+       "이중언어",
+       "있어요",
+       "으로",
+       "한국어",
+       "교육",
+       "시간",
+       "향상",
+       "학교도",
+       "지원도",
+       "닿지",
+       "않던"
+      ],
+      "series": "",
+      "chars": 604,
+      "lines": 12,
+      "emoji_per_100": 0.33,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "돌봄 채운 프로젝트 에게",
+      "cover_chars": 10,
+      "visual": "photo",
+      "top5_share": 0.572,
+      "n_colors": 51,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#50D0D0"
+      ]
+     }
+    },
+    {
+     "id": "17958287019338321",
+     "comments_count": 1,
+     "like_count": 247,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgV2pQAj0bS/",
+     "timestamp": "2026-11-29T22:00:01+0000",
+     "slides": 7,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "➊ 올해 수능에서 적발된 부정행위가 지난해보다 70% 가까이 늘었어요 ✍️",
+      "last_question": "",
+      "structure": "이모지소제목>문장×6>이모지소제목>문장×3>항목>문장×2",
+      "numbers": [
+       "70%",
+       "3.6배",
+       "27일",
+       "24일",
+       "4",
+       "-15",
+       "12월",
+       "31일",
+       "12월",
+       "31일",
+       "34년",
+       "1월",
+       "1일",
+       "3.25%",
+       "3.00%"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "올해",
+       "음반",
+       "지난",
+       "에서",
+       "러시아",
+       "울릉도",
+       "인근까지",
+       "영공",
+       "교보문고가",
+       "일을",
+       "끝으로",
+       "DVD"
+      ],
+      "series": "",
+      "chars": 1072,
+      "lines": 14,
+      "emoji_per_100": 1.03,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "11 4 이슈 모음 TOPS airbnb 한국 KOREA",
+      "cover_chars": 24,
+      "visual": "photo",
+      "top5_share": 0.446,
+      "n_colors": 52,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#50D0D0"
+      ]
+     }
+    },
+    {
+     "id": "18103900181647772",
+     "comments_count": 35,
+     "like_count": 82,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgTmdmShx9W/",
+     "timestamp": "2026-11-29T01:00:04+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "뉴닉 트렌드 에디터 ‘조🌿’가 요즘 뜨는 트렌드와 그 너머의 인사이트를 전달하는 시간 ━ 트렌드 도슨트(𝐓𝐫",
+      "last_question": "💡 빔즈의 성장 서사부터 특별한 협업 방식까지 더 알고 싶다면?",
+      "structure": "문장×3>질문>이모지소제목>문장>이모지소제목>문장>이모지소제목>문장>질문>결론",
+      "numbers": [
+       "50",
+       "6.5",
+       "50년",
+       "30",
+       "2026년"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "빔즈",
+       "트렌드",
+       "빔즈스러운",
+       "사람을",
+       "뉴닉",
+       "일본",
+       "있어요",
+       "빔즈는",
+       "미국",
+       "빔즈가",
+       "위한",
+       "AI보다"
+      ],
+      "series": "",
+      "chars": 815,
+      "lines": 12,
+      "emoji_per_100": 0.98,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "50 넘게 받는 이유",
+      "cover_chars": 8,
+      "visual": "graphic",
+      "top5_share": 0.924,
+      "n_colors": 14,
+      "face": false,
+      "colors": [
+       "#505050",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "17996269431073475",
+     "comments_count": 6,
+     "like_count": 257,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgRDA09D6sZ/",
+     "timestamp": "2026-11-28T01:12:43+0000",
+     "slides": 9,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "요즘 유행, 궁금하긴 한데 𓏧",
+      "last_question": "요즘 사람들의 알고리즘이 궁금하다면? 👀",
+      "structure": "이모지소제목>문장×4>이모지소제목×2>문장>이모지소제목>문장>이모지소제목>문장×4",
+      "numbers": [
+       "11월",
+       "4"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "트렌드",
+       "요즘",
+       "뉴닉",
+       "official",
+       "유행",
+       "궁금하긴",
+       "한데",
+       "바빠서",
+       "챙겨볼",
+       "여유도",
+       "없었나요",
+       "마음"
+      ],
+      "series": "",
+      "chars": 356,
+      "lines": 15,
+      "emoji_per_100": 3.09,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "11 4 모음 찾기? 101 SIM 들고 Sst 재욱 202612 OF ",
+      "cover_chars": 33,
+      "visual": "photo",
+      "top5_share": 0.594,
+      "n_colors": 58,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#1090B0"
+      ]
+     }
+    },
+    {
+     "id": "18387802672224018",
+     "comments_count": 2,
+     "like_count": 61,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgPiLNtPo84/",
+     "timestamp": "2026-11-27T11:08:28+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🤔: AI가 아무리 똑똑해져도, 끝까지 대체될 수 없는 직업이 있을까?",
+      "last_question": "여러분은 둘 중 누구의 생각에 더 공감하시나요?",
+      "structure": "질문>문장×3>질문>문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "AI가",
+       "대체될",
+       "일이",
+       "대체할",
+       "일은",
+       "뉴닉",
+       "콘텐츠",
+       "아무리",
+       "똑똑해져도",
+       "끝까지",
+       "직업이",
+       "있을까"
+      ],
+      "series": "",
+      "chars": 423,
+      "lines": 6,
+      "emoji_per_100": 0.71,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "시가 두려운 디자이너 없는",
+      "cover_chars": 11,
+      "visual": "graphic",
+      "top5_share": 0.952,
+      "n_colors": 12,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18204182611380784",
+     "comments_count": 3,
+     "like_count": 338,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgPaJHqD-9Z/",
+     "timestamp": "2026-11-27T09:56:21+0000",
+     "slides": 11,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "뉴니커, 올겨울엔 패딩보다 우산을 더 자주 챙기게 될지도 몰라요. 1950년 이후 76년 만에 역대 가장 강",
+      "last_question": "",
+      "structure": "문장×3",
+      "numbers": [
+       "1950년",
+       "76년"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "슈퍼",
+       "엘니뇨가",
+       "세계",
+       "뉴니커",
+       "올겨울엔",
+       "패딩보다",
+       "우산을",
+       "자주",
+       "챙기게",
+       "될지도",
+       "몰라요",
+       "이후"
+      ],
+      "series": "",
+      "chars": 311,
+      "lines": 3,
+      "emoji_per_100": 0.32,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "슈퍼 엘니뇨 겨울 부터 세계 까지 7 심상치 않은 SAS 날씨 보다 뜻한",
+      "cover_chars": 31,
+      "visual": "graphic",
+      "top5_share": 0.627,
+      "n_colors": 47,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#50D0F0"
+      ]
+     }
+    },
+    {
+     "id": "18135185860748522",
+     "comments_count": 55,
+     "like_count": 44,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgO4RKLBoWy/",
+     "timestamp": "2026-11-27T05:00:06+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "#광고 코인 무경험자가 3만 원 받고 코인 체험해본 썰 🪙",
+      "last_question": "⊹ 코인원에서 또 뭘 할 수 있는데?",
+      "structure": "해시태그>문장×3>질문>문장>질문>번호×3>문장>결론>문장×4",
+      "numbers": [
+       "3만",
+       "3만",
+       "2",
+       "11월",
+       "11일",
+       "17일",
+       "3만",
+       "1만"
+      ],
+      "hashtags": [
+       "#광고"
+      ],
+      "keywords": [
+       "있어요",
+       "코인",
+       "받고",
+       "거래",
+       "않아요",
+       "코인을",
+       "반드시",
+       "확인하시기",
+       "서비스",
+       "계좌",
+       "뉴니커",
+       "코인원에"
+      ],
+      "series": "",
+      "chars": 899,
+      "lines": 16,
+      "emoji_per_100": 0.44,
+      "ends_with_question": false,
+      "giveaway": true,
+      "ad": true
+     },
+     "visual": {
+      "cover_text": "코이 274 자가 3 받고 코인",
+      "cover_chars": 12,
+      "visual": "graphic",
+      "top5_share": 0.914,
+      "n_colors": 19,
+      "face": false,
+      "colors": [
+       "#303030",
+       "#101010"
+      ]
+     }
+    }
+   ]
+  },
+  "byte._.bites": {
+   "followers_count": 26101,
+   "media_count": 1301,
+   "posts": [
+    {
+     "id": "18145945048714917",
+     "comments_count": 0,
+     "like_count": 10,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgcLPF-PGYc/",
+     "timestamp": "2026-12-02T08:57:32+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "트럼프 호남 반도체 저격?…\"한·중·일서 만들면 관세 폭탄\"",
+      "last_question": "트럼프 호남 반도체 저격?…\"한·중·일서 만들면 관세 폭탄\"",
+      "structure": "문장×2>결론×2>문장>이모지소제목>결론×2>문장>이모지소제목>결론×3>문장>이모지소제목>결론×2>문장>이모지소제목>결론×3>해시태그",
+      "numbers": [
+       "1일",
+       "22조",
+       "25일",
+       "301조",
+       "14개",
+       "25%",
+       "15%",
+       "25%"
+      ],
+      "hashtags": [
+       "#트럼프",
+       "#관세",
+       "#반도체",
+       "#USTR"
+      ],
+      "keywords": [
+       "관세",
+       "반도체",
+       "트럼프",
+       "호남",
+       "한국",
+       "미국에",
+       "공장",
+       "예고",
+       "투자",
+       "저격",
+       "일서",
+       "만들면"
+      ],
+      "series": "",
+      "chars": 559,
+      "lines": 23,
+      "emoji_per_100": 0.72,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "트럼프 저격",
+      "cover_chars": 5,
+      "visual": "photo",
+      "top5_share": 0.482,
+      "n_colors": 63,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#30B090"
+      ]
+     }
+    },
+    {
+     "id": "17980200725935766",
+     "comments_count": 1,
+     "like_count": 10,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgbnKRGxH12/",
+     "timestamp": "2026-12-02T03:41:14+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "📉 비트코인, 4년여 만에 최악의 달",
+      "last_question": "",
+      "structure": "이모지소제목>결론×3>이모지소제목>결론×3>문장>결론×3>해시태그",
+      "numbers": [
+       "4년",
+       "11월",
+       "23.1%",
+       "4년",
+       "30일",
+       "5만",
+       "7797달러",
+       "465조",
+       "11월",
+       "3500억",
+       "465조",
+       "33.3%",
+       "1조"
+      ],
+      "hashtags": [
+       "#비트코인",
+       "#가상자산",
+       "#코인",
+       "#서학개미",
+       "#경제뉴스"
+      ],
+      "keywords": [
+       "비트코인",
+       "년여",
+       "만에",
+       "최대",
+       "월간",
+       "스트래티지",
+       "최악의",
+       "달간",
+       "하락",
+       "낙폭",
+       "한때",
+       "달러까지"
+      ],
+      "series": "",
+      "chars": 312,
+      "lines": 13,
+      "emoji_per_100": 0.64,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "2 23% 시종 465",
+      "cover_chars": 9,
+      "visual": "photo",
+      "top5_share": 0.668,
+      "n_colors": 60,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18654153952009641",
+     "comments_count": 2,
+     "like_count": 95,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgbZBe3z5Qs/",
+     "timestamp": "2026-12-02T01:38:49+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "‘투자의 귀재’ 워렌 버핏 별세…가치투자로 수익률 610만%",
+      "last_question": "",
+      "structure": "문장>이모지소제목>결론×2>문장>이모지소제목>결론×3>문장>이모지소제목>결론×2>문장>이모지소제목>결론×3>이모지소제목>결론×3>문장×2>결론×2>해시태그",
+      "numbers": [
+       "610만",
+       "1일",
+       "96",
+       "1조",
+       "1930년",
+       "11",
+       "1965년",
+       "500",
+       "19.7%",
+       "500",
+       "10.5%",
+       "2배",
+       "610만",
+       "500",
+       "4만"
+      ],
+      "hashtags": [
+       "#워렌버핏",
+       "#버크셔해서웨이",
+       "#가치투자",
+       "#투자명언"
+      ],
+      "keywords": [
+       "별세",
+       "수익률",
+       "CEO",
+       "오마하",
+       "주식",
+       "시간은",
+       "투자의",
+       "귀재",
+       "워렌",
+       "버핏",
+       "가치투자로",
+       "오마하의"
+      ],
+      "series": "",
+      "chars": 633,
+      "lines": 27,
+      "emoji_per_100": 0.79,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "Byte 2 귀재 워렌 버핏, 96 별세",
+      "cover_chars": 16,
+      "visual": "graphic",
+      "top5_share": 0.766,
+      "n_colors": 37,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18120496349334172",
+     "comments_count": 1,
+     "like_count": 24,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgZ-7cLsGyU/",
+     "timestamp": "2026-12-01T12:30:03+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "\"창업하고 망해도 괜찮다\"…중기부 창업실장이 말하는 실패의 가치",
+      "last_question": "",
+      "structure": "문장>이모지소제목>결론>문장×2>결론>문장×2>결론×2>해시태그",
+      "numbers": [
+       "2.8"
+      ],
+      "hashtags": [
+       "#창업",
+       "#스타트업",
+       "#중기부",
+       "#목승환",
+       "#사업"
+      ],
+      "keywords": [
+       "실패를",
+       "중기부",
+       "실패의",
+       "가치",
+       "실패",
+       "한국",
+       "창업하고",
+       "망해도",
+       "괜찮다",
+       "창업실장이",
+       "말하는",
+       "스타트업의"
+      ],
+      "series": "",
+      "chars": 287,
+      "lines": 11,
+      "emoji_per_100": 0.35,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "하교 괜찮다? 창업 철학",
+      "cover_chars": 10,
+      "visual": "graphic",
+      "top5_share": 0.646,
+      "n_colors": 49,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#50F0F0"
+      ]
+     }
+    },
+    {
+     "id": "17920627068554424",
+     "comments_count": 2,
+     "like_count": 58,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgZto7gsyo2/",
+     "timestamp": "2026-12-01T09:59:57+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "💪 주가 80% 폭락했을 때 젠슨 황이 버틴 방법",
+      "last_question": "→ \"물리 법칙이 바뀌었나? 중력이 바뀌었나?\"",
+      "structure": "이모지소제목×2>결론×2>문장>결론>이모지소제목>결론×2>문장>결론>이모지소제목>결론×2>문장>결론>해시태그",
+      "numbers": [
+       "80%",
+       "80%"
+      ],
+      "hashtags": [
+       "#젠슨황",
+       "#엔비디아",
+       "#멘탈",
+       "#주식",
+       "#투자"
+      ],
+      "keywords": [
+       "주가",
+       "폭락했을",
+       "젠슨",
+       "그래도",
+       "중력이",
+       "바뀌었나",
+       "달라졌다면",
+       "아무것도",
+       "황이",
+       "버틴",
+       "방법",
+       "솔직히"
+      ],
+      "series": "",
+      "chars": 431,
+      "lines": 17,
+      "emoji_per_100": 0.93,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "80% 젠슨 황이 방법",
+      "cover_chars": 9,
+      "visual": "photo",
+      "top5_share": 0.512,
+      "n_colors": 55,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#101050"
+      ]
+     }
+    },
+    {
+     "id": "18023257655956434",
+     "comments_count": 0,
+     "like_count": 20,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgZOQD5EUt_/",
+     "timestamp": "2026-12-01T05:24:51+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "⚖️ 더본코리아, 벌금 1,400만원 확정",
+      "last_question": "",
+      "structure": "이모지소제목>결론×3>이모지소제목>결론×3>이모지소제목>결론×3>해시태그",
+      "numbers": [
+       "1,400만",
+       "9월",
+       "18일",
+       "500만",
+       "200만",
+       "1400만",
+       "3년",
+       "2023년",
+       "11월",
+       "3"
+      ],
+      "hashtags": [
+       "#백종원",
+       "#더본코리아",
+       "#벌금",
+       "#흑백요리사",
+       "#경제뉴스"
+      ],
+      "keywords": [
+       "만원",
+       "더본코리아",
+       "벌금",
+       "확정",
+       "위반으로",
+       "정식재판",
+       "대전지법",
+       "홍성지원",
+       "더본코리아와",
+       "직원에",
+       "약식명령",
+       "축산물위생관리법"
+      ],
+      "series": "",
+      "chars": 383,
+      "lines": 13,
+      "emoji_per_100": 0.78,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "리아 결국 벌금 1400 확정",
+      "cover_chars": 12,
+      "visual": "graphic",
+      "top5_share": 0.65,
+      "n_colors": 44,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#30B0B0"
+      ]
+     }
+    },
+    {
+     "id": "18047564501839058",
+     "comments_count": 4,
+     "like_count": 15,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgXJXNDuYej/",
+     "timestamp": "2026-11-30T10:05:06+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "이재명 대통령, \"영끌·공포 나오면 이미 끝물\"",
+      "last_question": "",
+      "structure": "문장>이모지소제목>결론×2>문장>이모지소제목>결론×2>문장>이모지소제목>결론>문장>결론>해시태그",
+      "numbers": [
+       "29일"
+      ],
+      "hashtags": [
+       "#이재명",
+       "#부동산",
+       "#집값",
+       "#매입임대",
+       "#아파트"
+      ],
+      "keywords": [
+       "영끌",
+       "나오면",
+       "이미",
+       "끝물",
+       "핵심",
+       "정부가",
+       "일정",
+       "이재명",
+       "대통령",
+       "공포",
+       "지역",
+       "집값"
+      ],
+      "series": "",
+      "chars": 394,
+      "lines": 14,
+      "emoji_per_100": 0.76,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "Byte 경고 나오면",
+      "cover_chars": 9,
+      "visual": "photo",
+      "top5_share": 0.488,
+      "n_colors": 53,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#101030"
+      ]
+     }
+    },
+    {
+     "id": "18157836034526801",
+     "comments_count": 0,
+     "like_count": 6,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgXA_1-k565/",
+     "timestamp": "2026-11-30T08:50:33+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🍓 딸기값, 1년 만에 확 내렸다",
+      "last_question": "",
+      "structure": "이모지소제목>결론×3>이모지소제목>결론×3>이모지소제목>결론×3>해시태그",
+      "numbers": [
+       "1년",
+       "11월",
+       "2",
+       "5만",
+       "4570원",
+       "7만",
+       "1402원",
+       "23.6%",
+       "12월",
+       "3일",
+       "3000원",
+       "4일",
+       "12월",
+       "10일",
+       "30%"
+      ],
+      "hashtags": [
+       "#딸기",
+       "#딸기뷔페",
+       "#딸기값",
+       "#물가",
+       "#경제뉴스"
+      ],
+      "keywords": [
+       "딸기",
+       "반값",
+       "일까지",
+       "이상",
+       "할인",
+       "매진",
+       "딸기값",
+       "만에",
+       "내렸다",
+       "도매가격",
+       "가락시장",
+       "kg당"
+      ],
+      "series": "",
+      "chars": 375,
+      "lines": 13,
+      "emoji_per_100": 0.8,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "2 23% 15 매진",
+      "cover_chars": 8,
+      "visual": "photo",
+      "top5_share": 0.648,
+      "n_colors": 60,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#50D0D0"
+      ]
+     }
+    },
+    {
+     "id": "18134543825494230",
+     "comments_count": 2,
+     "like_count": 11,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgW_A-BM3wD/",
+     "timestamp": "2026-11-30T08:34:06+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "중기부 창업실장의 일침…\"한국 스타트업 생태계는 퇴보 중\"",
+      "last_question": "⇒ \"지금 현재 1%? 0.8%? 이 정도밖에 안 됩니다\"",
+      "structure": "문장>이모지소제목>결론×2>이모지소제목>결론×3>문장>결론×2>해시태그",
+      "numbers": [
+       "10년",
+       "1,000개",
+       "2.8%",
+       "1%",
+       "2,000개",
+       "28",
+       "29개",
+       "15",
+       "16개",
+       "1%",
+       "0.8%",
+       "1",
+       "4만"
+      ],
+      "hashtags": [
+       "#스타트업",
+       "#유니콘기업",
+       "#창업",
+       "#한국",
+       "#목승환"
+      ],
+      "keywords": [
+       "생태계는",
+       "유니콘",
+       "세계",
+       "기준",
+       "중기부",
+       "창업실장의",
+       "일침",
+       "한국",
+       "스타트업",
+       "퇴보",
+       "한국의",
+       "기업"
+      ],
+      "series": "",
+      "chars": 345,
+      "lines": 12,
+      "emoji_per_100": 0.58,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "중기 장의 일침 \"한국 퇴보",
+      "cover_chars": 11,
+      "visual": "graphic",
+      "top5_share": 0.635,
+      "n_colors": 41,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#50D0D0"
+      ]
+     }
+    },
+    {
+     "id": "18133327216881795",
+     "comments_count": 6,
+     "like_count": 38,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgWt-UfE3WM/",
+     "timestamp": "2026-11-30T06:04:19+0000",
+     "slides": 6,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🌙 금요일 밤 10시, 직원 400명 소집",
+      "last_question": "→ 노조 성명 \"우리는 갑질 왕국의 노비인가요?\"",
+      "structure": "이모지소제목>결론×4>이모지소제목>결론×4>이모지소제목>결론×4>해시태그",
+      "numbers": [
+       "10",
+       "400명",
+       "27일",
+       "28일",
+       "2",
+       "10년",
+       "1명",
+       "2016년",
+       "2017년",
+       "1,500만",
+       "30일",
+       "10%"
+      ],
+      "hashtags": [
+       "#DL그룹",
+       "#이해욱",
+       "#대림",
+       "#갑질"
+      ],
+      "keywords": [
+       "DL",
+       "일부",
+       "직원",
+       "회장",
+       "설계실",
+       "직원은",
+       "갑질",
+       "논란",
+       "침묵",
+       "급락",
+       "금요일",
+       "소집"
+      ],
+      "series": "",
+      "chars": 531,
+      "lines": 16,
+      "emoji_per_100": 0.56,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "1 AZl CIPS 논란",
+      "cover_chars": 10,
+      "visual": "photo",
+      "top5_share": 0.389,
+      "n_colors": 58,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#101050"
+      ]
+     }
+    },
+    {
+     "id": "18174759217476395",
+     "comments_count": 0,
+     "like_count": 7,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgSAwvRsCFD/",
+     "timestamp": "2026-11-28T10:13:04+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "목승환 중기부 창업벤처혁신실장이 밝힌 성공의 조건",
+      "last_question": "",
+      "structure": "문장×2>결론×4>이모지소제목>결론×3>이모지소제목>결론×2>이모지소제목>결론×3>해시태그",
+      "numbers": [
+       "200개",
+       "2.8"
+      ],
+      "hashtags": [
+       "#창업",
+       "#그릿",
+       "#스타트업",
+       "#성공비결",
+       "#바이트벤처클럽"
+      ],
+      "keywords": [
+       "목승환",
+       "다시",
+       "Grit",
+       "끝까지",
+       "끈기",
+       "사람은",
+       "성공을",
+       "중요한",
+       "것은",
+       "사람이",
+       "중기부",
+       "창업벤처혁신실장이"
+      ],
+      "series": "",
+      "chars": 605,
+      "lines": 18,
+      "emoji_per_100": 0.66,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "Byte 명문대 나오면 밝힌 성공 비결",
+      "cover_chars": 16,
+      "visual": "photo",
+      "top5_share": 0.597,
+      "n_colors": 45,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18393870277231847",
+     "comments_count": 0,
+     "like_count": 14,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgPYV-Ft0rU/",
+     "timestamp": "2026-11-27T09:41:35+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🙅 밴스 \"젠슨 황 수사 대상 아냐\"… 트럼프 이어 의혹 진화",
+      "last_question": "",
+      "structure": "문장>이모지소제목>결론×2>문장>결론>출처>결론×2>문장>결론>문장>결론×2>문장>결론>해시태그",
+      "numbers": [],
+      "hashtags": [
+       "#젠슨황",
+       "#엔비디아",
+       "#트럼프",
+       "#미국"
+      ],
+      "keywords": [
+       "밴스",
+       "젠슨",
+       "수사",
+       "대상",
+       "트럼프",
+       "의혹",
+       "범죄",
+       "증거",
+       "없다",
+       "NYT",
+       "직접",
+       "대중"
+      ],
+      "series": "",
+      "chars": 522,
+      "lines": 17,
+      "emoji_per_100": 0.57,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "부통령, \"젠슨 범죄 증거 없다\"",
+      "cover_chars": 14,
+      "visual": "photo",
+      "top5_share": 0.427,
+      "n_colors": 44,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#103030"
+      ]
+     }
+    },
+    {
+     "id": "18148369399584660",
+     "comments_count": 0,
+     "like_count": 23,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgPMpkgkR9K/",
+     "timestamp": "2026-11-27T07:58:27+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "📰 \"뭘 더 해줄 수 있느냐\" 머스크 제안에 되물은 이재용",
+      "last_question": "",
+      "structure": "출처>결론×3>이모지소제목>결론×2>이모지소제목>결론×2>해시태그",
+      "numbers": [
+       "25일",
+       "6월"
+      ],
+      "hashtags": [
+       "#삼성전자",
+       "#이재용",
+       "#일론머스크",
+       "#반도체",
+       "#테슬라"
+      ],
+      "keywords": [
+       "메모리",
+       "해줄",
+       "있느냐",
+       "금융보증까지",
+       "머스크에게",
+       "머스크",
+       "제안에",
+       "되물은",
+       "이재용",
+       "월스트리트저널",
+       "WSJ",
+       "현지시간"
+      ],
+      "series": "",
+      "chars": 383,
+      "lines": 11,
+      "emoji_per_100": 0.78,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "Byte 라던 퇴짜 놓은 이유",
+      "cover_chars": 12,
+      "visual": "graphic",
+      "top5_share": 0.624,
+      "n_colors": 51,
+      "face": false,
+      "colors": [
+       "#505070",
+       "#101030"
+      ]
+     }
+    },
+    {
+     "id": "18652631131008660",
+     "comments_count": 2,
+     "like_count": 23,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgO4v3tEQUg/",
+     "timestamp": "2026-11-27T05:04:33+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🚫 AI 가짜 의사 광고 오늘부터 금지",
+      "last_question": "",
+      "structure": "이모지소제목>결론×3>이모지소제목>결론×2>이모지소제목>결론×2>해시태그",
+      "numbers": [
+       "26일",
+       "27일",
+       "12월",
+       "10일",
+       "1",
+       "15일",
+       "3",
+       "2개",
+       "12개",
+       "6월",
+       "9개",
+       "81억"
+      ],
+      "hashtags": [
+       "#AI광고",
+       "#의사",
+       "#식약처",
+       "#건기식",
+       "#건강기능식품"
+      ],
+      "keywords": [
+       "의사",
+       "가짜",
+       "광고",
+       "금지",
+       "일부터",
+       "의약품",
+       "광고는",
+       "적발",
+       "개월",
+       "화장품은",
+       "AI",
+       "오늘부터"
+      ],
+      "series": "",
+      "chars": 325,
+      "lines": 11,
+      "emoji_per_100": 0.92,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "Kim 제가 내과 13 했는데 의사 광고 부터 걸리면",
+      "cover_chars": 21,
+      "visual": "photo",
+      "top5_share": 0.39,
+      "n_colors": 47,
+      "face": false,
+      "colors": [
+       "#10B0B0",
+       "#30B0B0"
+      ]
+     }
+    },
+    {
+     "id": "18108118841256584",
+     "comments_count": 16,
+     "like_count": 237,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgOqC9wEfoa/",
+     "timestamp": "2026-11-27T02:56:05+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "💰 삼성전자 오늘 30조 원 배당 지급",
+      "last_question": "",
+      "structure": "이모지소제목>결론×3>이모지소제목>결론×2>이모지소제목>결론×2>해시태그",
+      "numbers": [
+       "30조",
+       "27일",
+       "3",
+       "4,601원",
+       "30조",
+       "30억",
+       "374원",
+       "12.3배",
+       "30조",
+       "4,488억",
+       "100",
+       "46만",
+       "100원",
+       "9월",
+       "30일"
+      ],
+      "hashtags": [
+       "#삼성전자",
+       "#배당",
+       "#특별배당",
+       "#이재용",
+       "#경제뉴스"
+      ],
+      "keywords": [
+       "지급",
+       "분기",
+       "배당",
+       "보유",
+       "세전",
+       "삼성전자",
+       "정규",
+       "특별",
+       "주당",
+       "직전",
+       "원의",
+       "수준"
+      ],
+      "series": "",
+      "chars": 292,
+      "lines": 11,
+      "emoji_per_100": 1.03,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "오늘 30 배당 이재 4,488",
+      "cover_chars": 13,
+      "visual": "graphic",
+      "top5_share": 0.689,
+      "n_colors": 52,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#30D0D0"
+      ]
+     }
+    }
+   ]
+  },
+  "careet.official": {
+   "followers_count": 58354,
+   "media_count": 324,
+   "posts": [
+    {
+     "id": "17961837108259215",
+     "comments_count": 2,
+     "like_count": 212,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgZaB8Dj1gl/",
+     "timestamp": "2026-12-01T07:07:47+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "‘연말에 뭐 하지?’만 무한 반복 중인 대문자 P 손? 🙋",
+      "last_question": "‘연말에 뭐 하지?’만 무한 반복 중인 대문자 P 손? 🙋",
+      "structure": "문장×4>이모지소제목",
+      "numbers": [
+       "12월"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "연말에",
+       "하지",
+       "무한",
+       "반복",
+       "중인",
+       "대문자",
+       "추위",
+       "싫어",
+       "인간을",
+       "위한",
+       "실내",
+       "행사부터"
+      ],
+      "series": "",
+      "chars": 134,
+      "lines": 5,
+      "emoji_per_100": 1.49,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "2026 이영 같지? 1221 연말 1 3 6 월드 Gar 웹툰 페스티벌",
+      "cover_chars": 127,
+      "visual": "graphic",
+      "top5_share": 0.917,
+      "n_colors": 16,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18145960675612867",
+     "comments_count": 8,
+     "like_count": 92,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgPUvuXEszv/",
+     "timestamp": "2026-11-27T09:09:12+0000",
+     "slides": 9,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "지난주, 캐릿이 비비고 bibigo.kr 와 함께 ‘럭키만두 모임’을 열었습니다! 🥕🥟",
+      "last_question": "캐릿은 또 어떤 재미있는 모임을 열어볼까 고민 중인데요. 혹시 캐릿과 함께해 보고 싶은 소셜링 모임이 있나요",
+      "structure": "문장×4",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "만두",
+       "모임",
+       "함께",
+       "럭키만두",
+       "다양한",
+       "복을",
+       "소셜링",
+       "모임을",
+       "만두를",
+       "오신",
+       "지난주",
+       "캐릿이"
+      ],
+      "series": "",
+      "chars": 539,
+      "lines": 4,
+      "emoji_per_100": 0.56,
+      "ends_with_question": true,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "PS VA 22 들었어요 만두 먹으면서 만두 하고 만두 하는 모임",
+      "cover_chars": 26,
+      "visual": "photo",
+      "top5_share": 0.56,
+      "n_colors": 75,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#70F0F0"
+      ]
+     }
+    },
+    {
+     "id": "18134583502627537",
+     "comments_count": 44,
+     "like_count": 881,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgMFtrnl4Zi/",
+     "timestamp": "2026-11-26T03:00:08+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "여러분은 아직 영크크인가요? 아랫줄까지 다 알고 있으면 영크크 인정입니다 😎",
+      "last_question": "@ 너 여기서 몇 개나 앎??",
+      "structure": "문장>질문",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "여러분은",
+       "아직",
+       "영크크인가요",
+       "아랫줄까지",
+       "알고",
+       "있으면",
+       "영크크",
+       "인정입니다",
+       "여기서",
+       "개나"
+      ],
+      "series": "",
+      "chars": 59,
+      "lines": 2,
+      "emoji_per_100": 1.69,
+      "ends_with_question": true,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "11 으로 보는 크크 LITE 피클 대아 4 온라인 산사 세요 덤프 외국",
+      "cover_chars": 47,
+      "visual": "graphic",
+      "top5_share": 0.886,
+      "n_colors": 36,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#50D0D0"
+      ]
+     }
+    },
+    {
+     "id": "18119663984045293",
+     "comments_count": 1,
+     "like_count": 34,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgJg8b8nNXF/",
+     "timestamp": "2026-11-25T03:00:21+0000",
+     "slides": 7,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "수능 끝난 10대 후배들 보세요…",
+      "last_question": "",
+      "structure": "해시태그>문장×6>이모지소제목>번호×3>이모지소제목>항목×3>문장",
+      "numbers": [
+       "10",
+       "20",
+       "10",
+       "10",
+       "10",
+       "10",
+       "5",
+       "13",
+       "15",
+       "40만",
+       "179만",
+       "11",
+       "13",
+       "25만",
+       "99.9만"
+      ],
+      "hashtags": [
+       "#광고"
+      ],
+      "keywords": [
+       "할인",
+       "혜택가",
+       "인증",
+       "네이버",
+       "Apple",
+       "Air",
+       "수능",
+       "끝난",
+       "후배들",
+       "보세요",
+       "댄데",
+       "못해서"
+      ],
+      "series": "",
+      "chars": 394,
+      "lines": 16,
+      "emoji_per_100": 0.51,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": true
+     },
+     "visual": {
+      "cover_text": "트렌드 20 회의 절대 놓치면 되는 TS 할인 혜택 아니라 모든 10 대",
+      "cover_chars": 30,
+      "visual": "graphic",
+      "top5_share": 0.853,
+      "n_colors": 47,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "17994326564860654",
+     "comments_count": 0,
+     "like_count": 29,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgHQbYaSDLs/",
+     "timestamp": "2026-11-24T05:58:24+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "[공지] 캐릿 사이트 접속 정상화 안내 드립니다",
+      "last_question": "",
+      "structure": "문장×8",
+      "numbers": [
+       "11",
+       "30"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "캐릿",
+       "사이트",
+       "서비스",
+       "공지",
+       "접속",
+       "정상화",
+       "안내",
+       "드립니다",
+       "안녕하세요",
+       "캐릿입니다",
+       "오전",
+       "일시적인"
+      ],
+      "series": "공지",
+      "chars": 290,
+      "lines": 8,
+      "emoji_per_100": 0.0,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "[공지] 사이트 접속 정상화 안내 드립니다 안녕하세요. 입니다. 오늘 오",
+      "cover_chars": 143,
+      "visual": "graphic",
+      "top5_share": 0.984,
+      "n_colors": 8,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18128410303807007",
+     "comments_count": 2,
+     "like_count": 51,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgG8ItqErKF/",
+     "timestamp": "2026-11-24T03:00:02+0000",
+     "slides": 7,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "#광고 요즘 로컬 굿즈는 차원이 달라… 연말 선물 맛집 발견 🎁",
+      "last_question": "어느덧 일주일 앞으로 다가온 12월! 슬슬 연말 선물을 고민하게 되는 시기인데요. 매번 비슷한 선물을 고르게",
+      "structure": "해시태그>질문>문장×3",
+      "numbers": [
+       "12월"
+      ],
+      "hashtags": [
+       "#광고"
+      ],
+      "keywords": [
+       "연말",
+       "로컬",
+       "선물을",
+       "하모",
+       "굿즈는",
+       "있어요",
+       "요즘",
+       "차원이",
+       "달라",
+       "선물",
+       "맛집",
+       "발견"
+      ],
+      "series": "",
+      "chars": 485,
+      "lines": 5,
+      "emoji_per_100": 0.21,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": true
+     },
+     "visual": {
+      "cover_text": "뻔뻔 된다면 가십시오 요즘 로컬 뭔가 다르다 나만 몰랐던 연말 선물 맛집",
+      "cover_chars": 30,
+      "visual": "graphic",
+      "top5_share": 0.688,
+      "n_colors": 40,
+      "face": false,
+      "colors": [
+       "#101030",
+       "#103050"
+      ]
+     }
+    },
+    {
+     "id": "18023560751959595",
+     "comments_count": 34,
+     "like_count": 896,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Df61X_XSyhN/",
+     "timestamp": "2026-11-20T03:00:02+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "@요즘 제일 잘 나가는 캐릭터가 뭐야?",
+      "last_question": "여러분이 실제로 돈을 쓰고 싶을 만큼 좋아하는 캐릭터는 누구인가요? 댓글로 알려주세요!",
+      "structure": "질문>문장×3",
+      "numbers": [
+       "10",
+       "30",
+       "675명",
+       "2위",
+       "3위"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "좋아하는",
+       "실제로",
+       "돈을",
+       "쓰고",
+       "캐릭터는",
+       "요즘",
+       "제일",
+       "나가는",
+       "캐릭터가",
+       "뭐야",
+       "캐릿이",
+       "명을"
+      ],
+      "series": "",
+      "chars": 294,
+      "lines": 4,
+      "emoji_per_100": 0.34,
+      "ends_with_question": true,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "캐릭터 TOP 10 산리오 38.2% 36% 32.9% 317% 말려 스",
+      "cover_chars": 89,
+      "visual": "graphic",
+      "top5_share": 0.85,
+      "n_colors": 42,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18034750256682040",
+     "comments_count": 2,
+     "like_count": 94,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Df6DP63kqhN/",
+     "timestamp": "2026-11-19T02:52:15+0000",
+     "slides": 6,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "2027년 트렌드 미리 알고 싶으신 분? 👀",
+      "last_question": "그렇다면 이 트렌드들은 2027년에 어떤 모습으로 진화할까요? 캐릿이 내년의 유행을 이끌 단서를 찾아봤어요.",
+      "structure": "문장×4",
+      "numbers": [
+       "2027년",
+       "2027년",
+       "2027년",
+       "11",
+       "30"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "미리",
+       "캐릿이",
+       "어떤",
+       "트렌드",
+       "알고",
+       "싶으신",
+       "수많은",
+       "유행이",
+       "빠르게",
+       "등장하고",
+       "사라지는",
+       "가운데"
+      ],
+      "series": "",
+      "chars": 401,
+      "lines": 4,
+      "emoji_per_100": 0.25,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "2 2027 움직일 메가 트렌드 3",
+      "cover_chars": 14,
+      "visual": "graphic",
+      "top5_share": 0.831,
+      "n_colors": 42,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#70F050"
+      ]
+     }
+    },
+    {
+     "id": "18111636980191228",
+     "comments_count": 5,
+     "like_count": 392,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Df30bJeSsg8/",
+     "timestamp": "2026-11-18T09:00:11+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "올해 가장 일 잘한 브랜드는 어디? 🏆",
+      "last_question": "올해 가장 일 잘한 브랜드는 어디? 🏆",
+      "structure": "문장×3>이모지소제목>문장×5",
+      "numbers": [
+       "200명",
+       "2026",
+       "11",
+       "30",
+       "1",
+       "13개",
+       "5",
+       "10개",
+       "200명",
+       "1개",
+       "3"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "올해",
+       "가장",
+       "Z세대",
+       "마케팅",
+       "분야별",
+       "브랜드를",
+       "잘한",
+       "브랜드는",
+       "어디",
+       "명이",
+       "직접",
+       "뽑은"
+      ],
+      "series": "",
+      "chars": 445,
+      "lines": 9,
+      "emoji_per_100": 1.12,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "2 대가 직접 잘한 브랜드 2026 마케팅 어워즈 tvN 6525 컨디션",
+      "cover_chars": 136,
+      "visual": "graphic",
+      "top5_share": 0.893,
+      "n_colors": 24,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#70D050"
+      ]
+     }
+    },
+    {
+     "id": "17954516115297458",
+     "comments_count": 43,
+     "like_count": 996,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DfQ3bakkQw8/",
+     "timestamp": "2026-11-03T03:00:07+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "야르 VS 쌰갈",
+      "last_question": "올해 언급량 1위인 밈은? 🤔",
+      "structure": "문장×8",
+      "numbers": [
+       "1위",
+       "2026년",
+       "26년",
+       "1월",
+       "1일",
+       "10월",
+       "20일",
+       "5개"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "밈은",
+       "야르",
+       "VS",
+       "쌰갈",
+       "올해",
+       "언급량",
+       "위인",
+       "정답은",
+       "땡입니다",
+       "년에",
+       "가장",
+       "쓰인"
+      ],
+      "series": "",
+      "chars": 342,
+      "lines": 8,
+      "emoji_per_100": 0.29,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "2026 가장 많이 쓰인 Bag 순애 건조 ARS 자녀 청년 베스 대다 ",
+      "cover_chars": 41,
+      "visual": "graphic",
+      "top5_share": 0.864,
+      "n_colors": 30,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#7090D0"
+      ]
+     }
+    },
+    {
+     "id": "17991147444120252",
+     "comments_count": 0,
+     "like_count": 99,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfOSsOGkngl/",
+     "timestamp": "2026-11-02T03:00:02+0000",
+     "slides": 8,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "🤔 어떻게 소비자에게 캠페인을 신선하게 각인시킬까?",
+      "last_question": "👀 그럼 와멤데는 뭐야?",
+      "structure": "해시태그>질문>문장>질문>항목×4>해시태그",
+      "numbers": [
+       "1년",
+       "90",
+       "70%",
+       "11월",
+       "2일",
+       "11월",
+       "8일",
+       "7일"
+      ],
+      "hashtags": [
+       "#광고",
+       "#쿠팡",
+       "#와멤데",
+       "#류승룡",
+       "#이벤트"
+      ],
+      "keywords": [
+       "할인",
+       "류승룡",
+       "브랜드",
+       "쿠팡",
+       "대규모",
+       "행사",
+       "배우의",
+       "페이크",
+       "wow",
+       "어떻게",
+       "소비자에게",
+       "캠페인을"
+      ],
+      "series": "",
+      "chars": 510,
+      "lines": 9,
+      "emoji_per_100": 0.39,
+      "ends_with_question": false,
+      "giveaway": true,
+      "ad": true
+     },
+     "visual": {
+      "cover_text": "08 2 라고 마드 광고 아니야? 요즘 에선 받음",
+      "cover_chars": 19,
+      "visual": "photo",
+      "top5_share": 0.556,
+      "n_colors": 70,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#1090F0"
+      ]
+     }
+    },
+    {
+     "id": "18121521136985545",
+     "comments_count": 3,
+     "like_count": 165,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DfGkImfiJ4C/",
+     "timestamp": "2026-10-30T02:59:08+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "@@ 만화의 날에 만화카페 가실? 📚",
+      "last_question": "🫢 월요일을 9번만 더 보내면 2026년이 끝나다는 사실 알고 계셨나요? 올해가 두 달도 채 남지 않았는데 ",
+      "structure": "문장×3",
+      "numbers": [
+       "9",
+       "2026년",
+       "11월",
+       "2026년",
+       "11월"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "만화의",
+       "날에",
+       "만화카페",
+       "가실",
+       "월요일을",
+       "번만",
+       "보내면",
+       "년이",
+       "끝나다는",
+       "사실",
+       "알고",
+       "계셨나요"
+      ],
+      "series": "",
+      "chars": 229,
+      "lines": 3,
+      "emoji_per_100": 1.31,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "달도 에만 11 모음 1 코리아 축제 축제 8 10001 10 1 2 1",
+      "cover_chars": 94,
+      "visual": "graphic",
+      "top5_share": 0.932,
+      "n_colors": 13,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18083096312431551",
+     "comments_count": 15,
+     "like_count": 661,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DfBJn20Svwn/",
+     "timestamp": "2026-10-28T07:00:04+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "10월에 유행한 게 이렇게 많다고? 이미지를 보며 과연 나는 갓반인일지, SNS 중독자일지 셀프 점검해 보세",
+      "last_question": "10월에 유행한 게 이렇게 많다고? 이미지를 보며 과연 나는 갓반인일지, SNS 중독자일지 셀프 점검해 보세",
+      "structure": "문장",
+      "numbers": [
+       "10월"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "월에",
+       "유행한",
+       "이렇게",
+       "많다고",
+       "이미지를",
+       "보며",
+       "과연",
+       "나는",
+       "갓반인일지",
+       "SNS",
+       "중독자일지",
+       "셀프"
+      ],
+      "series": "",
+      "chars": 64,
+      "lines": 1,
+      "emoji_per_100": 1.56,
+      "ends_with_question": true,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "이번 SNS 얼마나 10 유행 보기 고디바 초코 모찌 드라마 EO 8 쓰",
+      "cover_chars": 47,
+      "visual": "graphic",
+      "top5_share": 0.878,
+      "n_colors": 33,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18502324345102602",
+     "comments_count": 0,
+     "like_count": 30,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfBalZyk3t2/",
+     "timestamp": "2026-10-28T02:59:27+0000",
+     "slides": 6,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "#광고 🤔 이런 사진들 어느 사이트에서 만들 수 있는 거야?",
+      "last_question": "🏝️ 포스터 공유하면 제주도 숙박권까지 준다고?",
+      "structure": "해시태그>문장×3>이모지소제목>항목×3>질문>문장>번호×3>문장×3",
+      "numbers": [
+       "11월",
+       "20일"
+      ],
+      "hashtags": [
+       "#광고",
+       "#디올뉴투싼"
+      ],
+      "keywords": [
+       "만들",
+       "포스터를",
+       "투싼",
+       "tucson",
+       "hyundai",
+       "com",
+       "홈페이지를",
+       "활용해",
+       "재미있는",
+       "SF",
+       "게임",
+       "주요"
+      ],
+      "series": "",
+      "chars": 757,
+      "lines": 16,
+      "emoji_per_100": 0.4,
+      "ends_with_question": false,
+      "giveaway": true,
+      "ad": true
+     },
+     "visual": {
+      "cover_text": "홈페이지 마케팅 74012 Story inspired Last the T",
+      "cover_chars": 62,
+      "visual": "graphic",
+      "top5_share": 0.822,
+      "n_colors": 44,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#30B0B0"
+      ]
+     }
+    },
+    {
+     "id": "18147456205552688",
+     "comments_count": 0,
+     "like_count": 17,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/De_fEuCkpvq/",
+     "timestamp": "2026-10-27T09:00:04+0000",
+     "slides": 2,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "#광고 정답 맞힌 사람 있나요? 👀",
+      "last_question": "아직도 믿기 어렵다면? 유튜브와 인스타그램에서 '에이아이돌'의 영상을 직접 확인해보세요! 🎤",
+      "structure": "해시태그>문장×4",
+      "numbers": [],
+      "hashtags": [
+       "#광고"
+      ],
+      "keywords": [
+       "AI",
+       "에이아이돌",
+       "사람",
+       "LG전자가",
+       "기획한",
+       "정답",
+       "맞힌",
+       "있나요",
+       "신인",
+       "걸그룹",
+       "DOL",
+       "정체는"
+      ],
+      "series": "",
+      "chars": 365,
+      "lines": 5,
+      "emoji_per_100": 0.55,
+      "ends_with_question": true,
+      "giveaway": false,
+      "ad": true
+     },
+     "visual": {
+      "cover_text": "자가 아이돌 일까?",
+      "cover_chars": 8,
+      "visual": "graphic",
+      "top5_share": 0.756,
+      "n_colors": 35,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    }
+   ]
+  },
+  "eyesmag": {
+   "followers_count": 1445104,
+   "media_count": 72325,
+   "posts": [
+    {
+     "id": "18119581271042954",
+     "comments_count": 2,
+     "like_count": 152,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgcmcCZIMcX/",
+     "timestamp": "2026-12-02T12:53:55+0000",
+     "slides": 11,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "할리우드에서 가장 핫한 브루 아이웨어? 바로 써보는 선택을 해.😎 에디터가 LA 기반으로 전개하는 아이웨어 ",
+      "last_question": "할리우드에서 가장 핫한 브루 아이웨어? 바로 써보는 선택을 해.😎 에디터가 LA 기반으로 전개하는 아이웨어 ",
+      "structure": "문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "아이웨어",
+       "브루",
+       "수트",
+       "할리우드에서",
+       "가장",
+       "핫한",
+       "써보는",
+       "선택을",
+       "에디터가",
+       "LA",
+       "기반으로",
+       "전개하는"
+      ],
+      "series": "",
+      "chars": 224,
+      "lines": 1,
+      "emoji_per_100": 1.79,
+      "ends_with_question": true,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "나는 여기서 브루 웨어",
+      "cover_chars": 9,
+      "visual": "photo",
+      "top5_share": 0.461,
+      "n_colors": 49,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18095221484226865",
+     "comments_count": 42,
+     "like_count": 7531,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgcmBeoCRd0/",
+     "timestamp": "2026-12-02T12:51:52+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "2026년 다미아니로 종결했습니다. 에픽하이와 던 공연은 놀아야지 못 참죠. 🎥 아이즈매거진",
+      "last_question": "",
+      "structure": "문장",
+      "numbers": [
+       "2026년"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "다미아니로",
+       "종결했습니다",
+       "에픽하이와",
+       "공연은",
+       "놀아야지",
+       "참죠",
+       "아이즈매거진"
+      ],
+      "series": "",
+      "chars": 51,
+      "lines": 1,
+      "emoji_per_100": 1.96,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "파티 무대 처럼 즐겨 버려",
+      "cover_chars": 10,
+      "visual": "graphic",
+      "top5_share": 0.743,
+      "n_colors": 26,
+      "face": false,
+      "colors": [
+       "#303050",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18233866207327995",
+     "comments_count": 17,
+     "like_count": 2379,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgcjSaoihPD/",
+     "timestamp": "2026-12-02T12:30:31+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "외쳐 김정식 럽럽럽.💕 다미아니 애프터 파티 현장을 환호성으로 가득 채운 에픽하이. 에픽하이가 빠지면 파티가",
+      "last_question": "",
+      "structure": "문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "외쳐",
+       "김정식",
+       "럽럽럽",
+       "다미아니",
+       "애프터",
+       "파티",
+       "현장을",
+       "환호성으로",
+       "가득",
+       "채운",
+       "에픽하이",
+       "에픽하이가"
+      ],
+      "series": "",
+      "chars": 74,
+      "lines": 1,
+      "emoji_per_100": 2.7,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "외쳐 김정식",
+      "cover_chars": 5,
+      "visual": "photo",
+      "top5_share": 0.463,
+      "n_colors": 50,
+      "face": false,
+      "colors": [
+       "#301010",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "17961856143263322",
+     "comments_count": 6,
+     "like_count": 191,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgcjnFcICtv/",
+     "timestamp": "2026-12-02T12:29:13+0000",
+     "slides": 9,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "일상에서 자연스럽게 사람을 만날 기회가 점점 줄어드는 요즘. 학교와 회사, 집을 오가는 반복적인 동선 속에 ",
+      "last_question": "",
+      "structure": "문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "데이팅",
+       "일상에서",
+       "자연스럽게",
+       "사람을",
+       "만날",
+       "기회가",
+       "점점",
+       "줄어드는",
+       "요즘",
+       "학교와",
+       "회사",
+       "집을"
+      ],
+      "series": "",
+      "chars": 297,
+      "lines": 1,
+      "emoji_per_100": 1.35,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "[추는 OH 7",
+      "cover_chars": 6,
+      "visual": "graphic",
+      "top5_share": 0.731,
+      "n_colors": 33,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#507070"
+      ]
+     }
+    },
+    {
+     "id": "18139422766734586",
+     "comments_count": 111,
+     "like_count": 34814,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgciLLjiQfJ/",
+     "timestamp": "2026-12-02T12:17:32+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "다미아니 권력 미쳤어요. 에픽하이 공연 보는 오늘의 주인공들을 포착했습니다. 🎥 아이즈매거진",
+      "last_question": "",
+      "structure": "문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "다미아니",
+       "권력",
+       "미쳤어요",
+       "에픽하이",
+       "공연",
+       "보는",
+       "오늘의",
+       "주인공들을",
+       "포착했습니다",
+       "아이즈매거진"
+      ],
+      "series": "",
+      "chars": 51,
+      "lines": 1,
+      "emoji_per_100": 1.96,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "2. 아니 권력",
+      "cover_chars": 6,
+      "visual": "graphic",
+      "top5_share": 0.863,
+      "n_colors": 24,
+      "face": false,
+      "colors": [
+       "#303030",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "17876031390648954",
+     "comments_count": 2,
+     "like_count": 740,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dgch8OfoL2g/",
+     "timestamp": "2026-12-02T12:14:37+0000",
+     "slides": 15,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "스투시와 CDGCDGCDG가 다시 만났습니다.🔥 이번 컬렉션은 도시 이름이 담긴 그래픽 티셔츠를 비롯해, 후",
+      "last_question": "",
+      "structure": "문장",
+      "numbers": [
+       "12월",
+       "4일",
+       "10"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "온라인",
+       "스투시",
+       "꼼데가르송",
+       "일부",
+       "스토어",
+       "스투시와",
+       "CDGCDGCDG가",
+       "다시",
+       "만났습니다",
+       "컬렉션은",
+       "도시",
+       "이름이"
+      ],
+      "series": "",
+      "chars": 294,
+      "lines": 1,
+      "emoji_per_100": 1.02,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "CDGCDG CD",
+      "cover_chars": 8,
+      "visual": "graphic",
+      "top5_share": 0.722,
+      "n_colors": 23,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18133680052836512",
+     "comments_count": 17,
+     "like_count": 1089,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgcgcRvCYeK/",
+     "timestamp": "2026-12-02T12:02:57+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "애프터 파티에 퀸카의 등장이라...❤️ 블랙 드레스로 등장한 민니 미모 상당하다. 🎥 아이즈매거진",
+      "last_question": "",
+      "structure": "문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "애프터",
+       "파티에",
+       "퀸카의",
+       "등장이라",
+       "블랙",
+       "드레스로",
+       "등장한",
+       "민니",
+       "미모",
+       "상당하다",
+       "아이즈매거진"
+      ],
+      "series": "",
+      "chars": 54,
+      "lines": 1,
+      "emoji_per_100": 3.7,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "이라",
+      "cover_chars": 2,
+      "visual": "photo",
+      "top5_share": 0.402,
+      "n_colors": 51,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#301030"
+      ]
+     }
+    },
+    {
+     "id": "18290420815292639",
+     "comments_count": 5,
+     "like_count": 561,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgcgAa5CAGO/",
+     "timestamp": "2026-12-02T11:58:12+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "이렇게 가까이 와서 인사해 주는 문🚪 상민 덕에 에디터 잠깐 기절했어요. 다미아니 애프터 파티 현장에서 만난",
+      "last_question": "",
+      "structure": "문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "상민",
+       "이렇게",
+       "가까이",
+       "와서",
+       "인사해",
+       "주는",
+       "덕에",
+       "에디터",
+       "잠깐",
+       "기절했어요",
+       "다미아니",
+       "애프터"
+      ],
+      "series": "",
+      "chars": 84,
+      "lines": 1,
+      "emoji_per_100": 2.38,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "민씨 이렇게 가까이 오시면 해요",
+      "cover_chars": 13,
+      "visual": "photo",
+      "top5_share": 0.592,
+      "n_colors": 36,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#50D0B0"
+      ]
+     }
+    },
+    {
+     "id": "18009288647792954",
+     "comments_count": 42,
+     "like_count": 2440,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dgcer6wCnFh/",
+     "timestamp": "2026-12-02T11:46:41+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "다미아니 애프터 파티에서도 만난 아이엔.✨ 오늘 자주 봐서 너무 행복해. 내가 오늘 취하는 건 오직 아이엔 ",
+      "last_question": "",
+      "structure": "문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "아이엔",
+       "다미아니",
+       "애프터",
+       "파티에서도",
+       "만난",
+       "자주",
+       "봐서",
+       "행복해",
+       "내가",
+       "취하는",
+       "오직",
+       "덕분이야"
+      ],
+      "series": "",
+      "chars": 77,
+      "lines": 1,
+      "emoji_per_100": 3.9,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "이엔, 이렇게 앙큼",
+      "cover_chars": 8,
+      "visual": "photo",
+      "top5_share": 0.494,
+      "n_colors": 38,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#50D0B0"
+      ]
+     }
+    },
+    {
+     "id": "18101325707473149",
+     "comments_count": 15,
+     "like_count": 2046,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgcdkQNCaxV/",
+     "timestamp": "2026-12-02T11:37:14+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "저녁에 또 만난 민주 어쩜 더 여신이야.⭐️ 다미아니 애프터파티에 여신이 등장했는데 어떻게 안 반하죠. 🎥 ",
+      "last_question": "",
+      "structure": "문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "저녁에",
+       "만난",
+       "민주",
+       "어쩜",
+       "여신이야",
+       "다미아니",
+       "애프터파티에",
+       "여신이",
+       "등장했는데",
+       "어떻게",
+       "반하죠",
+       "아이즈매거진"
+      ],
+      "series": "",
+      "chars": 66,
+      "lines": 1,
+      "emoji_per_100": 3.03,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "하면 하죠",
+      "cover_chars": 4,
+      "visual": "photo",
+      "top5_share": 0.47,
+      "n_colors": 39,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "17935125984165911",
+     "comments_count": 97,
+     "like_count": 3525,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dgcc5gyi9mn/",
+     "timestamp": "2026-12-02T11:31:12+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "가영 언니 애프터 파티 룩도 이렇게 찰떡이면 나 마음이 힘들어요.❤️ 다미아니 x 문가영 = 극락. 🎥 아이",
+      "last_question": "",
+      "structure": "문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "가영",
+       "언니",
+       "애프터",
+       "파티",
+       "룩도",
+       "이렇게",
+       "찰떡이면",
+       "마음이",
+       "힘들어요",
+       "다미아니",
+       "문가영",
+       "극락"
+      ],
+      "series": "",
+      "chars": 64,
+      "lines": 1,
+      "emoji_per_100": 3.12,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "4, 아이 하고 해주 가영 언니 최고",
+      "cover_chars": 14,
+      "visual": "photo",
+      "top5_share": 0.461,
+      "n_colors": 40,
+      "face": false,
+      "colors": [
+       "#303030",
+       "#503030"
+      ]
+     }
+    },
+    {
+     "id": "18182317744444025",
+     "comments_count": 8,
+     "like_count": 508,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dgcc1jMhXe7/",
+     "timestamp": "2026-12-02T11:30:05+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "크리에이터 젬마가 자신의 수많은 상황극 콘텐츠 중 1등을 직접 꼽아봤습니다. 🏆 영상마다 티어를 매기며 흥미",
+      "last_question": "",
+      "structure": "문장",
+      "numbers": [
+       "1"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "젬마가",
+       "크리에이터",
+       "자신의",
+       "수많은",
+       "상황극",
+       "콘텐츠",
+       "등을",
+       "직접",
+       "꼽아봤습니다",
+       "영상마다",
+       "티어를",
+       "매기며"
+      ],
+      "series": "",
+      "chars": 130,
+      "lines": 1,
+      "emoji_per_100": 2.31,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "evesmag",
+      "cover_chars": 7,
+      "visual": "photo",
+      "top5_share": 0.538,
+      "n_colors": 46,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#309090"
+      ]
+     }
+    },
+    {
+     "id": "17935400175164604",
+     "comments_count": 15,
+     "like_count": 799,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgccwkZIDVx/",
+     "timestamp": "2026-12-02T11:29:20+0000",
+     "slides": 3,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "마크 x 팀버랜드 기다리고 있었고 제대로 모시겠습니다.✨ 팀버랜드가 마크의 스튜디오 앨범 [WINDMILL]",
+      "last_question": "",
+      "structure": "문장>이모지소제목",
+      "numbers": [
+       "3일",
+       "16일",
+       "17일",
+       "108",
+       "2"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "팀버랜드",
+       "마크의",
+       "WINDMILL",
+       "에디션을",
+       "특별한",
+       "더현대",
+       "서울",
+       "마크",
+       "기다리고",
+       "있었고",
+       "제대로",
+       "모시겠습니다"
+      ],
+      "series": "",
+      "chars": 391,
+      "lines": 2,
+      "emoji_per_100": 1.02,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "팀버랜드 협업",
+      "cover_chars": 6,
+      "visual": "graphic",
+      "top5_share": 0.831,
+      "n_colors": 33,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#103030"
+      ]
+     }
+    },
+    {
+     "id": "18106455506373192",
+     "comments_count": 2,
+     "like_count": 775,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgcabnUIL3r/",
+     "timestamp": "2026-12-02T11:09:00+0000",
+     "slides": 9,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "겨울에는 얼어 죽어도 코트 아니고, 패딩이 최고.🤍🧣 제니가 입어 화제가 된 ÉÉ 패딩부터 패션 아이콘들이 ",
+      "last_question": "겨울에는 얼어 죽어도 코트 아니고, 패딩이 최고.🤍🧣 제니가 입어 화제가 된 ÉÉ 패딩부터 패션 아이콘들이 ",
+      "structure": "문장",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "코트",
+       "겨울에는",
+       "얼어",
+       "죽어도",
+       "아니고",
+       "패딩이",
+       "최고",
+       "제니가",
+       "입어",
+       "화제가",
+       "패딩부터",
+       "패션"
+      ],
+      "series": "",
+      "chars": 169,
+      "lines": 1,
+      "emoji_per_100": 2.37,
+      "ends_with_question": true,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "고른 으로 이번 겨울 신사 확정",
+      "cover_chars": 12,
+      "visual": "photo",
+      "top5_share": 0.524,
+      "n_colors": 39,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18033422237885825",
+     "comments_count": 5,
+     "like_count": 379,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgcZbnsIJIy/",
+     "timestamp": "2026-12-02T11:00:01+0000",
+     "slides": 7,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "#광고 그러니까 이 수상한 이웃들이 런던에 갔다는 거죠...🤔 디즈니+에서 공개되는 <런던으로 간 수상한 이",
+      "last_question": "",
+      "structure": "해시태그",
+      "numbers": [
+       "4",
+       "8일"
+      ],
+      "hashtags": [
+       "#광고"
+      ],
+      "keywords": [
+       "수상한",
+       "이웃들이",
+       "이야기를",
+       "그러니까",
+       "런던에",
+       "갔다는",
+       "거죠",
+       "디즈니",
+       "에서",
+       "공개되는",
+       "런던으로",
+       "이웃들"
+      ],
+      "series": "",
+      "chars": 280,
+      "lines": 1,
+      "emoji_per_100": 1.43,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": true
+     },
+     "visual": {
+      "cover_text": "TO 거죠",
+      "cover_chars": 4,
+      "visual": "graphic",
+      "top5_share": 0.65,
+      "n_colors": 34,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    }
+   ]
+  },
+  "longblack.co": {
+   "followers_count": 191099,
+   "media_count": 1675,
+   "posts": [
+    {
+     "id": "18063299276558117",
+     "comments_count": 2,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgYshS5MDKO/",
+     "timestamp": "2026-12-01T00:30:06+0000",
+     "slides": 7,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "12월이면 여기저기서 들리는 머라이어 캐리의 캐럴. 사실 처음엔 싱글로도 발매되지 못한 곡이었어요.",
+      "last_question": "",
+      "structure": "문장×4>이모지소제목",
+      "numbers": [
+       "12월",
+       "25",
+       "1위"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "머라이어",
+       "월이면",
+       "여기저기서",
+       "들리는",
+       "캐리의",
+       "캐럴",
+       "사실",
+       "처음엔",
+       "싱글로도",
+       "발매되지",
+       "못한",
+       "곡이었어요"
+      ],
+      "series": "",
+      "chars": 202,
+      "lines": 5,
+      "emoji_per_100": 0.5,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "빌보드 1 까지 25 걸린 캐럴",
+      "cover_chars": 12,
+      "visual": "graphic",
+      "top5_share": 0.919,
+      "n_colors": 31,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#301030"
+      ]
+     }
+    },
+    {
+     "id": "17881671711565293",
+     "comments_count": 9,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgXCLGRmHMV/",
+     "timestamp": "2026-11-30T09:00:03+0000",
+     "slides": 10,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "롱블랙 읽는 사람들, LONGBLACK PEOPLE #2",
+      "last_question": "🧦 당신은 롱블랙 피플 며칠차인가요?",
+      "structure": "문장×3>질문>문장",
+      "numbers": [
+       "2"
+      ],
+      "hashtags": [
+       "#2"
+      ],
+      "keywords": [
+       "롱블랙",
+       "읽는",
+       "사람들",
+       "LONGBLACK",
+       "PEOPLE",
+       "번째",
+       "주인공은",
+       "아이헤이트먼데이를",
+       "이끌고",
+       "홍정미님입니다",
+       "브랜드를",
+       "오래"
+      ],
+      "series": "",
+      "chars": 186,
+      "lines": 5,
+      "emoji_per_100": 0.54,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "2. 랜드 하는 많이 하셔야 해요”",
+      "cover_chars": 14,
+      "visual": "photo",
+      "top5_share": 0.488,
+      "n_colors": 52,
+      "face": false,
+      "colors": [
+       "#50F0F0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18129846388920362",
+     "comments_count": 1,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgWSEFVhvtf/",
+     "timestamp": "2026-11-30T02:00:27+0000",
+     "slides": 9,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "AD) 화장품을 배와 자전거로 배송하는 회사, 라로제와 두 약사 이야기",
+      "last_question": "",
+      "structure": "문장×2",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "AD",
+       "화장품을",
+       "배와",
+       "자전거로",
+       "배송하는",
+       "회사",
+       "라로제와",
+       "약사",
+       "이야기",
+       "라로제의",
+       "지원으로",
+       "제작한"
+      ],
+      "series": "",
+      "chars": 78,
+      "lines": 2,
+      "emoji_per_100": 0.0,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "해치지 부터 채워 까지 원칙",
+      "cover_chars": 11,
+      "visual": "photo",
+      "top5_share": 0.692,
+      "n_colors": 67,
+      "face": false,
+      "colors": [
+       "#50F0F0",
+       "#70F0F0"
+      ]
+     }
+    },
+    {
+     "id": "18081890234404994",
+     "comments_count": 3,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgMu7pthyn-/",
+     "timestamp": "2026-11-26T09:00:06+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "김봉진님에게 읽기란?",
+      "last_question": "김봉진님에게 읽기란?",
+      "structure": "질문>문장>이모지소제목",
+      "numbers": [
+       "1348일"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "김봉진님에게",
+       "읽기란",
+       "롱블랙",
+       "피플",
+       "일차",
+       "배달의민족을",
+       "만들고",
+       "현재",
+       "그란데클립을",
+       "이끌고",
+       "김봉진님의",
+       "이야기를"
+      ],
+      "series": "",
+      "chars": 102,
+      "lines": 3,
+      "emoji_per_100": 0.98,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "LongBlack People",
+      "cover_chars": 15,
+      "visual": "graphic",
+      "top5_share": 0.74,
+      "n_colors": 44,
+      "face": false,
+      "colors": [
+       "#707050",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18078772973725463",
+     "comments_count": 1,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgFAkhyGEwV/",
+     "timestamp": "2026-11-23T09:00:02+0000",
+     "slides": 8,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "지금, 부산 : 세계의 여행 지도에 오르는 로컬의 저력",
+      "last_question": "올해 부산을 찾은 외국인은 역대 최대. 세계는 왜 부산을 주목할까요?",
+      "structure": "문장>질문>문장×3",
+      "numbers": [
+       "5일"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "부산",
+       "부산을",
+       "세계의",
+       "여행",
+       "지도에",
+       "오르는",
+       "로컬의",
+       "저력",
+       "올해",
+       "찾은",
+       "외국인은",
+       "역대"
+      ],
+      "series": "",
+      "chars": 156,
+      "lines": 5,
+      "emoji_per_100": 1.28,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "위크 니티!",
+      "cover_chars": 5,
+      "visual": "graphic",
+      "top5_share": 0.91,
+      "n_colors": 23,
+      "face": false,
+      "colors": [
+       "#30B0B0",
+       "#707030"
+      ]
+     }
+    },
+    {
+     "id": "18114276263336826",
+     "comments_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgEQeC9IGiQ/",
+     "timestamp": "2026-11-23T02:00:11+0000",
+     "slides": 8,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "AD) 빠르게 달리는 사람보다 덜 실수하는 사람이 이긴다, 윤재수 해설위원과 함께한 F1에 대한 이야기",
+      "last_question": "",
+      "structure": "문장×2",
+      "numbers": [
+       "1"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "AD",
+       "빠르게",
+       "달리는",
+       "사람보다",
+       "실수하는",
+       "사람이",
+       "이긴다",
+       "윤재수",
+       "해설위원과",
+       "함께한",
+       "이야기",
+       "리차드"
+      ],
+      "series": "",
+      "chars": 98,
+      "lines": 2,
+      "emoji_per_100": 0.0,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "빠르게 달리는 보다 하는 Stop",
+      "cover_chars": 14,
+      "visual": "graphic",
+      "top5_share": 0.734,
+      "n_colors": 46,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18171046933473942",
+     "comments_count": 3,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Df9SJyOmHQi/",
+     "timestamp": "2026-11-20T09:00:00+0000",
+     "slides": 9,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "롱블랙을 읽는 사람들, LONGBLACK PEOPLE # 1",
+      "last_question": "당신은 롱블랙 피플 며칠차인가요?",
+      "structure": "문장×4>질문>이모지소제목",
+      "numbers": [
+       "1",
+       "1348일",
+       "4년"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "롱블랙을",
+       "롱블랙",
+       "읽는",
+       "사람들",
+       "LONGBLACK",
+       "PEOPLE",
+       "번째",
+       "주인공은",
+       "배달의민족을",
+       "만들고",
+       "현재",
+       "그란데클립을"
+      ],
+      "series": "",
+      "chars": 239,
+      "lines": 6,
+      "emoji_per_100": 0.42,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "제게 사람",
+      "cover_chars": 4,
+      "visual": "graphic",
+      "top5_share": 0.673,
+      "n_colors": 27,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18121765222989239",
+     "comments_count": 2,
+     "like_count": 240,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfzI897j-1B/",
+     "timestamp": "2026-11-16T10:27:25+0000",
+     "slides": 3,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "롱블랙의 에디터를 찾습니다.",
+      "last_question": "AI 시대, 글 쓰는 일을 배우는 것이 의미가 있을까요? 롱블랙은 그렇다고 생각합니다. 글을 잘 쓴다는 것은",
+      "structure": "문장×4",
+      "numbers": [
+       "2021년",
+       "9월",
+       "1800개"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "좋은",
+       "글을",
+       "롱블랙의",
+       "에디터를",
+       "찾습니다",
+       "롱블랙은",
+       "있습니다",
+       "이를",
+       "일을",
+       "국내",
+       "최대",
+       "유료"
+      ],
+      "series": "",
+      "chars": 365,
+      "lines": 4,
+      "emoji_per_100": 0.0,
+      "ends_with_question": true,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "신입, 경력 콘텐츠 에디터 니다",
+      "cover_chars": 13,
+      "visual": "graphic",
+      "top5_share": 0.826,
+      "n_colors": 16,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#707050"
+      ]
+     }
+    },
+    {
+     "id": "17988795339106839",
+     "comments_count": 2,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfyO7sTACrA/",
+     "timestamp": "2026-11-16T02:00:25+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "다음 주, 롱블랙이 5일간 부산의 이야기를 전합니다.",
+      "last_question": "",
+      "structure": "문장>이모지소제목×3>문장×2",
+      "numbers": [
+       "5일",
+       "5"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "부산의",
+       "노트",
+       "롱블랙",
+       "다음",
+       "롱블랙이",
+       "일간",
+       "이야기를",
+       "전합니다",
+       "읽고",
+       "특집",
+       "가보고",
+       "셀렉션"
+      ],
+      "series": "",
+      "chars": 179,
+      "lines": 6,
+      "emoji_per_100": 1.68,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "우신 11. 23",
+      "cover_chars": 7,
+      "visual": "graphic",
+      "top5_share": 0.814,
+      "n_colors": 27,
+      "face": false,
+      "colors": [
+       "#50B0F0",
+       "#1030B0"
+      ]
+     }
+    },
+    {
+     "id": "18117510815519845",
+     "comments_count": 17,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dfs7CyumN-X/",
+     "timestamp": "2026-11-14T00:30:01+0000",
+     "slides": 8,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "성과를 내도 행복하지 않았어요. 3만 명의 창업가를 코칭한 일본의 코치 이마이 다카시는, ‘행복해 보이는 사",
+      "last_question": "",
+      "structure": "문장×3>이모지소제목",
+      "numbers": [
+       "3만",
+       "2",
+       "2"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "성과를",
+       "내도",
+       "행복하지",
+       "않았어요",
+       "명의",
+       "창업가를",
+       "코칭한",
+       "일본의",
+       "코치",
+       "이마이",
+       "다카시는",
+       "행복해"
+      ],
+      "series": "",
+      "chars": 167,
+      "lines": 4,
+      "emoji_per_100": 0.6,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "어떻게 종일 어요",
+      "cover_chars": 7,
+      "visual": "graphic",
+      "top5_share": 0.99,
+      "n_colors": 8,
+      "face": false,
+      "colors": [
+       "#70F0D0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18149185366576958",
+     "comments_count": 41,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DflMoFADJ_P/",
+     "timestamp": "2026-11-11T00:30:09+0000",
+     "slides": 7,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "프랜차이즈 아메리카노 44잔을 블라인드로 맛보고 등급을 매기는 유튜버가 있어요. ‘안스타’ 채널의 안치훈 언",
+      "last_question": "",
+      "structure": "문장×2>이모지소제목>문장",
+      "numbers": [
+       "44",
+       "1"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "커피",
+       "프랜차이즈",
+       "아메리카노",
+       "잔을",
+       "블라인드로",
+       "맛보고",
+       "등급을",
+       "매기는",
+       "유튜버가",
+       "있어요",
+       "안스타",
+       "채널의"
+      ],
+      "series": "",
+      "chars": 229,
+      "lines": 4,
+      "emoji_per_100": 0.44,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "타는 어쩌다 까요",
+      "cover_chars": 7,
+      "visual": "graphic",
+      "top5_share": 0.667,
+      "n_colors": 52,
+      "face": false,
+      "colors": [
+       "#30B090",
+       "#70F0F0"
+      ]
+     }
+    },
+    {
+     "id": "18119527585998988",
+     "comments_count": 19,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfYUpiBj7PV/",
+     "timestamp": "2026-11-06T00:30:07+0000",
+     "slides": 8,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "한쪽은 둥글고 한쪽은 네모난 안경, 처마를 얹은 안경. 김종필 대표는 이런 안경을 30년째 만들어 온 1세대",
+      "last_question": "",
+      "structure": "문장×3",
+      "numbers": [
+       "30년",
+       "1",
+       "30년",
+       "13억",
+       "8년",
+       "900"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "안경",
+       "한쪽은",
+       "둥글고",
+       "네모난",
+       "처마를",
+       "얹은",
+       "김종필",
+       "대표는",
+       "이런",
+       "안경을",
+       "년째",
+       "만들어"
+      ],
+      "series": "",
+      "chars": 241,
+      "lines": 3,
+      "emoji_per_100": 0.41,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "나의 하는 1",
+      "cover_chars": 5,
+      "visual": "graphic",
+      "top5_share": 0.761,
+      "n_colors": 35,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#50F0F0"
+      ]
+     }
+    },
+    {
+     "id": "17926104336434797",
+     "comments_count": 3,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfOBfAxgZkC/",
+     "timestamp": "2026-11-02T00:30:15+0000",
+     "slides": 9,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "부가세 영수증 분류도, 매달 급여 정산도, 매일의 매출 보고도 알아서 돌아가요. 거의 대부분의 반복 업무를 ",
+      "last_question": "",
+      "structure": "문장×2>이모지소제목",
+      "numbers": [
+       "16년"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "이림",
+       "부가세",
+       "영수증",
+       "분류도",
+       "매달",
+       "급여",
+       "정산도",
+       "매일의",
+       "매출",
+       "보고도",
+       "알아서",
+       "돌아가요"
+      ],
+      "series": "",
+      "chars": 188,
+      "lines": 3,
+      "emoji_per_100": 0.53,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "16 카페 사장 에게 묻다. LongBlack",
+      "cover_chars": 20,
+      "visual": "graphic",
+      "top5_share": 0.978,
+      "n_colors": 13,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#70F090"
+      ]
+     }
+    },
+    {
+     "id": "18099233684451695",
+     "comments_count": 4,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfI34pBjm99/",
+     "timestamp": "2026-10-31T00:30:10+0000",
+     "slides": 8,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "2000만원으로 2700억원을 번 영화, 「파라노말 액티비티」. 이처럼 유명한 공포영화 중엔 ‘초저예산’으로",
+      "last_question": "",
+      "structure": "문장×2>이모지소제목>문장",
+      "numbers": [
+       "2000만",
+       "2700억",
+       "24년"
+      ],
+      "hashtags": [],
+      "keywords": [
+       "만원으로",
+       "억원을",
+       "영화",
+       "파라노말",
+       "액티비티",
+       "이처럼",
+       "유명한",
+       "공포영화",
+       "중엔",
+       "초저예산",
+       "으로",
+       "만든"
+      ],
+      "series": "",
+      "chars": 190,
+      "lines": 4,
+      "emoji_per_100": 0.53,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "마드 1.3 공포 영화 제작사 LE",
+      "cover_chars": 14,
+      "visual": "graphic",
+      "top5_share": 0.958,
+      "n_colors": 15,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#70F0F0"
+      ]
+     }
+    },
+    {
+     "id": "18187653685409765",
+     "comments_count": 89,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfDuS1KjTwB/",
+     "timestamp": "2026-10-29T00:30:10+0000",
+     "slides": 7,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "작가가 아니어도 누구나 글을 쓰는 시대. 잘 쓴 글과 아닌 글은 어디서 갈릴까요? 퓰리처상을 받은 저널리스트",
+      "last_question": "작가가 아니어도 누구나 글을 쓰는 시대. 잘 쓴 글과 아닌 글은 어디서 갈릴까요? 퓰리처상을 받은 저널리스트",
+      "structure": "문장×3",
+      "numbers": [],
+      "hashtags": [],
+      "keywords": [
+       "쓰는",
+       "작가가",
+       "아니어도",
+       "누구나",
+       "글을",
+       "시대",
+       "글과",
+       "아닌",
+       "글은",
+       "어디서",
+       "갈릴까요",
+       "퓰리처상을"
+      ],
+      "series": "",
+      "chars": 147,
+      "lines": 3,
+      "emoji_per_100": 0.68,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "아닌",
+      "cover_chars": 2,
+      "visual": "graphic",
+      "top5_share": 0.94,
+      "n_colors": 19,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#70D0F0"
+      ]
+     }
+    }
+   ]
+  },
+  "3protv.official": {
+   "followers_count": 6616,
+   "media_count": 108,
+   "posts": [
+    {
+     "id": "18114330629251414",
+     "comments_count": 0,
+     "like_count": 5,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgbgGguE8pG/",
+     "timestamp": "2026-12-02T02:39:19+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "11월 수출이 사상 최대 기록을 경신하며 연간 누적 1조 달러를 처음 넘어섰습니다. 국내 산업계에서는 석유 ",
+      "last_question": "",
+      "structure": "문장×2>항목×3>문장>해시태그",
+      "numbers": [
+       "11월",
+       "1조",
+       "11월",
+       "11월",
+       "1,216억",
+       "1조",
+       "51%",
+       "+86%",
+       "+53%",
+       "+52.8%",
+       "17개",
+       "1.8%",
+       "2",
+       "1조",
+       "674억"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#뉴스3",
+       "#권순우기자",
+       "#11월수출",
+       "#수출1조달러",
+       "#반도체",
+       "#전력기기",
+       "#석유최고가격제",
+       "#정유업계",
+       "#삼성중공업",
+       "#부유식데이터센터",
+       "#AI데이터센터",
+       "#경제뉴스"
+      ],
+      "keywords": [
+       "사상",
+       "최대",
+       "처음",
+       "부유식",
+       "있습니다",
+       "누적",
+       "달러를",
+       "국내",
+       "석유",
+       "최고가격제",
+       "정산",
+       "조선업의"
+      ],
+      "series": "",
+      "chars": 910,
+      "lines": 7,
+      "emoji_per_100": 0.44,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "NOW 11",
+      "cover_chars": 5,
+      "visual": "photo",
+      "top5_share": 0.497,
+      "n_colors": 76,
+      "face": false,
+      "colors": [
+       "#70F0D0",
+       "#103070"
+      ]
+     }
+    },
+    {
+     "id": "18009583163794853",
+     "comments_count": 0,
+     "like_count": 6,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgY6AW9EyVj/",
+     "timestamp": "2026-12-01T02:27:56+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "만년 저평가의 원인으로 꼽히던 '주가 누르기' 관행을 손보는 법안이 국회 상임위를 통과했습니다. 여기에 20",
+      "last_question": "",
+      "structure": "문장×2>항목×3>문장>해시태그",
+      "numbers": [
+       "20조",
+       "0.8배",
+       "0.8배",
+       "20조",
+       "10조",
+       "7,600억",
+       "5",
+       "20조",
+       "3"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#뉴스3",
+       "#권순우기자",
+       "#주가누르기방지법",
+       "#저PBR",
+       "#상속세",
+       "#전기차세액공제",
+       "#증안펀드",
+       "#국내증시",
+       "#SK하이닉스",
+       "#앤스로픽",
+       "#AI데이터센터",
+       "#경제뉴스"
+      ],
+      "keywords": [
+       "국내",
+       "있습니다",
+       "주가",
+       "누르기",
+       "관행을",
+       "법안이",
+       "통과했습니다",
+       "전기차",
+       "상속세를",
+       "D램",
+       "검토",
+       "AI"
+      ],
+      "series": "",
+      "chars": 825,
+      "lines": 7,
+      "emoji_per_100": 0.48,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "NOW PBR 0.8 20 12% 121 주가 누르기 방지법 통과,",
+      "cover_chars": 28,
+      "visual": "graphic",
+      "top5_share": 0.726,
+      "n_colors": 39,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#101030"
+      ]
+     }
+    },
+    {
+     "id": "17967754449238131",
+     "comments_count": 1,
+     "like_count": 6,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgWW3HtE20Y/",
+     "timestamp": "2026-11-30T02:42:22+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "코스피가 다시 5,000선 안착을 시도하고 있습니다. 지난주 말의 강한 반등이 추세 전환으로 이어질지, 지금",
+      "last_question": "",
+      "structure": "문장×2>항목×3>문장>해시태그",
+      "numbers": [
+       "5,000",
+       "8%",
+       "12월",
+       "3일",
+       "1배",
+       "5,000",
+       "5,000",
+       "5000"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#마켓인사이드",
+       "#박병창대표",
+       "#코스피5000",
+       "#국내증시",
+       "#증안펀드",
+       "#쇼커버링",
+       "#엔비디아",
+       "#젠슨황",
+       "#반도체",
+       "#AI에이전트",
+       "#주식투자",
+       "#경제공부"
+      ],
+      "keywords": [
+       "엔비디아",
+       "있습니다",
+       "지난주",
+       "핵심",
+       "증시",
+       "안정책",
+       "동반",
+       "월말",
+       "반드시",
+       "확인해야",
+       "업종",
+       "코스피가"
+      ],
+      "series": "",
+      "chars": 779,
+      "lines": 7,
+      "emoji_per_100": 0.51,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "NOW 302 코스피 5,000 재도전, 반드시 가지",
+      "cover_chars": 23,
+      "visual": "photo",
+      "top5_share": 0.526,
+      "n_colors": 66,
+      "face": false,
+      "colors": [
+       "#70F0D0",
+       "#70F0F0"
+      ]
+     }
+    },
+    {
+     "id": "18150038527578737",
+     "comments_count": 3,
+     "like_count": 6,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgOiHv7iN1R/",
+     "timestamp": "2026-11-27T01:46:50+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "최근 두 달간의 급락은 시장 전체의 붕괴일까요, 아니면 주도권이 바뀌는 과도기일까요? 증시의 향방을 가를 분",
+      "last_question": "최근 두 달간의 급락은 시장 전체의 붕괴일까요, 아니면 주도권이 바뀌는 과도기일까요? 증시의 향방을 가를 분",
+      "structure": "문장×2>항목×3>문장>해시태그",
+      "numbers": [
+       "12월",
+       "12월",
+       "10일",
+       "12월",
+       "10일",
+       "12월",
+       "2",
+       "3",
+       "10",
+       "11월",
+       "25조",
+       "12월"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#마켓인사이드",
+       "#박병창대표",
+       "#미국증시",
+       "#국내증시",
+       "#FOMC",
+       "#금리인상",
+       "#점도표",
+       "#AI에이전트",
+       "#반도체",
+       "#첨단패키징",
+       "#주식투자",
+       "#경제공부"
+      ],
+      "keywords": [
+       "AI",
+       "핵심",
+       "최근",
+       "시장의",
+       "하드웨어",
+       "집중",
+       "국내",
+       "미국",
+       "에이전트",
+       "인상",
+       "달간의",
+       "급락은"
+      ],
+      "series": "",
+      "chars": 810,
+      "lines": 7,
+      "emoji_per_100": 0.49,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "SS OM 04 SS 11 27 122 갈림길, 동림 해신 HA",
+      "cover_chars": 25,
+      "visual": "photo",
+      "top5_share": 0.428,
+      "n_colors": 61,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "17932831014430147",
+     "comments_count": 1,
+     "like_count": 4,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgMRl1qiN4U/",
+     "timestamp": "2026-11-26T04:43:54+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "반도체가 흔들리자 로봇주로 수급이 쏠리고 있습니다. 방향을 잡기 어려운 변동성 장세, 내 계좌는 어떻게 재정",
+      "last_question": "반도체가 흔들리자 로봇주로 수급이 쏠리고 있습니다. 방향을 잡기 어려운 변동성 장세, 내 계좌는 어떻게 재정",
+      "structure": "질문>문장>항목×3>문장>해시태그",
+      "numbers": [
+       "500"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#아침N투자",
+       "#NH투자증권",
+       "#ETF투자",
+       "#포트폴리오",
+       "#리밸런싱",
+       "#로봇주",
+       "#휴머노이드",
+       "#커버드콜",
+       "#채권ETF",
+       "#액티브ETF",
+       "#주식투자",
+       "#경제공부"
+      ],
+      "keywords": [
+       "ETF",
+       "합니다",
+       "있습니다",
+       "잡기",
+       "신규",
+       "다만",
+       "개별",
+       "채권",
+       "반도체가",
+       "흔들리자",
+       "로봇주로",
+       "수급이"
+      ],
+      "series": "",
+      "chars": 759,
+      "lines": 7,
+      "emoji_per_100": 0.53,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "iow NS 11 로봇 도서 LOO ETF 전략",
+      "cover_chars": 19,
+      "visual": "photo",
+      "top5_share": 0.435,
+      "n_colors": 65,
+      "face": false,
+      "colors": [
+       "#70F0F0",
+       "#10D0F0"
+      ]
+     }
+    },
+    {
+     "id": "17953740069357305",
+     "comments_count": 2,
+     "like_count": 6,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgJa6KjE80A/",
+     "timestamp": "2026-11-25T02:07:36+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "젠슨 황 복귀 효과가 하루 만에 식은 것처럼 보이지만, 시장의 흐름을 뜯어보면 추세적 하락으로 보기는 어렵습",
+      "last_question": "",
+      "structure": "문장×2>항목×3>문장>해시태그",
+      "numbers": [
+       "12월",
+       "10일",
+       "12월",
+       "10일",
+       "12월",
+       "10일",
+       "5,000",
+       "1월"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#마켓인사이드",
+       "#박병창대표",
+       "#미국증시",
+       "#국내증시",
+       "#코스피",
+       "#FOMC",
+       "#북클로징",
+       "#AI에이전트",
+       "#로봇주",
+       "#반도체",
+       "#순환매",
+       "#주식투자",
+       "#경제공부"
+      ],
+      "keywords": [
+       "연말",
+       "미국",
+       "에이전트",
+       "시장의",
+       "흐름을",
+       "시기적",
+       "연휴",
+       "핵심",
+       "있습니다",
+       "섹터",
+       "AI",
+       "젠슨"
+      ],
+      "series": "",
+      "chars": 765,
+      "lines": 7,
+      "emoji_per_100": 0.52,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "73 14 19 바드 하루 진짜",
+      "cover_chars": 12,
+      "visual": "graphic",
+      "top5_share": 0.742,
+      "n_colors": 57,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#101030"
+      ]
+     }
+    },
+    {
+     "id": "18107694902376179",
+     "comments_count": 0,
+     "like_count": 6,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgGx39IEzbY/",
+     "timestamp": "2026-11-24T01:30:33+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "젠슨 황이 백악관의 지원 속에 엔비디아 CEO로 전격 복귀했습니다. 국내에서는 SK 오너 리스크 해소 여부와",
+      "last_question": "",
+      "structure": "문장×2>항목×3>문장>해시태그",
+      "numbers": [
+       "30%",
+       "9,440억",
+       "9년",
+       "3명",
+       "15년",
+       "2050년",
+       "2040년",
+       "3"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#뉴스3",
+       "#권순우기자",
+       "#엔비디아",
+       "#젠슨황",
+       "#트럼프",
+       "#미국증시",
+       "#SK그룹",
+       "#최태원",
+       "#원전",
+       "#전력수급기본계획",
+       "#경제뉴스",
+       "#주식공부"
+      ],
+      "keywords": [
+       "원전",
+       "젠슨",
+       "전격",
+       "공론화",
+       "파행",
+       "핵심",
+       "있습니다",
+       "최태원",
+       "측이",
+       "황이",
+       "백악관의",
+       "지원"
+      ],
+      "series": "",
+      "chars": 621,
+      "lines": 7,
+      "emoji_per_100": 0.64,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "low 11 24 제스 020 트럼프 이사회 설득",
+      "cover_chars": 20,
+      "visual": "graphic",
+      "top5_share": 0.759,
+      "n_colors": 38,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#101030"
+      ]
+     }
+    },
+    {
+     "id": "18091126754289994",
+     "comments_count": 1,
+     "like_count": 5,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgEqx28E3_9/",
+     "timestamp": "2026-11-23T05:50:05+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "지금이 저점일까요? 주가가 크게 하락한 구간일수록 바닥 밑에 숨겨진 리스크를 먼저 점검해야 합니다.",
+      "last_question": "지금이 저점일까요? 주가가 크게 하락한 구간일수록 바닥 밑에 숨겨진 리스크를 먼저 점검해야 합니다.",
+      "structure": "문장×2>항목×3>문장>해시태그",
+      "numbers": [
+       "3조",
+       "4조"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#더블업",
+       "#김열매대표",
+       "#데이터센터",
+       "#AI반도체",
+       "#미국증시",
+       "#국내증시",
+       "#사모대출",
+       "#금융주",
+       "#주식투자",
+       "#리스크관리",
+       "#경제공부"
+      ],
+      "keywords": [
+       "있습니다",
+       "데이터",
+       "바닥",
+       "합니다",
+       "AI",
+       "시장의",
+       "단기",
+       "센터",
+       "부채의",
+       "초기",
+       "달러",
+       "자금"
+      ],
+      "series": "",
+      "chars": 747,
+      "lines": 7,
+      "emoji_per_100": 0.54,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "저점? 나으 리스크",
+      "cover_chars": 8,
+      "visual": "photo",
+      "top5_share": 0.723,
+      "n_colors": 60,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#103030"
+      ]
+     }
+    },
+    {
+     "id": "18648650869008653",
+     "comments_count": 0,
+     "like_count": 7,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Df6DaS4kxgh/",
+     "timestamp": "2026-11-19T02:53:40+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "닫혀 있던 중국 콘텐츠 시장의 빗장이 풀리고, 한국의 로봇·방산·배터리 소재 기술이 글로벌 무대에서 새로운 ",
+      "last_question": "",
+      "structure": "문장×2>항목×3>문장>해시태그",
+      "numbers": [
+       "3"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#뉴스3",
+       "#권순우기자",
+       "#한한령해제",
+       "#한중FTA",
+       "#엔터주",
+       "#아틀라스",
+       "#보스턴다이내믹스",
+       "#한화시스템",
+       "#방산주",
+       "#포스코",
+       "#CATL",
+       "#리튬",
+       "#경제뉴스",
+       "#주식공부"
+      ],
+      "keywords": [
+       "글로벌",
+       "콘텐츠",
+       "시장의",
+       "있습니다",
+       "핵심",
+       "공급망",
+       "속에서",
+       "닫혀",
+       "있던",
+       "중국",
+       "빗장이",
+       "풀리고"
+      ],
+      "series": "",
+      "chars": 701,
+      "lines": 7,
+      "emoji_per_100": 0.57,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "192 해제, 시장 개방",
+      "cover_chars": 10,
+      "visual": "graphic",
+      "top5_share": 0.858,
+      "n_colors": 16,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18641651977052979",
+     "comments_count": 1,
+     "like_count": 9,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Df3d1uzCDVS/",
+     "timestamp": "2026-11-18T02:46:53+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "\"선장이 자리를 비워도 엔비디아의 돈 복사기는 멈추지 않았고, 삼성전자는 콧대 높은 애플의 고개를 숙이게 만",
+      "last_question": "",
+      "structure": "문장×2>항목×2>문장>해시태그",
+      "numbers": [
+       "3",
+       "103%",
+       "3"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#뉴스3",
+       "#권순우기자",
+       "#엔비디아실적",
+       "#젠슨황",
+       "#삼성전자",
+       "#애플",
+       "#HBM",
+       "#메모리반도체",
+       "#AI관련주",
+       "#주식투자",
+       "#주식공부",
+       "#역발상투자"
+      ],
+      "keywords": [
+       "엔비디아의",
+       "삼성전자는",
+       "거대한",
+       "시장의",
+       "젠슨",
+       "황의",
+       "선장이",
+       "자리를",
+       "비워도",
+       "복사기는",
+       "멈추지",
+       "않았고"
+      ],
+      "series": "",
+      "chars": 527,
+      "lines": 6,
+      "emoji_per_100": 0.57,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "2 037 11 18 실적!",
+      "cover_chars": 11,
+      "visual": "photo",
+      "top5_share": 0.613,
+      "n_colors": 71,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18061921343798124",
+     "comments_count": 0,
+     "like_count": 13,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DfyTLQTS9a-/",
+     "timestamp": "2026-11-16T02:38:37+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "반도체 전문가에게 당장 '1억'이 주어진다면 어디에 몰빵할까? 💸",
+      "last_question": "반도체 전문가에게 당장 '1억'이 주어진다면 어디에 몰빵할까? 💸",
+      "structure": "문장×3>항목>문장>항목>문장×3>해시태그",
+      "numbers": [
+       "1억",
+       "1위",
+       "1억"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#박준영대표",
+       "#반도체전망",
+       "#AI관련주",
+       "#빅테크",
+       "#미국주식",
+       "#구글주가",
+       "#마이크로소프트",
+       "#주식투자",
+       "#주식공부",
+       "#소부장",
+       "#1억투자",
+       "#역발상투자"
+      ],
+      "keywords": [
+       "반도체",
+       "빅테크",
+       "AI",
+       "현금",
+       "이익",
+       "투자",
+       "전문가에게",
+       "당장",
+       "주어진다면",
+       "어디에",
+       "몰빵할까",
+       "박준영"
+      ],
+      "series": "",
+      "chars": 638,
+      "lines": 10,
+      "emoji_per_100": 0.78,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "반도체 연구소 박준영 4 어떻게 돼요?",
+      "cover_chars": 16,
+      "visual": "graphic",
+      "top5_share": 0.716,
+      "n_colors": 35,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303030"
+      ]
+     }
+    },
+    {
+     "id": "18132150074493221",
+     "comments_count": 0,
+     "like_count": 11,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dfqi8rriP7U/",
+     "timestamp": "2026-11-13T02:21:24+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "엔비디아의 상징이 불명예 퇴진한 날, 한국의 대표 기업들은 묵직한 투자를 시작했습니다.",
+      "last_question": "",
+      "structure": "문장×2>항목×3>문장>해시태그",
+      "numbers": [
+       "46조",
+       "46조",
+       "4개",
+       "1조",
+       "3"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#뉴스3",
+       "#권순우기자",
+       "#엔비디아",
+       "#젠슨황",
+       "#삼성전자",
+       "#HBM관련주",
+       "#네이버",
+       "#AI관련주",
+       "#반도체전망",
+       "#주식투자",
+       "#주식공부"
+      ],
+      "keywords": [
+       "불명예",
+       "투자를",
+       "글로벌",
+       "거대한",
+       "젠슨",
+       "규모의",
+       "AI",
+       "엔비디아의",
+       "상징이",
+       "퇴진한",
+       "한국의",
+       "대표"
+      ],
+      "series": "",
+      "chars": 584,
+      "lines": 7,
+      "emoji_per_100": 0.68,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "46 0 1 0 11 13 젠슨 삼성 46",
+      "cover_chars": 15,
+      "visual": "photo",
+      "top5_share": 0.485,
+      "n_colors": 67,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#303010"
+      ]
+     }
+    },
+    {
+     "id": "18121424026965130",
+     "comments_count": 1,
+     "like_count": 12,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfoBlbHEzQd/",
+     "timestamp": "2026-11-12T02:51:23+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "\"선장은 쫓겨날 위기인데, 배에는 그물망이 찢어지도록 황금이 쏟아지고 있습니다.\"",
+      "last_question": "정치적 스캔들과 흔들림 없는 숫자의 충돌 속에서, 시장의 스마트 머니는 과연 어디로 향하고 있을까요? 위기 ",
+      "structure": "문장×2>항목×3>문장>해시태그",
+      "numbers": [
+       "298%",
+       "50%",
+       "1.6조",
+       "1.6조",
+       "3"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#뉴스3",
+       "#권순우기자",
+       "#엔비디아",
+       "#젠슨황",
+       "#코어위브실적",
+       "#AI관련주",
+       "#반도체전망",
+       "#과징금",
+       "#주식투자",
+       "#주식공부",
+       "#증권사",
+       "#국고채"
+      ],
+      "keywords": [
+       "거대한",
+       "있습니다",
+       "위기",
+       "젠슨",
+       "AI",
+       "속에서",
+       "선장은",
+       "쫓겨날",
+       "위기인데",
+       "배에는",
+       "그물망이",
+       "찢어지도록"
+      ],
+      "series": "",
+      "chars": 704,
+      "lines": 7,
+      "emoji_per_100": 0.57,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "+29 80 4 oreWea 11 젠슨 폭주!",
+      "cover_chars": 19,
+      "visual": "photo",
+      "top5_share": 0.53,
+      "n_colors": 72,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#101030"
+      ]
+     }
+    },
+    {
+     "id": "18197484898398242",
+     "comments_count": 1,
+     "like_count": 11,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DflVCixk7U4/",
+     "timestamp": "2026-11-11T01:43:40+0000",
+     "slides": 5,
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "역대급 폭락장 속에서 매수 사이드카가 발동하며 시장이 붉게 물들었지만, 억눌렸던 공포심에 본전만 오면 주식을",
+      "last_question": "",
+      "structure": "문장×2>항목×3>문장>해시태그",
+      "numbers": [
+       "5조",
+       "8",
+       "5조"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#아침N투자",
+       "#박지훈부장",
+       "#코스피전망",
+       "#매수사이드카",
+       "#반도체관련주",
+       "#전력설비주",
+       "#AI관련주",
+       "#외국인수급",
+       "#주식투자",
+       "#주식공부",
+       "#바닥신호"
+      ],
+      "keywords": [
+       "있습니다",
+       "시장이",
+       "역대급",
+       "폭락장",
+       "속에서",
+       "매수",
+       "사이드카가",
+       "발동하며",
+       "붉게",
+       "물들었지만",
+       "억눌렸던",
+       "공포심에"
+      ],
+      "series": "",
+      "chars": 679,
+      "lines": 7,
+      "emoji_per_100": 0.59,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "5 마수 12 11 코스피 사이드카 발동! 5",
+      "cover_chars": 18,
+      "visual": "photo",
+      "top5_share": 0.486,
+      "n_colors": 41,
+      "face": false,
+      "colors": [
+       "#50D0B0",
+       "#101010"
+      ]
+     }
+    },
+    {
+     "id": "18355731829271102",
+     "comments_count": 1,
+     "like_count": 8,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DfiwSUqS3X-/",
+     "timestamp": "2026-11-10T01:44:26+0000",
+     "collected_at": "2026-12-02T22:16:45+00:00",
+     "skeleton": {
+      "first_line": "굳건하게 버티던 비트코인 7만 6천 달러 지지선, 왜 갑자기 무너졌을까요?",
+      "last_question": "과연 비트코인은 이 황당한 '나비효과'를 딛고 다시 지지선을 회복할 수 있을까요? 크립토 PLUS 박상혁 편",
+      "structure": "질문>문장>항목×3>문장>해시태그",
+      "numbers": [
+       "7만",
+       "6천",
+       "7만",
+       "6천"
+      ],
+      "hashtags": [
+       "#삼프로TV",
+       "#크립토플러스",
+       "#비트코인",
+       "#비트코인전망",
+       "#가상화폐",
+       "#엔비디아",
+       "#젠슨황",
+       "#일론머스크",
+       "#코인투자",
+       "#크립토",
+       "#알트코인"
+      ],
+      "keywords": [
+       "코인",
+       "엔비디아",
+       "젠슨",
+       "사생활",
+       "이슈가",
+       "아닌",
+       "황당한",
+       "굳건하게",
+       "버티던",
+       "비트코인",
+       "달러",
+       "지지선"
+      ],
+      "series": "",
+      "chars": 587,
+      "lines": 7,
+      "emoji_per_100": 0.68,
+      "ends_with_question": false,
+      "giveaway": false,
+      "ad": false
+     },
+     "visual": {
+      "cover_text": "불륜 wee",
+      "cover_chars": 5,
+      "visual": "graphic",
+      "top5_share": 0.787,
+      "n_colors": 43,
+      "face": false,
+      "colors": [
+       "#101010",
+       "#505050"
+      ]
+     }
+    }
+   ]
+  }
+ }
+}
