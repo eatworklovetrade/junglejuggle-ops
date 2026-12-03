@@ -1,0 +1,25 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:#000;overflow:hidden;font-family:Pretendard,'Noto Sans CJK KR',sans-serif}
+.coogle{display:inline-flex;align-items:center;font:800 50px 'Inter Display';letter-spacing:-.044em;color:var(--ink,#111)}
+.coogle .ring{display:inline-block;width:.652em;height:.652em;border:.13em solid currentColor;border-radius:50%;box-sizing:border-box;margin:0 .018em;position:relative;top:.096em}
+.coogle .ring.f{background:currentColor}
+#logo{position:absolute;left:0;right:0;top:268px;display:flex;justify-content:center;--ink:#fff}
+.k{position:absolute;left:0;right:0;top:372px;text-align:center;font-size:44px;font-weight:800;color:#8a8a8a;letter-spacing:-.03em}
+.t{position:absolute;left:0;right:0;text-align:center;font-size:146px;font-weight:900;letter-spacing:-.06em;line-height:1}
+.card{position:absolute;top:900px;width:300px;height:380px;border:6px solid #fff;border-radius:26px;overflow:hidden;background:#fff}
+.lb{position:absolute;top:1330px;font-size:40px;font-weight:900;padding:6px 22px 10px;border-radius:14px}
+</style></head><body>
+<div id="logo"><span class="coogle">C<span class="ring"></span><span class="ring f"></span>gle</span></div>
+<div class="k">오픈AI 공식 가이드에 있는 한 줄</div>
+<div class="t" style="top:470px;color:#fff">보정할수록</div>
+<div class="t" style="top:636px;color:#d4d4d4">얼굴이 딴사람</div>
+<div class="card" style="left:50px;transform:rotate(-3deg)" id="a"></div>
+<div class="card" style="left:390px;transform:rotate(1deg)" id="b"></div>
+<div class="card" style="left:730px;transform:rotate(3deg)" id="c"></div>
+<div style="position:absolute;left:712px;top:880px;width:340px;height:340px;border:8px solid #FF4B3E;border-radius:50%;transform:rotate(-6deg)"></div>
+<div style="position:absolute;left:770px;top:1200px;font:900 44px 'Noto Sans CJK KR';padding:2px 18px 8px;border:7px solid #FF4B3E;color:#FF4B3E;border-radius:14px;background:rgba(255,255,255,.95);transform:rotate(8deg)">누구세요?</div>
+<div class="lb" style="left:110px;background:#222;color:#bbb">원본</div>
+<div class="lb" style="left:430px;background:#222;color:#bbb">1번</div>
+<div class="lb" style="left:790px;background:#fff;color:#111">3번</div>
+<script src="faces.js"></script><script>a.innerHTML=faceSVG(0,0);b.innerHTML=faceSVG(1,1);c.innerHTML=faceSVG(3,2);document.fonts.ready.then(()=>window.__ready=true)</script></body></html>
