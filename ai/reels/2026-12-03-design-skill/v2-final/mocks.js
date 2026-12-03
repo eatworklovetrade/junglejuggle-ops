@@ -11,16 +11,32 @@ function mockBefore() {
   <div style="display:flex;gap:24px;padding:40px 28px">${['Fast', 'Secure', 'Scalable'].map((x) => `<div style="flex:1;border-radius:26px;padding:28px;background:#f5f3ff;box-shadow:0 8px 24px rgba(124,58,237,.12)"><div style="width:54px;height:54px;border-radius:16px;background:#ddd6fe;margin-bottom:18px"></div><b style="font-size:28px">${x}</b><div style="font-size:19px;color:#6b7280;margin-top:8px">Lorem ipsum dolor sit amet.</div></div>`).join('')}</div></div>`;
 }
 function mockAfter() {
-  const ser = "Lora,'Noto Serif CJK KR',serif";
-  return `<div style="width:900px;height:1000px;background:#E9E9E9;position:relative;overflow:hidden;color:#111;font-family:${ser}">
-  <div style="position:absolute;inset:0;background:${GRAIN};opacity:.5;mix-blend-mode:multiply"></div>
-  <div style="position:relative;padding:34px 52px 0">
-   <div style="display:flex;justify-content:space-between;border-top:6px solid #111;border-bottom:2px solid #111;padding:10px 0;font:700 19px 'Noto Sans Mono','DejaVu Sans Mono',monospace;letter-spacing:.14em"><span>ACME — ISSUE 01</span><span>VOL. 3</span><span>MENU +</span></div>
-   <div style="font-size:112px;font-weight:700;font-style:italic;line-height:1.04;letter-spacing:-.04em;margin-top:44px">Build the<br>future,<br><span style="background:#111;color:#E9E9E9;padding:0 .14em;font-style:normal">faster.</span></div>
-   <div style="display:flex;gap:30px;margin-top:40px;align-items:flex-start"><div style="width:6px;align-self:stretch;background:#111"></div><div style="font-size:27px;line-height:1.35;max-width:430px">A platform for teams who ship — set in type, built with care.</div>
-    <div style="margin-left:auto;margin-top:-6px"><span style="display:inline-block;padding:18px 34px;background:#111;color:#fff;font:800 22px 'Noto Sans CJK KR',sans-serif;box-shadow:10px 10px 0 #fff,10px 10px 0 3px #111">GET STARTED →</span></div></div>
-   <div style="display:flex;margin-top:56px;border-top:3px solid #111">${[['01', 'Fast'], ['02', 'Secure'], ['03', 'Scalable']].map(([n, x], i) => `<div style="flex:1;padding:22px 20px 0 ${i ? 24 : 0}px;${i ? 'border-left:3px solid #111;' : ''}"><div style="font:800 20px 'Noto Sans Mono','DejaVu Sans Mono',monospace">${n}</div><div style="font-size:44px;font-weight:700;font-style:italic;margin-top:6px">${x}</div></div>`).join('')}</div>
-  </div></div>`;
+  const serif = "Lora,'Noto Serif CJK KR',serif", sans = "Inter,'Noto Sans CJK KR',sans-serif", cream = '#F3EBDD', amber = '#E9B866';
+  return `<div style="width:900px;height:1000px;position:relative;overflow:hidden;background:#0A1D18;color:${cream};font-family:${sans}">
+  <div style="position:absolute;right:-190px;top:-200px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(233,184,102,.50),rgba(233,184,102,0) 66%)"></div>
+  <div style="position:absolute;left:-260px;bottom:-260px;width:820px;height:820px;border-radius:50%;background:radial-gradient(circle,rgba(46,125,104,.62),rgba(46,125,104,0) 66%)"></div>
+  <div style="position:absolute;inset:0;background:${GRAIN};opacity:.4;mix-blend-mode:multiply"></div>
+  <div style="position:absolute;inset:20px;border:1px solid rgba(243,235,221,.16);border-radius:30px"></div>
+  <div style="position:relative;display:flex;align-items:center;padding:60px 68px 0;gap:14px">
+   <span style="width:34px;height:34px;border-radius:50%;border:3px solid ${cream};display:inline-flex;align-items:center;justify-content:center"><span style="width:12px;height:12px;border-radius:50%;background:${amber}"></span></span>
+   <span style="font:600 33px ${serif};letter-spacing:-.02em">Acme</span>
+   <span style="margin-left:auto;display:flex;gap:34px;font-size:20px;opacity:.72"><span>Work</span><span>Pricing</span><span>Journal</span></span>
+   <span style="margin-left:30px;padding:12px 24px;border:1.5px solid rgba(243,235,221,.5);border-radius:999px;font-size:19px;font-weight:600">Book a demo</span>
+  </div>
+  <div style="position:relative;margin:70px 68px 0;display:flex;align-items:center;gap:14px;font-size:16px;font-weight:700;letter-spacing:.26em;color:${amber}"><span style="width:46px;height:2px;background:${amber}"></span>NOW SHIPPING · 2026</div>
+  <div style="position:relative;margin:26px 68px 0;font:500 96px/1 ${serif};letter-spacing:-.04em">Build the future,<br><em style="color:${amber};font-weight:500">faster.</em></div>
+  <div style="position:relative;margin:36px 68px 0;font-size:25px;line-height:1.5;opacity:.76;max-width:450px">The all-in-one platform for modern teams — calm, quick, and built with care.</div>
+  <div style="position:relative;margin:42px 68px 0;display:flex;align-items:center;gap:30px">
+   <span style="display:inline-flex;align-items:center;gap:16px;padding:12px 14px 12px 36px;border-radius:999px;background:${cream};color:#0A1D18;font-size:22px;font-weight:700">Get started<span style="width:46px;height:46px;border-radius:50%;background:#0A1D18;color:${cream};display:inline-flex;align-items:center;justify-content:center;font-size:24px">→</span></span>
+   <span style="display:inline-flex;align-items:center;gap:12px;font-size:21px;font-weight:600;border-bottom:1.5px solid rgba(243,235,221,.5);padding-bottom:4px"><span style="font-size:15px">▶</span>Watch the film</span>
+  </div>
+  <div style="position:absolute;right:54px;top:544px;width:262px;height:196px;border-radius:26px;background:linear-gradient(160deg,rgba(243,235,221,.14),rgba(243,235,221,.05));border:1px solid rgba(243,235,221,.28);box-shadow:0 30px 60px rgba(0,0,0,.45);transform:rotate(3deg);padding:18px 22px">
+   <div style="font-size:14px;letter-spacing:.2em;font-weight:700;opacity:.6">REVENUE · Q4</div>
+   <div style="font:500 48px ${serif};letter-spacing:-.03em;margin-top:4px">$2.4M <span style="font:700 18px ${sans};color:${amber};letter-spacing:0">▲ 38%</span></div>
+   <svg width="218" height="74" viewBox="0 0 244 84" style="margin-top:4px"><defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${amber}" stop-opacity=".45"/><stop offset="1" stop-color="${amber}" stop-opacity="0"/></linearGradient></defs><path d="M0 70 C30 66 40 52 66 54 S110 30 134 34 S190 14 244 6 V84 H0Z" fill="url(#ag)"/><path d="M0 70 C30 66 40 52 66 54 S110 30 134 34 S190 14 244 6" fill="none" stroke="${amber}" stroke-width="3.5" stroke-linecap="round"/><circle cx="244" cy="6" r="6" fill="${cream}"/></svg>
+  </div>
+  <div style="position:absolute;left:68px;right:68px;bottom:62px;display:flex;border-top:1px solid rgba(243,235,221,.22)">${[['01', 'Fast', 'Ships in days, not quarters.'], ['02', 'Secure', 'Built on a quiet foundation.'], ['03', 'Scalable', 'Grows as your team does.']].map(([n, x, d], i) => `<div style="flex:1;padding:24px 18px 0 ${i ? 26 : 0}px;${i ? 'border-left:1px solid rgba(243,235,221,.22);' : ''}"><div style="font-size:15px;font-weight:700;letter-spacing:.22em;color:${amber}">${n}</div><div style="font:italic 500 40px ${serif};letter-spacing:-.02em;margin-top:8px">${x}</div><div style="font-size:17px;line-height:1.4;opacity:.6;margin-top:8px">${d}</div></div>`).join('')}</div>
+  </div>`;
 }
 const charSVG = (kind) => {
   const eyes = kind === 'A' ? '<path d="M112 108 L136 100 M188 108 L164 100" stroke="#111" stroke-width="7" stroke-linecap="round"/><circle cx="126" cy="122" r="7" fill="#111"/><circle cx="174" cy="122" r="7" fill="#111"/>' : '<circle cx="126" cy="118" r="8" fill="#111"/><circle cx="174" cy="118" r="8" fill="#111"/>';
