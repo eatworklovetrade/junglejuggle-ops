@@ -223,9 +223,11 @@
       "tool": "Claude",
       "keyword": "진단",
       "evidence": "W49 벤치마크: lazy_owen 같은 주제 댓글 1,572 · joshproductletter 5.4x",
-      "status": "todo",
-      "note": "W49 회고 추가. Claude Code/Cowork 명령 실행이 필요한 기능이라 대상 요금제 명시",
-      "plan_date": "2026-12-06T18:00:00+09:00"
+      "status": "doing",
+      "note": "W49 회고 추가. Claude Code/Cowork 명령 실행이 필요한 기능이라 대상 요금제 명시 | 2026-12-05 08:4x 자동 준비 시작(12/6 일 18:00)",
+      "plan_date": "2026-12-06T18:00:00+09:00",
+      "reel": "2026-12-06-claude-wifi-doctor",
+      "publish_at": "2026-12-06T18:00:00+09:00"
     },
     {
       "n": 34,
