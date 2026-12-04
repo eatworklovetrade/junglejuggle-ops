@@ -22,8 +22,8 @@ const CAPS = [
  [28.99, "팔로우하고 댓글에 <b>'보정'</b> 남겨 주시면"],
  [31.78, '붙이는 문장 <b>바로</b> 보내 드릴게요.'],
 ];
-const SC = [['s1', 0], ['s2', 4.59], ['s3', 7.99], ['s4', 10.71], ['s5', 12.38], ['s6', 14.18], ['s7', 18.14], ['s8', 21.12], ['s9', 23.26], ['s10', 24.17], ['s11', 26.49], ['s12', 28.94], ['s13', 31.73]];
-const DUR = 34.6;
+const SC = [['s1', 0], ['s2', 4.59], ['s3', 7.99], ['s4', 10.71], ['s5', 12.38], ['s6', 14.18], ['s7', 18.14], ['s8', 21.12], ['s9', 22.3], ['s10', 24.17], ['s11', 26.49], ['s12', 28.94], ['s13', 31.73]];
+const DUR = 35.0;
 const TR = location.href.includes('tr');
 if (TR) document.documentElement.classList.add('tr');
 if (location.href.includes('still')) document.documentElement.classList.add('still');
@@ -49,7 +49,7 @@ const U = {
  s6(t) { head('s6', t); },
  s7(t) { head('s7', t); winIn($('#w7'), t, 0.05); const n = Math.floor(seg(t, 0.4, 1.6) * B7.length); $('#b7').textContent = B7.slice(0, n) || '…'; winIn($('#p7'), t, 1.6); },
  s8(t) { head('s8', t); const k = bo(seg(t, 0.2, 0.5), 2.2); css($('#bang'), { transform: `scale(${k}) rotate(${wob(t, 2, 4)}deg)` }); },
- s9(t) { head('s9', t); ['#r1', '#r2', '#r3'].forEach((s, i) => winIn($(s), t, 0.1 + i * 0.22)); },
+ s9(t) { head('s9', t); ['#r1', '#r2', '#r3'].forEach((s, i) => winIn($(s), t, 0.2 + i * 0.5)); },
  s10(t) { head('s10', t); ['#q0', '#q1', '#q2'].forEach((s, i) => winIn($(s), t, 0.1 + i * 0.3)); },
  s11(t) { pop($('#zero'), t, 0.1, 'rotate(-3deg)', 0.5); },
  s12(t) { head('s12', t); const f = t > 0.45; const fe = $('#fol'); fe.textContent = f ? '팔로잉 ✓' : '팔로우'; css(fe, { opacity: 1, background: f ? '#fff' : '#111', color: f ? '#111' : '#fff', transform: `translateX(-50%) scale(${f ? bo(seg(t, 0.45, 0.7)) : 1})` }); winIn($('#cbox'), t, 0.5); const n = Math.floor(seg(t, 0.8, 1.6) * 2.001); $('#typed').textContent = '보정'.slice(0, n); },

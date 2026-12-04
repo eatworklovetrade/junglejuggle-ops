@@ -9,8 +9,8 @@ def r2t(x):
     return x-off
 pieces=[];p=0
 for a,b in cuts: pieces.append((p,a)); p=b
-pieces.append((p,36.75))
-fc=[f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={max(0,b-a-0.02)}:d=0.02[p{i}]" for i,(a,b) in enumerate(pieces)]
+pieces.append((p,37.068))
+fc=[f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.012[p{i}]" for i,(a,b) in enumerate(pieces)]
 fc.append(''.join(f'[p{i}]' for i in range(len(pieces)))+f"concat=n={len(pieces)}:v=0:a=1[o]")
 subprocess.run(['ffmpeg','-nostdin','-y','-loglevel','error','-i','voice_raw.mp3','-filter_complex',';'.join(fc),'-map','[o]','-ar','48000','-ac','1','v_fit.wav'],check=True)
 on=dict(s1=0,s2=4.883,s3=8.752,s4=11.936,s5=13.605,s6=15.9,s7=20.236,s8=23.508,s9=25.648,s10=26.765,s11=29.607,s12=32.445,s13=35.236)
