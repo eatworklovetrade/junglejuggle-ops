@@ -1006,21 +1006,6 @@
  },
  {
   "source": "jamendo",
-  "src_id": "jamendo-1497980",
-  "title": "Secret Of The Stars - Quasar Light - Experience This - 80s Vinyl LP",
-  "artist": "Lenny Wiles Lionstar GALAXY BANDSTAND",
-  "license": "CC BY 3.0",
-  "license_url": "http://creativecommons.org/licenses/by/3.0/",
-  "page": "https://www.jamendo.com/track/1497980",
-  "released": "2017-11-25",
-  "vocal": true,
-  "score": 1159.5,
-  "mood": "chill",
-  "file": "music/library/chill/lenny-wiles-lionstar-galaxy-bandstand-secret-of-th-646109.mp3",
-  "added": "2026-11-14T19:18:26+00:00"
- },
- {
-  "source": "jamendo",
   "src_id": "jamendo-1129271",
   "title": "Energy",
   "artist": "Pokki DJ",
@@ -1125,21 +1110,6 @@
   "added": "2026-11-21T19:24:58+00:00"
  },
  {
-  "source": "openverse/jamendo",
-  "src_id": "ov-4743b200-204e-41d6-bbef-4284cb74fa5c",
-  "title": "The First One Acoustic (Song 4)",
-  "artist": "The Dishwater",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "page": "https://www.jamendo.com/track/1493177",
-  "released": null,
-  "vocal": true,
-  "score": 1020,
-  "mood": "chill",
-  "file": "music/library/chill/the-dishwater-the-first-one-acoustic-song-4-e04481.mp3",
-  "added": "2026-11-21T19:24:58+00:00"
- },
- {
   "source": "jamendo",
   "src_id": "jamendo-1033372",
   "title": "Finding Our Way in the Dark",
@@ -1153,5 +1123,50 @@
   "mood": "chill",
   "file": "music/library/chill/quietly-concerned-finding-our-way-in-the-dark-075dc6.mp3",
   "added": "2026-11-28T19:30:27+00:00"
+ },
+ {
+  "source": "jamendo",
+  "src_id": "jamendo-1174821",
+  "title": "Adventure",
+  "artist": "madelyn munsell",
+  "license": "CC BY 3.0",
+  "license_url": "http://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.jamendo.com/track/1174821",
+  "released": "2014-12-17",
+  "vocal": true,
+  "score": 1327.6,
+  "mood": "chill",
+  "file": "music/library/chill/madelyn-munsell-adventure-7407fa.mp3",
+  "added": "2026-12-05T19:30:27+00:00"
+ },
+ {
+  "source": "jamendo",
+  "src_id": "jamendo-1505035",
+  "title": "ЛСП - Маленький принц (BackSpace Remix)",
+  "artist": "BackSpace",
+  "license": "CC BY 3.0",
+  "license_url": "http://creativecommons.org/licenses/by/3.0/",
+  "page": "https://www.jamendo.com/track/1505035",
+  "released": "2017-12-15",
+  "vocal": true,
+  "score": 1204.7,
+  "mood": "chill",
+  "file": "music/library/chill/backspace-backspace-remix-bb9a07.mp3",
+  "added": "2026-12-05T19:30:27+00:00"
+ },
+ {
+  "source": "jamendo",
+  "src_id": "jamendo-719754",
+  "title": "Lost Number",
+  "artist": "Sleepless",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://www.jamendo.com/track/719754",
+  "released": "2011-02-26",
+  "vocal": true,
+  "score": 1169.6,
+  "mood": "chill",
+  "file": "music/library/chill/sleepless-lost-number-9eebde.mp3",
+  "added": "2026-12-05T19:30:27+00:00"
  }
 ]

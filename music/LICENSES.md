@@ -58,8 +58,10 @@ CC BY/BY-SA 곡은 캡션에 크레딧(곡명 - 아티스트, 라이선스)을 �
 | music/library/tense/lollita-lollita-on-flawless-de559e.mp3 | Lollita On Flawless | Lollita | CC BY-SA 3.0 | https://www.jamendo.com/track/1255497 | 2026-11-09 |
 | music/library/tense/pal-zoltan-illes-a-drama-of-hope-romantic-dramatic-d1fd34.mp3 | A Drama Of Hope (Romantic, Dramatic) | Pal Zoltan Illes | CC BY-SA 3.0 | https://www.jamendo.com/track/875313 | 2026-11-08 |
 | music/library/tense/pal-zoltan-illes-tainted-vision-dramatic-1f1120.mp3 | Tainted Vision (Dramatic) | Pal Zoltan Illes | CC BY-SA 3.0 | https://www.jamendo.com/track/875314 | 2026-11-08 |
+| music/library/chill/madelyn-munsell-adventure-7407fa.mp3 | Adventure | madelyn munsell | CC BY 3.0 | https://www.jamendo.com/track/1174821 | 2026-12-05 |
+| music/library/chill/backspace-backspace-remix-bb9a07.mp3 | ЛСП - Маленький принц (BackSpace Remix) | BackSpace | CC BY 3.0 | https://www.jamendo.com/track/1505035 | 2026-12-05 |
+| music/library/chill/sleepless-lost-number-9eebde.mp3 | Lost Number | Sleepless | CC BY-SA 3.0 | https://www.jamendo.com/track/719754 | 2026-12-05 |
 | music/library/chill/quietly-concerned-finding-our-way-in-the-dark-075dc6.mp3 | Finding Our Way in the Dark | Quietly Concerned | CC BY-SA 3.0 | https://www.jamendo.com/track/1033372 | 2026-11-28 |
-| music/library/chill/the-dishwater-the-first-one-acoustic-song-4-e04481.mp3 | The First One Acoustic (Song 4) | The Dishwater | CC BY-SA 3.0 | https://www.jamendo.com/track/1493177 | 2026-11-21 |
 | music/library/chill/madelyn-munsell-street-signs-and-white-lies-1d0033.mp3 | Street Signs and White Lies | madelyn munsell | CC BY 3.0 | https://www.jamendo.com/track/1174820 | 2026-11-14 |
 | music/library/chill/law-les-files-d-attente-cd889d.mp3 | Les files d'attente | Law' | CC BY-SA 3.0 | https://www.jamendo.com/track/964535 | 2026-11-14 |
 | music/library/chill/zero-project-blind-girl-feat-dia-yiannopoulou-87e16e.mp3 | Blind girl (feat. Dia Yiannopoulou) | zero-project | CC BY 3.0 | https://www.jamendo.com/track/1870772 | 2026-11-14 |
@@ -67,7 +69,6 @@ CC BY/BY-SA 곡은 캡션에 크레딧(곡명 - 아티스트, 라이선스)을 �
 | music/library/chill/josh-woodward-the-parade-6a8ee0.mp3 | The Parade | Josh Woodward | CC BY 3.0 | https://www.jamendo.com/track/162027 | 2026-11-14 |
 | music/library/chill/bayard-russell-i-know-cc46e3.mp3 | I Know | Bayard Russell | CC BY-SA 3.0 | https://www.jamendo.com/track/1033252 | 2026-11-14 |
 | music/library/chill/sevennotes-lights-lounge-piano-ab3c2c.mp3 | Lights Lounge Piano | Sevennotes | CC BY 3.0 | https://www.jamendo.com/track/2011896 | 2026-11-14 |
-| music/library/chill/lenny-wiles-lionstar-galaxy-bandstand-secret-of-th-646109.mp3 | Secret Of The Stars - Quasar Light - Experience This - 80s Vinyl LP | Lenny Wiles Lionstar GALAXY BANDSTAND | CC BY 3.0 | https://www.jamendo.com/track/1497980 | 2026-11-14 |
 | music/library/chill/pokki-dj-energy-d3f628.mp3 | Energy | Pokki DJ | CC BY 3.0 | https://www.jamendo.com/track/1129271 | 2026-11-14 |
 | music/library/chill/tryad-struttin-196415.mp3 | Struttin' | Tryad | CC BY-SA 2.5 | https://www.jamendo.com/track/26736 | 2026-11-09 |
 | music/library/chill/lollita-lollita-don-t-let-me-go-feat-youngbirdy-eb8415.mp3 | Lollita Don't Let Me Go feat. Youngbirdy | Lollita | CC BY-SA 2.0 | https://www.jamendo.com/track/1103000 | 2026-11-09 |
