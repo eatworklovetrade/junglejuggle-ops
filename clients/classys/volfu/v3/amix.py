@@ -1,6 +1,6 @@
 import subprocess
 D=24.4
-V=[(0.43,2.57,0.9),(2.82,4.61,3.1),(9.95,12.7,6.6),(19.45,22.3,14.7),(28.9,33.25,20.0)]
+V=[(0.43,2.57,0.9),(2.82,4.61,3.1),(9.95,12.7,6.6),(19.15,23.72,14.6),(28.9,33.25,20.0)]
 fc=[]
 for k,(a,b,t) in enumerate(V):
     fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.03,afade=t=out:st={b-a-0.08}:d=0.08,adelay={int(t*1000)}|{int(t*1000)}[v{k}]")
