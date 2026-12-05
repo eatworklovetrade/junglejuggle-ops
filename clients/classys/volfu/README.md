@@ -22,3 +22,4 @@
 - v7 (27.9s): Thermage FLX device opening cut (0–1.2s, from original c1); post-credit sneak tag — chubby Volfu pops in, winks, thumbs-up with green I-Tip, 'Volnewmer Lez girit~~' (c6b, 756x1344 native, no upscale)
 - v8 (27.9s): Thermage opening reverted to v6 (c1c full 5s, device cut removed); sneak tag replaced with chubby Volfu (c6d, identity=chubby Thermage frame), mouth closed, wink, I-Tip on thumb
 - v9 (27.9s): all characters chubby — XERF/Volnewmer/hug clips recast via Ludyte Stunt (c2h, c3h, c4h) keeping original motion/composition
+- v10 (28.9s): removed abrupt zoom-out at 16–17s (c3h first 3.1s slowed to 5s → c3s); I-Tip promo card 4s→5s, later scenes shifted +1s
