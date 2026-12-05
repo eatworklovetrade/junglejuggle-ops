@@ -5,8 +5,9 @@
   "notion": "https://app.notion.com/p/42c98083042481c1b229d39dd0b46416",
   "notion_public": "https://observant-kiwi-cfe.notion.site/42c98083042481c1b229d39dd0b46416",
   "dm_text": "요청하신 '국장 클로드 스킬 3가지' 자료예요 🎁 아래 버튼을 누르면 설치 두 줄이랑 바로 써먹는 질문 예시가 열려요!",
-  "zorcha": "pending",
+  "zorcha": "live",
   "hook_test": "none (5s-switch 3편 완료 — 주간 회고 대기)",
   "automation_name": "12.05 국장 클로드 스킬 3가지 · 국장 → 노션",
-  "publish_at": "2026-12-05T18:00:00+09:00"
+  "publish_at": "2026-12-05T18:00:00+09:00",
+  "zorcha_auto": "12.05 국장 클로드 스킬 3가지 · 국장 → 노션"
 }
