@@ -20,3 +20,4 @@
 - v5 (2026-12-06 00:0x): 14.6~19.2초 'Ahhh~ so comfy, ahhh~' 전체 구절로 바꿔 16~18초 목소리 빈 곳 채움
 - v6 (2026-12-06 00:1x): 경쟁사 이름표 Thermage FLX/XERF → 'Usual MRFs...', 엔딩 로고 카드 삭제
 - v7 (27.9s): Thermage FLX device opening cut (0–1.2s, from original c1); post-credit sneak tag — chubby Volfu pops in, winks, thumbs-up with green I-Tip, 'Volnewmer Lez girit~~' (c6b, 756x1344 native, no upscale)
+- v8 (27.9s): Thermage opening reverted to v6 (c1c full 5s, device cut removed); sneak tag replaced with chubby Volfu (c6d, identity=chubby Thermage frame), mouth closed, wink, I-Tip on thumb
