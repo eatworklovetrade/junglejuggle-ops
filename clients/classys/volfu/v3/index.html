@@ -33,14 +33,14 @@ html:not(.tr) body{background:#556}
 <body>
 <!-- 1 Thermage -->
 <div class="L" id="s1">
- <div class="chip"><div class="brand">Thermage FLX</div><div class="sub gas">❄ COLD GAS SPRAY</div></div>
+ <div class="chip"><div class="brand">Usual MRFs...</div><div class="sub gas">❄ COLD GAS SPRAY</div></div>
  <div class="bub" id="b1a" style="left:80px;top:600px;font-size:150px;transform:rotate(-8deg)">AAAAH!!</div>
  <div class="bub" id="b1b" style="left:300px;top:1180px;font-size:110px;transform:rotate(6deg)">FROZEN 🥶</div>
  <div class="hook" id="hk">Eye-area RF…<br><span>gas cooling?</span> 😱</div>
 </div>
 <!-- 2 XERF -->
 <div class="L" id="s2">
- <div class="chip"><div class="brand">XERF</div><div class="sub gas">❄ COLD GAS SPRAY</div></div>
+ <div class="chip"><div class="brand">Usual MRFs...</div><div class="sub gas">❄ COLD GAS SPRAY</div></div>
  <div class="bub" id="b2a" style="left:120px;top:620px;font-size:96px;transform:rotate(-6deg)">*sniff*… 🤧</div>
  <div class="bub" id="b2b" style="left:60px;top:1200px;font-size:140px;transform:rotate(-5deg)">COUGH!</div>
  <div class="bub" id="b2c" style="left:330px;top:1400px;font-size:140px;transform:rotate(7deg)">COUGH!!</div>
@@ -65,8 +65,7 @@ html:not(.tr) body{background:#556}
 <div class="L" id="s5">
  <div class="end1" id="e1">I love<br><span class="b">Volnewmer.</span></div>
  <div class="end1" id="e2" style="top:420px;font-size:84px">So safe and cool~ ❄💙</div>
- <div class="logo" id="lo"><span class="lcard"><img src="logo_volnewmer_c.png" style="height:78px"><i></i><img src="logo_classys_c.png" style="height:64px"></span></div>
-</div>
+ </div>
 <script>
 const SC=[['s1',0,5],['s2',5,10],['mid',10,14],['s4',14,19],['s5',19,24.4]];
 const $=s=>document.querySelector(s);
@@ -89,7 +88,7 @@ const R={
   pop($('#mid .tag'),t,0.6,'translateX(-50%)');pop($('#mid .no'),t,1.1,'');$('#mid .yes').style.opacity=seg(t,1.6,1.9);},
  s4(t){const c=$('#s4 .chip');c.style.transform=`translateX(-50%) scale(${bo(seg(t,0,0.3))})`;
   pop($('#b4a'),t,0.8,'rotate(-6deg)');const z=$('#b4b');z.style.opacity=t<2.6?0:1;z.style.transform=`rotate(5deg) translateY(${-(t-2.6)*20}px) scale(${bo(seg(t,2.6,2.9))})`;},
- s5(t){pop($('#e1'),t,1.0,'');pop($('#e2'),t,2.4,'');$('#lo').style.opacity=seg(t,2.4,2.8);}
+ s5(t){pop($('#e1'),t,1.0,'');pop($('#e2'),t,2.4,'');}
 };
 function lerp(a,b,k){return a+(b-a)*k}
 function seek(T){for(const[id,a,b]of SC){const el=document.getElementById(id);const on=T>=a&&T<b;el.style.opacity=on?1:0;if(on)R[id](T-a);}
