@@ -1,7 +1,7 @@
 import subprocess, sys
 D = 24.4
 # (file, start-in-clip, duration, timeline start)
-CL = [('clips/c1c.mp4', 0, 5.0, 0.0), ('clips/c2c.mp4', 0, 5.0, 5.0), ('clips/c3c.mp4', 0, 5.0, 14.0), ('clips/c4.mp4', 0, 5.0, 19.0)]
+CL = [('clips/c1c.mp4', 0, 5.0, 0.0), ('clips/c2c.mp4', 0, 5.0, 5.0), ('clips/c3d.mp4', 0, 5.0, 14.0), ('clips/c4.mp4', 0, 5.0, 19.0)]
 ins = ['-f', 'lavfi', '-i', f'color=c=white:s=1080x1920:r=30:d={D},format=rgb24']
 fc = []; last = '[0:v]'
 for k, (f, ss, dur, t0) in enumerate(CL):
