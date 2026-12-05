@@ -1,0 +1,5 @@
+# Volfu × Volnewmer 비교 릴스 (2026-12-05)
+- 22.6초 9:16, 대사 없음(글자 말풍선 + 효과음), 배경음악 없음(인스타 앱에서 추가)
+- 장면: Thermage FLX(연두 팁, 눈가, 가스 분사→얼어붙음) → XERF(노란 팁, 인중, 가스 흡입→기침) → 볼뉴머 I-Tip 소개(실제 제품 사진) → 볼뉴머(초록 I-Tip, 수냉식, 꿀잠) → 엔딩 "I love Volnewmer. So safe and cool~"
+- 러다이트 세션 910fff1e-9940-4203-8309-2849dbbc4d8f (https://ludyte.com/tasks/6245fa5b-47bd-5a19-9d58-3d17732d892f), 첫 프레임 reference_edit(볼푸 source + 장비 reference), 클립 1080p
+- 사용자 결정: 경쟁사 이름 그대로 표기, 규제 검토는 사용자 책임
