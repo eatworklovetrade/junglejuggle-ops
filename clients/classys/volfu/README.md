@@ -10,3 +10,9 @@
 - 음악: 러다이트 Music Studio 'Frozen Panic'(0~10초) → 'Cool and Cozy'(10초~), 목소리 구간 덕킹
 - 곰돌이 목소리: Music Studio 'Volfu Voice' 보컬 스템에서 잘라 씀 (Aaaah/Brrr so cold, Cough, Ahhh so comfy, I love Volnewmer! So safe and cool~)
 - 로고: CLASSYS·VOLNEWMER 실제 로고(엔딩 카드, 소개 카드)
+
+## v3 (2026-12-05 23:4x)
+- 써마지: 통통한 볼푸로 첫 프레임 수정 (clips/c1c.mp4)
+- XERF: 사용자가 고른 프레임(asset 5b16f720) + 처음 영상 움직임 (clips/c2c.mp4)
+- 볼뉴머: 처음 팁 모양 + 얇은 펜형 핸드피스(케이블), 눈·코·입 주변만 (clips/c3c.mp4)
+- I-Tip 소개 카드 2.2초 → 4초, 전체 24.4초
