@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+:root{--paper:#FFFFFF;--ink:#111111;--vl:#EBEBEB;--c:#FF4B3E}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper);font-family:Pretendard,'Noto Sans CJK KR',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+html.tr,html.tr body{background:transparent}
+#bg{position:absolute;inset:0;background-color:var(--paper);background-image:radial-gradient(rgba(17,17,17,.13) 2.2px,transparent 2.6px);background-size:44px 44px}
+.doo{position:absolute;width:90px;height:90px}
+/* 로고: brand/coogle/logo_snippet.html 그대로(Inter Display 800, ring + 꽉 찬 원) */
+#logo{position:absolute;left:0;right:0;top:112px;display:flex;justify-content:center;--ink:#111}
+.coogle{display:inline-flex;align-items:center;font:800 50px 'Inter Display';letter-spacing:-.044em;color:var(--ink,#111)}
+.coogle .ring{display:inline-block;width:.652em;height:.652em;border:.13em solid currentColor;border-radius:50%;box-sizing:border-box;margin:0 .018em;position:relative;top:.096em}
+.coogle .ring.f{background:currentColor}
+.S{position:absolute;inset:0;display:none}
+.kick{position:absolute;left:0;right:0;top:238px;text-align:center;font-size:46px;font-weight:800;color:#555;letter-spacing:-.03em}
+.title{isolation:isolate;position:absolute;left:40px;right:40px;top:310px;text-align:center;font-size:96px;font-weight:900;letter-spacing:-.055em;line-height:1.06}
+v{color:#fff;position:relative;display:inline-block;padding:0 .14em .04em}
+v::after{content:'';position:absolute;left:0;right:0;top:.02em;bottom:-.08em;background:var(--ink);z-index:-1;border-radius:.16em;transform:rotate(-1.2deg)}
+.card{position:absolute;background:#fff;border:6px solid var(--ink);border-radius:30px;box-shadow:12px 12px 0 var(--ink)}
+.win{position:absolute;left:90px;top:590px;width:900px;background:#fff;border:6px solid var(--ink);border-radius:30px;box-shadow:14px 14px 0 var(--ink);overflow:hidden}
+.win .bar{height:58px;border-bottom:6px solid var(--ink);display:flex;align-items:center;gap:12px;padding:0 20px;background:var(--vl)}
+.win .bar i{width:22px;height:22px;border-radius:50%;border:4px solid var(--ink);background:#fff}
+.win .bar i:last-of-type{background:var(--ink)}
+.win .bar span{margin-left:14px;font-size:24px;font-weight:800;color:#3a3a3a;background:#fff;border:3px solid var(--ink);border-radius:999px;padding:0 20px;line-height:34px}
+.vw{position:relative;overflow:hidden;background:#fff}
+.vw>.in{position:absolute;left:0;top:0;transform-origin:0 0}
+.chip{position:absolute;white-space:nowrap;font-size:40px;font-weight:900;letter-spacing:-.03em;padding:14px 30px 16px;border-radius:999px;background:#fff;border:5px solid var(--ink);box-shadow:7px 7px 0 var(--ink)}
+.chip.k{background:var(--ink);color:#fff}
+.lab{position:absolute;white-space:nowrap;font-size:40px;font-weight:900;letter-spacing:-.04em;padding:10px 26px 14px;border-radius:14px;background:var(--ink);color:#fff;box-shadow:6px 6px 0 #fff,6px 6px 0 2px var(--ink)}
+.stamp{position:absolute;font-size:44px;font-weight:900;padding:4px 20px 8px;border:8px solid var(--c);color:var(--c);border-radius:16px;background:rgba(255,255,255,.92);letter-spacing:-.04em}
+.pen{position:absolute;border:8px solid var(--c);border-radius:50%}
+#cap{position:absolute;left:0;right:0;top:1395px;display:flex;justify-content:center}
+#capIn{max-width:980px;text-align:center;word-break:keep-all;text-wrap:balance;font-size:58px;font-weight:900;letter-spacing:-.04em;line-height:1.2;background:#fff;border:5px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--ink);padding:16px 34px 20px}
+#capIn b{white-space:nowrap;color:#fff;background:var(--ink);border-radius:10px;padding:0 10px 2px;margin:0 2px}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+svg{overflow:visible}
+/* 러다이트 클립 카드 구멍(.cc). 실제 렌더에서는 투명 + #bg clip-path 구멍, 보드에서는 .ph 자리표시자 */
+.cc{position:absolute;border:6px solid var(--ink);border-radius:30px;box-shadow:14px 14px 0 var(--ink);overflow:hidden;background:#fff}
+.cc .ph{display:none;position:absolute;inset:0;background-image:radial-gradient(rgba(17,17,17,.13) 2.2px,transparent 2.6px);background-size:44px 44px;padding:6% 8% 0}
+html.still .cc .ph{display:block}
+.cc .tag{position:absolute;left:14px;bottom:12px;font-size:26px;font-weight:800;color:#666;background:#EBEBEB;border-radius:999px;padding:2px 16px 4px}
+.xx{position:absolute;pointer-events:none}
+.pd{height:62px;border-radius:999px;border:5px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900;background:#fff;padding:0 22px;white-space:nowrap;box-shadow:5px 5px 0 var(--ink)}
+.pd.on{background:var(--ink);color:#fff}
+#prog{position:absolute;left:50px;top:238px;display:none;gap:14px}
+.mood{position:absolute;top:620px;width:290px;height:430px;border:6px solid var(--ink);border-radius:26px;background:#fff;box-shadow:9px 9px 0 var(--ink);text-align:center;overflow:hidden}
+.mood .pv{height:290px;border-bottom:6px solid var(--ink);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.mood .nm{font-size:38px;font-weight:900;letter-spacing:-.05em;margin-top:30px}
+.sm{position:absolute;width:420px;height:440px;border:6px solid var(--ink);border-radius:30px;box-shadow:12px 12px 0 var(--ink);overflow:hidden;background:#fff;text-align:center}
+.sw{width:120px;height:64px;border-radius:999px;border:6px solid var(--ink);position:relative;background:#fff;flex:none}
+.sw i{position:absolute;top:5px;left:6px;width:42px;height:42px;border-radius:50%;background:var(--ink)}
+.tg{position:absolute;font-size:30px;font-weight:900;color:#666;white-space:nowrap}
+.ph2{position:absolute;border:6px solid var(--ink);border-radius:26px;background:#fff;box-shadow:10px 10px 0 var(--ink);overflow:hidden}
+.ph2 .lbl{position:absolute;left:0;right:0;bottom:0;height:62px;border-top:5px solid var(--ink);background:#fff;font-size:30px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.ph2 .lbl.k{background:var(--ink);color:#fff}
+.chat{position:absolute;left:70px;width:940px;background:#fff;border:6px solid var(--ink);border-radius:30px;box-shadow:14px 14px 0 var(--ink);overflow:hidden}
+.bub{margin:22px 26px 0 auto;max-width:760px;background:#EBEBEB;border-radius:28px;padding:20px 28px;font-size:36px;font-weight:700;line-height:1.38}
+.bub em{font-style:normal;background:var(--ink);color:#fff;border-radius:8px;padding:0 8px}
+.inp{margin:22px 24px 24px;border:5px solid var(--ink);border-radius:999px;height:84px;display:flex;align-items:center;padding:0 16px 0 30px;font-size:32px;color:#777;font-weight:700}
+.inp .go{margin-left:auto;width:58px;height:58px;border-radius:50%;background:var(--ink)}
+.chk{display:flex;align-items:center;gap:22px;font-size:54px;font-weight:900;letter-spacing:-.04em;height:104px;border-bottom:4px solid #EBEBEB;padding:0 34px}
+.chk .bx{width:62px;height:62px;border:6px solid var(--ink);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:44px;background:#fff}
+.chk .bx.on{background:var(--ink);color:#fff}
+.fc{overflow:hidden}.fc svg{overflow:hidden}
+#prog{justify-content:center;left:0!important;right:0}
+
+.em{filter:grayscale(1) contrast(1.3)}
+.big{position:absolute;left:0;right:0;text-align:center;font-weight:900;letter-spacing:-.06em}
+</style></head><body>
+<div id="bg"></div><div id="doos"></div>
+<div id="logo"><span class="coogle">C<span class="ring"></span><span class="ring f"></span>gle</span></div>
+<style>
+.term{position:absolute;left:60px;width:960px;background:#111;border:6px solid var(--ink);border-radius:30px;box-shadow:14px 14px 0 #555;overflow:hidden;color:#fff}
+.term .tb{height:56px;background:#EBEBEB;border-bottom:6px solid var(--ink);display:flex;align-items:center;gap:12px;padding:0 20px;color:#111;font:900 26px Inter,sans-serif}
+.term .tb i{width:22px;height:22px;border-radius:50%;border:4px solid #111;background:#fff}
+.term .ln{font:700 31px 'DejaVu Sans Mono',monospace;padding:18px 30px 0;white-space:nowrap;letter-spacing:-.02em}
+.row{display:flex;align-items:center;gap:20px;height:92px;border-bottom:4px solid #EBEBEB;padding:0 30px;font-size:38px;font-weight:900}
+.row .bar{height:22px;border-radius:11px;background:#EBEBEB;flex:1}
+.tile{position:absolute;width:300px;height:200px;border:6px solid var(--ink);border-radius:24px;background:#fff;box-shadow:8px 8px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:44px;font-weight:900;letter-spacing:-.04em}
+.tile b{width:60px;height:60px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;margin-bottom:12px}
+</style>
+
+<style>
+.ai{position:absolute;width:290px;height:250px;border:6px solid var(--ink);border-radius:26px;background:#fff;box-shadow:9px 9px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-size:50px;font-weight:900;letter-spacing:-.05em}
+.ai i{font-style:normal;font-size:28px;font-weight:800;color:#777}
+.ai.k{background:#111;color:#fff}.ai.k i{color:#bbb}
+.fld{margin:22px 40px 0;height:92px;border:5px solid var(--ink);border-radius:18px;display:flex;align-items:center;padding:0 28px;font-size:36px;font-weight:800;color:#777}
+.btn{margin:26px 40px 34px;height:100px;border-radius:18px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:900}
+.nav{display:flex;gap:0;border-bottom:5px solid var(--ink)}
+.nav span{flex:1;text-align:center;font-size:44px;font-weight:900;padding:26px 0}
+.dd{margin:0 0 0 auto;width:470px;border:5px solid var(--ink);border-top:0;border-radius:0 0 20px 20px}
+.dd div{font-size:38px;font-weight:900;padding:22px 30px;border-bottom:4px solid #EBEBEB}
+</style>
+
+<!-- 1 훅: 0초부터 큰 제목 + 0원 + 놀란 캐릭터 -->
+<div class="S" id="s1">
+ <div class="title" style="top:250px;font-size:94px">챗GPT·클로드·제미나이<br>EBS에서 <v>0원</v></div>
+ <div class="cc" id="c1" style="left:70px;top:620px;width:560px;height:560px"><div class="ph" data-ph="A"></div><div class="tag">러다이트 클립 A</div></div>
+ <div class="chip k" style="left:640px;top:650px;font-size:120px;transform:rotate(4deg)">0원</div>
+ <div class="chip" data-a="0.45" style="left:680px;top:880px;font-size:48px;transform:rotate(-3deg)">5개 다 무료</div>
+ <div class="stamp" data-a="0.8" style="left:670px;top:1050px;font-size:50px;transform:rotate(-8deg)">카드 등록 X</div>
+</div>
+
+<!-- 2 EBS AI이솦 -->
+<div class="S" id="s2">
+ <div class="kick" data-a="0">EBS가 연 사이트</div><div class="title" data-a="0.05"><v>AI이솦</v></div>
+ <div class="win" id="w2" style="top:560px;left:70px;width:940px"><div class="bar"><i></i><i></i><i></i><span>ebsai.co.kr · 예시 화면</span></div>
+  <div style="padding:30px 40px 34px">
+   <div style="font-size:70px;font-weight:900;letter-spacing:-.05em">AI이솦</div>
+   <div style="font-size:36px;font-weight:800;color:#555;margin-top:6px">전 국민 무료 AI 학습 플랫폼</div>
+   <div style="display:flex;gap:16px;margin-top:24px"><span class="chip" style="position:relative;font-size:34px;padding:8px 26px">학습</span><span class="chip k" style="position:relative;font-size:34px;padding:8px 26px">실습</span><span class="chip" style="position:relative;font-size:34px;padding:8px 26px">진단</span></div>
+  </div></div>
+ <div class="cc" id="c2" data-a="0.35" style="left:560px;top:960px;width:420px;height:400px"><div class="ph" data-ph="B"></div><div class="tag">러다이트 클립 B</div></div>
+</div>
+
+<!-- 3 AI 5개 (전체 화면 큰 숫자) -->
+<div class="S" id="s3">
+ <div class="kick" data-a="0">한 화면에서 골라 쓰는 AI</div>
+ <div class="big" id="five" style="top:380px;font-size:420px">5<span style="font-size:220px">개</span></div>
+ <div class="chip k" data-a="0.6" style="left:50%;top:990px;font-size:56px;transform:translateX(-50%) rotate(-2deg)">골라 쓰기</div>
+</div>
+
+<!-- 4 해외 3 + 국산 2 -->
+<div class="S" id="s4">
+ <div class="title" data-a="0.05" style="top:300px">해외 3 + <v>국산 2</v></div>
+ <div class="ai" data-a="0.15" style="left:50px;top:540px">챗GPT<i>OpenAI</i></div>
+ <div class="ai" data-a="0.35" style="left:395px;top:540px">제미나이<i>구글</i></div>
+ <div class="ai" data-a="0.55" style="left:740px;top:540px">클로드<i>앤트로픽</i></div>
+ <div class="ai k" data-a="1.4" style="left:220px;top:880px">엑사원<i>LG</i></div>
+ <div class="ai k" data-a="1.6" style="left:570px;top:880px">솔라<i>업스테이지</i></div>
+</div>
+
+<!-- 5 카드 등록 없이 누구나 -->
+<div class="S" id="s5">
+ <div class="title" data-a="0.05" style="top:330px"><v>누구나</v> 무료</div>
+ <div class="card" style="left:90px;top:620px;width:420px;height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:52px;font-weight:900;color:#999">카드 등록<div style="font-size:200px;color:#111;line-height:1">✕</div></div>
+ <div class="card" style="left:570px;top:620px;width:420px;height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:52px;font-weight:900;background:#111;color:#fff">구독 없이<div style="font-size:170px;line-height:1.1">0원</div></div>
+</div>
+
+<!-- 6 ① 로그인 -->
+<div class="S" id="s6">
+ <div class="title" data-a="0.05" style="top:330px"><v>EBS 아이디</v>로</div>
+ <div class="win" id="w6" style="top:560px"><div class="bar"><i></i><i></i><i></i><span>로그인 · 예시 화면</span></div>
+  <div class="fld" id="f6a"></div><div class="fld">● ● ● ● ● ●</div><div class="btn" id="b6">로그인</div></div>
+ <div class="chip" data-a="1.0" style="left:600px;top:1180px;font-size:38px;transform:rotate(3deg)">없으면 회원가입</div>
+</div>
+
+<!-- 7 ② 실습 → AI 실습 -->
+<div class="S" id="s7">
+ <div class="title" data-a="0.05" style="top:330px">'실습' → <v>AI 실습</v></div>
+ <div class="win" id="w7" style="top:560px"><div class="bar"><i></i><i></i><i></i><span>ebsai.co.kr · 예시 화면</span></div>
+  <div class="nav"><span style="color:#999">학습</span><span style="background:#111;color:#fff">실습</span><span style="color:#999">진단</span></div>
+  <div style="padding:0 30px 30px"><div class="dd" id="dd7" style="margin:0 auto"><div style="background:#111;color:#fff">AI 실습 시작하기</div></div></div></div>
+ <div class="pen" data-a="0.9" style="left:240px;top:712px;width:600px;height:130px;transform:rotate(-3deg)"></div>
+</div>
+
+<!-- 8 ③ 본인 인증 + 클립 C -->
+<div class="S" id="s8">
+ <div class="title" data-a="0.05" style="top:330px">처음 <v>한 번만</v> 인증</div>
+ <div class="card" data-a="0.15" style="left:110px;top:580px;width:380px;height:620px;border-radius:50px;padding:60px 30px;text-align:center">
+  <div style="font-size:42px;font-weight:900">휴대폰 본인 인증</div>
+  <div style="margin:40px auto 0;width:200px;height:200px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:120px">✓</div>
+  <div style="font-size:30px;font-weight:800;color:#777;margin-top:40px">만 14세 미만은<br>보호자 인증</div></div>
+ <div class="cc" id="c8" data-a="0.4" style="left:540px;top:640px;width:460px;height:460px"><div class="ph" data-ph="C"></div><div class="tag">러다이트 클립 C</div></div>
+</div>
+
+<!-- 9 그림·PDF -->
+<div class="S" id="s9">
+ <div class="title" data-a="0.05" style="top:330px">그림도 <v>PDF</v>도</div>
+ <div class="chat" id="w9" style="top:560px"><div style="display:flex;align-items:center;gap:14px;padding:18px 26px;border-bottom:5px solid #111;font-size:34px;font-weight:900;background:#EBEBEB">AI 고르기<span class="chip k" style="position:relative;font-size:30px;padding:4px 22px">제미나이 ▾</span></div>
+  <div class="bub" id="q9">고양이 그림 그려 줘</div>
+  <div id="img9" style="margin:22px 26px 0;width:300px;height:220px;border:5px solid #111;border-radius:22px;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 120 100" width="150" height="125"><path d="M20 90 Q20 40 60 40 Q100 40 100 90Z M30 50 L36 20 L52 42 M90 50 L84 20 L68 42" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/><circle cx="48" cy="66" r="5"/><circle cx="72" cy="66" r="5"/></svg></div>
+  <div class="inp"><span class="chip" style="position:relative;font-size:28px;padding:2px 18px;margin-right:16px">📎 PDF</span>파일 올려서 질문<span class="go"></span></div></div>
+</div>
+
+<!-- 10 하루 한도 -->
+<div class="S" id="s10">
+ <div class="kick" data-a="0">아, 이건 알아 두세요</div><div class="title" data-a="0.05">하루 <v>사용량</v> 있어요</div>
+ <div class="card" style="left:90px;top:620px;width:900px;padding:34px 40px">
+  <div style="display:flex;font-size:44px;font-weight:900">오늘 사용량<span id="p10" style="margin-left:auto">0%</span></div>
+  <div style="margin-top:24px;height:70px;border:5px solid #111;border-radius:999px;overflow:hidden"><div id="m10" style="height:100%;background:#111;width:0"></div></div>
+  <div style="font-size:32px;font-weight:800;color:#777;margin-top:20px">AI 5개 + 강좌 질문 합산 · 예시 화면</div></div>
+ <div class="chip k" data-a="1.6" style="left:50%;top:1030px;font-size:48px;transform:translateX(-50%) rotate(-2deg)">다 쓰면 내일 다시 열려요</div>
+</div>
+
+<!-- 10b 저장 클로징 + 클립 D -->
+<div class="S" id="sv">
+ <div class="kick" data-a="0">저장해 두고</div><div class="title" data-a="0.05"><v>나중에</v> 써 보세요</div>
+ <div class="card" data-a="0.15" style="left:110px;top:640px;width:340px;height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;font-size:48px;font-weight:900"><svg viewBox="0 0 100 120" width="150" height="180"><path d="M15 8 H85 V112 L50 84 L15 112Z" fill="#111" stroke="#111" stroke-width="8" stroke-linejoin="round"/></svg>저장</div>
+ <div class="cc" id="c13" data-a="0.3" style="left:500px;top:620px;width:480px;height:480px"><div class="ph" data-ph="D"></div><div class="tag">러다이트 클립 D</div></div>
+</div>
+
+<!-- 11 CTA 팔로우·댓글 -->
+<div class="S" id="s11">
+ <div class="kick" data-a="0">팔로우하고 댓글에</div><div class="title" data-a="0.05"><v>'공짜'</v> 남기면</div>
+ <div class="chip" id="fol" style="left:50%;top:640px;font-size:52px;padding:18px 70px;transform:translateX(-50%)">팔로우</div>
+ <div class="card" id="cbox" style="left:90px;top:840px;width:900px;height:150px;display:flex;align-items:center;padding:0 34px;font-size:56px;font-weight:900"><span style="width:84px;height:84px;border-radius:50%;background:#EBEBEB;border:5px solid #111;margin-right:24px;flex:none"></span><span id="typed"></span><span style="display:inline-block;width:5px;height:58px;background:#111;margin-left:6px"></span><span style="margin-left:auto;font-size:36px">게시</span></div>
+</div>
+
+<!-- 12 DM 도착 + 클립 D -->
+<div class="S" id="s12">
+ <div class="kick" data-a="0">DM으로 바로</div><div class="title" data-a="0.05"><v>도착!</v></div>
+ <div class="card" id="dm" style="left:110px;top:580px;width:860px;padding:28px 32px;background:#EBEBEB">
+  <div style="display:flex;align-items:center;gap:16px;font-size:32px;font-weight:900"><span style="width:62px;height:62px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px">C</span>coogle.ai<span style="margin-left:auto;font-size:26px;color:#666">방금</span></div>
+  <div style="margin-top:16px;background:#fff;border:5px solid #111;border-radius:22px;padding:16px 24px;font-size:38px;font-weight:900;line-height:1.35">AI이솦 바로가기랑 쓰는 법이 도착했어요</div></div>
+</div>
+
+<div id="prog"><span class="pd">① 로그인</span><span class="pd">② AI 실습</span><span class="pd">③ 인증</span></div>
+<div id="cap"><div id="capIn"></div></div>
+<div id="flash"></div>
+<script src="faces.js"></script>
+<script src="main.js"></script>
+</body></html>
