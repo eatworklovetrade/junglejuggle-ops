@@ -24,3 +24,4 @@
 - v9 (27.9s): all characters chubby — XERF/Volnewmer/hug clips recast via Ludyte Stunt (c2h, c3h, c4h) keeping original motion/composition
 - v10 (28.9s): removed abrupt zoom-out at 16–17s (c3h first 3.1s slowed to 5s → c3s); I-Tip promo card 4s→5s, later scenes shifted +1s
 - v10b: fixed white gap at 18–20s (c3s was cut to 3.1s; now full 5s slow-mo)
+- v11: music fades out at 25.0s; sneak tag plays with sound effects only (louder sfx)
