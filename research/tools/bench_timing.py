@@ -73,4 +73,4 @@ json.dump(out, open("research/out/bench_timing.json", "w"), ensure_ascii=False, 
 print(json.dumps({u: {k: v for k, v in a.items() if k != "rows"} for u, a in out["accounts"].items()}, ensure_ascii=False, indent=1))
 print(json.dumps(out["pooled"], ensure_ascii=False, indent=1))
 
-# run: 2026-11-30 weekly review W49
+# run: 2026-12-07 weekly review W50
