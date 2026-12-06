@@ -1,0 +1,73 @@
+const $ = (s) => document.querySelector(s);
+const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const seg = (t, a, b) => cl((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+const eo = (k) => 1 - Math.pow(1 - k, 3);
+const bo = (k, s = 1.9) => { k = cl(k); const c3 = s + 1; return 1 + c3 * Math.pow(k - 1, 3) + s * Math.pow(k - 1, 2); };
+const css = (e, o) => { for (const k in o) e.style[k] = o[k]; };
+const wob = (t, f = 1.3, a = 1.5) => Math.sin(t * f * 6.283) * a;
+const pop = (e, t, a, base = '', d = 0.38) => { const k = bo(seg(t, a, a + d)); css(e, { opacity: t >= a ? 1 : 0, transform: `${base} scale(${k})` }); };
+
+// 대본 v1.1 · 녹음(ElevenLabs) 쉼 줄이고 1.07배 → 실측 시작점
+const CAPS = [
+ [0, "공유기 껐다 켜도, 와이파이는 <b>또 느려져요</b>."],
+ [2.9, "클로드 코드한테 <b>'와이파이 왜 느려?'</b> 하고 물으면요,"],
+ [5.9, "내 컴퓨터에서 <b>검사를 직접</b> 돌려요."],
+ [8.0, "핵심은 <b>세 개</b>예요."],
+ [9.32, "첫 번째는 <b>핑</b>이에요. 공유기까지랑 인터넷까지 따로 재고요,"],
+ [13.18, "<b>집 안 문제</b>인지 회선 쪽 문제인지 갈라 줘요."],
+ [16.02, "두 번째는 <b>신호 세기</b>예요. 노트북이 받는 신호를 숫자로 보여 줘요."],
+ [19.82, "세 번째는 <b>채널</b>이에요. 옆집 와이파이랑 겹치는지 봐요."],
+ [23.19, "그러고 나서 뭐부터 고칠지 <b>순서대로</b> 알려 줘요."],
+ [26.09, "아, 채팅창 말고 <b>클로드 코드</b>에서 돼요. 유료 요금제예요."],
+ [29.52, "팔로우하고 댓글에 <b>'진단'</b>"],
+ [31.81, "남기면 <b>프롬프트</b> 보내 드려요."],
+];
+const SC = [['s1', 0], ['s3', 2.9], ['s4', 8.0], ['s5', 9.32], ['s6', 13.18], ['s7', 16.02], ['s8', 19.82], ['s9', 23.19], ['s10', 26.09], ['s11', 29.52], ['s12', 31.81]];
+const DUR = 33.7;
+const TR = location.href.includes('tr');
+if (TR) document.documentElement.classList.add('tr');
+if (location.href.includes('still')) document.documentElement.classList.add('still');
+const CLIPSC = { s1: '#c1', s3: '#c3', s9: '#c9', s12: '#c12' };
+function holeOf(sel) { const r = $(sel).getBoundingClientRect(); const x = Math.round(r.left), y = Math.round(r.top), w = Math.round(r.width), h = Math.round(r.height); return `path(evenodd, 'M0 0H1080V1920H0Z M${x} ${y}H${x + w}V${y + h}H${x}Z')`; }
+
+const DOO = [['star', 70, 1590, '#111111'], ['spark', 930, 1600, '#FFFFFF'], ['squig', 900, 470, '#111111'], ['circ', 40, 520, '#FFFFFF'], ['spark', 980, 1270, '#111111'], ['star', 30, 1420, '#FFFFFF']];
+const shp = { star: 'M45,5 L56,33 L86,34 L62,53 L71,83 L45,66 L19,83 L28,53 L4,34 L34,33 Z', spark: 'M45,5 Q50,40 85,45 Q50,50 45,85 Q40,50 5,45 Q40,40 45,5 Z', squig: 'M5,45 Q20,15 35,45 T65,45 T95,45', circ: 'M45,10 A35,35 0 1 1 44.9,10 Z' };
+$('#doos').innerHTML = DOO.map(([k, x, y, c], i) => `<svg class="doo" id="d${i}" viewBox="0 0 90 90" style="left:${x}px;top:${y}px"><path d="${shp[k]}" fill="${k === 'squig' ? 'none' : c}" stroke="${k === 'squig' ? c : '#141414'}" stroke-width="${k === 'squig' ? 9 : 5}" stroke-linejoin="round" stroke-linecap="round"/></svg>`).join('');
+document.querySelectorAll('[data-ph]').forEach((e) => (e.innerHTML = charSVG(e.dataset.ph)));
+
+function winIn(e, t, a = 0) { const base = e.dataset.rb ?? (e.dataset.rb = e.style.transform || ''); const k = bo(seg(t, a, a + 0.45), 1.5); css(e, { opacity: t >= a ? 1 : 0, transform: `${base} translateY(${(1 - eo(seg(t, a, a + 0.35))) * 140}px) scale(${lerp(0.7, 1, k)})` }); }
+function head(S, t) { const k = $(`#${S} .kick`), ti = $(`#${S} .title`); if (k) pop(k, t, 0.0, '', 0.3); if (ti) pop(ti, t, 0.05, '', 0.42); }
+const typeIn = (sel, s, t, a, b) => { $(sel).textContent = s.slice(0, Math.floor(seg(t, a, b) * s.length)); };
+const U = {
+ s1(t) { css($('#c1'), { opacity: 1, transform: `scale(${lerp(0.96, 1, eo(seg(t, 0, 0.4)))})` }); },
+ s2(t) { head('s2', t); },
+ s3(t) { head('s3', t); winIn($('#w3'), t, 0.05); typeIn('#t3a', '> 와이파이 왜 느려? 원인 찾아 줘', t, 0.3, 1.4); typeIn('#t3b', '● 검사 명령 실행 중…', t, 1.6, 2.0); },
+ s4(t) { head('s4', t); pop($('#three'), t, 0.05, 'rotate(-3deg)', 0.5); },
+ s5(t) { head('s5', t); winIn($('#w5'), t, 0.05); ['#r5a', '#r5b'].forEach((s, i) => css($(s), { opacity: t > 0.5 + i * 0.6 ? 1 : 0 })); },
+ s6(t) { head('s6', t); },
+ s7(t) { head('s7', t); winIn($('#w7'), t, 0.05); typeIn('#t7a', '> netsh wlan show interfaces', t, 0.3, 1.2); typeIn('#t7b', '  신호  : 42%', t, 1.4, 1.8); $('#m7').style.width = (42 * eo(seg(t, 1.8, 2.6))) + '%'; $('#z7').firstChild.textContent = Math.round(42 * eo(seg(t, 1.8, 2.6))); },
+ s8(t) { head('s8', t); },
+ s9(t) { head('s9', t); },
+ s10(t) { head('s10', t); },
+ s11(t) { head('s11', t); const f = t > 0.45; const fe = $('#fol'); fe.textContent = f ? '팔로잉 ✓' : '팔로우'; css(fe, { opacity: 1, background: f ? '#fff' : '#111', color: f ? '#111' : '#fff', transform: `translateX(-50%) scale(${f ? bo(seg(t, 0.45, 0.7)) : 1})` }); winIn($('#cbox'), t, 0.5); $('#typed').textContent = '진단'.slice(0, Math.floor(seg(t, 0.8, 1.3) * 2.001)); },
+ s12(t) { head('s12', t); const k = bo(seg(t, 0.1, 0.45), 2.0); css($('#dm'), { opacity: t >= 0.1 ? 1 : 0, transform: `translateY(${(1 - k) * -120}px) rotate(${lerp(3, -1, k)}deg)` }); },
+};
+
+function render(t) {
+ let i = 0; for (let k = 0; k < SC.length; k++) if (t >= SC[k][1]) i = k;
+ const [id, t0] = SC[i]; const lt = t - t0;
+ document.querySelectorAll('.S').forEach((e) => (e.style.display = e.id === id ? 'block' : 'none'));
+ const S = $('#' + id);
+ S.querySelectorAll('[data-a]').forEach((e) => { const a = +e.dataset.a; const base = e.dataset.b ?? (e.dataset.b = e.style.transform || ''); pop(e, lt, a, base, 0.38); });
+ if (U[id]) U[id](lt, t);
+ $('#bg').style.clipPath = TR && CLIPSC[id] ? holeOf(CLIPSC[id]) : 'none';
+ let c = 0; for (let k = 0; k < CAPS.length; k++) if (t >= CAPS[k][0]) c = k;
+ const ce = $('#capIn'); if (ce.dataset.k != c) { ce.innerHTML = CAPS[c][1]; ce.dataset.k = c; }
+ const ck = bo(seg(t, CAPS[c][0], CAPS[c][0] + 0.22), 1.6); ce.style.transform = `scale(${lerp(0.85, 1, ck)}) rotate(${c % 2 ? 0.8 : -0.8}deg)`;
+ const pg = { s5: 0, s6: 0, s7: 1, s8: 2 }[id] ?? -1; $('#prog').style.display = pg >= 0 ? 'flex' : 'none'; document.querySelectorAll('.pd').forEach((e, k) => e.classList.toggle('on', k === pg));
+ DOO.forEach((d, k) => css($('#d' + k), { transform: `translateY(${Math.sin(t * 1.3 + k) * 12}px) rotate(${Math.sin(t * 0.9 + k * 2) * 14}deg)` }));
+}
+window.__scenes = SC; window.__dur = DUR; window.__render = render;
+window.__timelines = { main: { seek: async (t) => { render(t); }, duration: () => DUR } };
+document.fonts.ready.then(() => { render(0); window.__ready = true; });

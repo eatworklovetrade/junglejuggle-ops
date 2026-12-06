@@ -10,8 +10,8 @@
 그러고 나서 뭐부터 고칠지 순서대로 알려 줘요.
 아, 채팅창 말고 클로드 코드에서 돼요. 유료 요금제예요.
 팔로우하고 댓글에 '진단'
-남기면 질문 보내 드려요.
-남기면 진단 질문 보내 드려요.
+남기면 프롬프트 보내 드려요.
+
 # 사실 근거(2026-12-05 확인)
 # - 클로드 코드는 사용자의 컴퓨터에서 터미널 명령을 실행할 수 있음(code.claude.com 문서 permissions·permission-modes). Pro·Max·Team 요금제에 포함(무료 플랜 X) — claude.com 블로그 'Auto mode is now the default in Claude Code for Pro, Max, and Team plans'.
 # - 일반 채팅(claude.ai 대화)만으로는 내 컴퓨터 명령을 돌리지 못함 → '채팅창 말고 클로드 코드'.

@@ -1,0 +1,61 @@
+import numpy as np, wave
+SR = 48000; D = 33.7
+OFF = 0.0
+y = np.zeros(int(SR * (D + 1)))
+rng = np.random.default_rng(7)
+def add(t, s, g):
+    i = int((t + OFF) * SR); n = min(len(s), len(y) - i)
+    if i >= 0 and n > 0: y[i:i + n] += s[:n] * g
+def pop():
+    n = int(SR * .12); t = np.arange(n) / SR
+    return np.sin(2 * np.pi * np.cumsum(900 * np.exp(-t * 30) + 300) / SR) * np.exp(-t * 35)
+def boing():
+    n = int(SR * .35); t = np.arange(n) / SR
+    return np.sin(2 * np.pi * np.cumsum(180 + 120 * np.sin(t * 40) * np.exp(-t * 6)) / SR) * np.exp(-t * 9) * .9
+def swish():
+    n = int(SR * .28); t = np.arange(n) / SR; w = rng.standard_normal(n)
+    from numpy.fft import rfft, irfft
+    f = rfft(w); fr = np.fft.rfftfreq(n, 1 / SR); f[(fr < 900) | (fr > 6000)] = 0
+    return irfft(f, n) * np.sin(np.pi * t / t[-1]) ** 2 * 1.4
+def thump():
+    n = int(SR * .3); t = np.arange(n) / SR
+    return np.sin(2 * np.pi * np.cumsum(90 * np.exp(-t * 8) + 50) / SR) * np.exp(-t * 12) * 1.2 + rng.standard_normal(n) * np.exp(-t * 80) * .3
+def ding(f=1568, d=.6):
+    n = int(SR * d); t = np.arange(n) / SR
+    return (np.sin(2 * np.pi * f * t) + .3 * np.sin(2 * np.pi * 2 * f * t)) * np.exp(-t * 6) * .5
+def key():
+    n = int(SR * .05); t = np.arange(n) / SR
+    return rng.standard_normal(n) * np.exp(-t * 160) * .35
+def tick():
+    n = int(SR * .03); t = np.arange(n) / SR
+    return np.sin(2 * np.pi * 2400 * t) * np.exp(-t * 200) * .5
+def boom():
+    n = int(SR * .9); t = np.arange(n) / SR
+    return np.sin(2 * np.pi * np.cumsum(70 * np.exp(-t * 3) + 38) / SR) * np.exp(-t * 4.5) * 1.4 + rng.standard_normal(n) * np.exp(-t * 30) * .5
+def riser(d=0.75):
+    n = int(SR * d); t = np.arange(n) / SR; w = rng.standard_normal(n)
+    from numpy.fft import rfft, irfft
+    out = np.zeros(n); seg_ = 2048
+    for j in range(0, n, seg_):
+        f = rfft(w[j:j+seg_]); fr = np.fft.rfftfreq(len(w[j:j+seg_]), 1 / SR); c = 600 + 7000 * (j / n) ** 2
+        f[(fr < c * 0.5) | (fr > c * 1.8)] = 0; out[j:j+seg_] = irfft(f, len(w[j:j+seg_]))
+    return out * (t / d) ** 2 * 2.2
+OFF = 0.0
+SCS=[0, 2.9, 8.0, 9.32, 13.18, 16.02, 19.82, 23.19, 26.09, 29.52, 31.81]
+for t in SCS[1:]: add(t - 0.12, swish(), .42)
+add(0.2, pop(), .5); add(0.5, pop(), .45); add(0.85, thump(), .7)
+for k in range(12): add(SCS[1]+0.35+k*0.09, key(), .5)
+add(SCS[1]+1.7, ding(1568,.5), .3)
+add(SCS[2]+0.1, boom(), .55); add(SCS[2]+0.6, pop(), .4); add(SCS[2]+0.8, pop(), .4); add(SCS[2]+1.0, pop(), .4)
+add(SCS[3]+0.5, pop(), .45); add(SCS[3]+1.1, pop(), .45); add(SCS[3]+1.3, ding(2093,.4), .3)
+add(SCS[4]+0.4, thump(), .8)
+for k in range(10): add(SCS[5]+0.35+k*0.09, key(), .5)
+add(SCS[5]+1.75, riser(0.8), .35); add(SCS[5]+2.6, ding(1568,.5), .35)
+add(SCS[6]+0.4, boing(), .5)
+add(SCS[7]+0.7, pop(), .45); add(SCS[7]+1.2, ding(2093,.5), .35)
+add(SCS[8]+0.4, thump(), .8)
+add(SCS[9]+0.45, pop(), .55)
+for k in range(2): add(SCS[9]+0.9+k*0.25, key(), .9)
+add(SCS[10]+0.15, boing(), .55); add(33.1, ding(), .6)
+y = y / np.max(np.abs(y)) * .85
+w = wave.open('sfx.wav', 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((y * 32767).astype(np.int16).tobytes()); w.close(); print('ok')
