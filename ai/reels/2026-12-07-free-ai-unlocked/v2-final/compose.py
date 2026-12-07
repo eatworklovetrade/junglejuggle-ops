@@ -28,5 +28,5 @@ f"[2:a]atrim=start=20,asetpts=PTS-STARTPTS,atrim=0:{D-SW},aresample=48000,aforma
 "[b0a][key]sidechaincompress=threshold=0.05:ratio=2:attack=20:release=300[bgm];"
 "[3:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.3[sfx];"
 f"[nar][bgm][sfx]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,apad,atrim=0:{D},asetpts=N/SR/TB[a]")
-subprocess.run(['ffmpeg','-nostdin','-y','-loglevel','error','-i','vtmp.mp4','-i','v_fit.wav','-i','/home/claude/work/g23/bgmPop.wav','-i','sfx.wav','-filter_complex',A,'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-t',str(D),'-movflags','+faststart',sys.argv[1] if len(sys.argv)>1 else 'at_final.mp4'],check=True)
+subprocess.run(['ffmpeg','-nostdin','-y','-loglevel','error','-i','vtmp.mp4','-i','v_fit.wav','-i',''+__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'../../../../brand/coogle/music/bgmPop.wav')+'','-i','sfx.wav','-filter_complex',A,'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-t',str(D),'-movflags','+faststart',sys.argv[1] if len(sys.argv)>1 else 'at_final.mp4'],check=True)
 print('ok')
