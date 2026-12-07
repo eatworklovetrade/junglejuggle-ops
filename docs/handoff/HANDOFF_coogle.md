@@ -10,7 +10,7 @@
 ## 0. 새 Claude가 처음 할 일 (체크리스트)
 
 1. 운영 저장소 연결: GitHub `monkeywarr12345-star/junglejuggle-ops` (push 권한). `git clone https://github.com/monkeywarr12345-star/junglejuggle-ops`.
-2. `CLAUDE.md`(맨 위 '리브랜딩: @coogle.ai' 절이 최우선) → 이 문서 → `ai/topics.json` → 최근 릴스 폴더 `ai/reels/2026-12-06-claude-wifi-doctor/v2-final/` 순서로 읽기.
+2. `CLAUDE.md`(맨 위 '리브랜딩: @coogle.ai' 절이 최우선) → 이 문서 → `docs/handoff/hook_rules.md`(대본·후킹 규칙집) → `ai/topics.json` → 최근 릴스 폴더 `ai/reels/2026-12-06-claude-wifi-doctor/v2-final/` 순서로 읽기.
 3. 커넥터 연결 확인(아래 2절): Ludyte, Notion, Zorcha, Claude in Chrome(집 Chrome), Higgsfield(선택), Claude Docs.
 4. 예약 작업 3개 다시 만들기(같은 계정이면 이미 있음, 새 계정이면 `docs/handoff/scheduled_tasks.md` 원문으로 다시 생성).
 5. 사용자에게 매 답변 끝에 '다음 지시 추천 모델·노력 수준' 한 줄 붙이기(사용자 고정 요청).
@@ -43,7 +43,7 @@
 | **Claude in Chrome** | 집 Chrome 조작(Zorcha, 러다이트 결과 받기) | 위 Browser 2 |
 | **Higgsfield** | (예전) 진행자·TTS. 지금은 거의 안 씀 | `https://mcp.higgsfield.ai/mcp`. 잔액 0.18 크레딧 — **크레딧 사용은 사용자 허락 필수, 결제·충전 금지** |
 | **ElevenLabs** | 사용자 본인 목소리 녹음 | 사용자가 직접 만들어서 mp3를 대화에 보냄(파일명 `ElevenLabs_…_30대_한국_남성_개발자_크리에이터_ivc_s50_sim75_v4.mp3`) |
-| **Claude Docs** | 규칙 문서 | 'Coogle 릴스 대본·후킹 규칙집' https://claude.ai/artifact/V4byzW5R1iEedaWEBrM6FS |
+| **Claude Docs** | 규칙 문서 | 'Coogle 릴스 대본·후킹 규칙집' https://claude.ai/artifact/V4byzW5R1iEedaWEBrM6FS — 저장소 사본 `docs/handoff/hook_rules.md`(문서에 접근 못 하는 Claude는 이걸 읽기) |
 | Instagram API | (옛 자동 게시·인사이트 수집) | GitHub Actions(collect.yml). 게시는 멈춤 |
 
 ---
