@@ -1,5 +1,5 @@
 import subprocess,json,sys
-D=31.4; SW=0.0
+D=33.7; SW=0.0
 CL=json.load(open('clips.json'))
 ins=['-f','lavfi','-i',f'color=c=white:s=1080x1920:r=30:d={D},format=rgb24']
 fc=[];last='[0:v]'

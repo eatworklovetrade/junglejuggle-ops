@@ -1,5 +1,5 @@
 import numpy as np, wave
-SR = 48000; D = 31.4
+SR = 48000; D = 33.7
 OFF = 0.0
 y = np.zeros(int(SR * (D + 1)))
 rng = np.random.default_rng(7)
@@ -41,25 +41,21 @@ def riser(d=0.75):
         f[(fr < c * 0.5) | (fr > c * 1.8)] = 0; out[j:j+seg_] = irfft(f, len(w[j:j+seg_]))
     return out * (t / d) ** 2 * 2.2
 OFF = 0.0
-SCS=[0, 3.83, 6.02, 7.51, 9.26, 11.56, 13.36, 15.58, 17.7, 20.66, 22.64, 25.36, 27.37, 29.46]
+SCS=[0, 4.15, 6.5, 8.14, 12.53, 14.48, 19.17, 22.32, 27.38, 29.55, 31.73]
 for t in SCS[1:]: add(t - 0.12, swish(), .42)
-add(0.2, pop(), .5); add(0.4, pop(), .45); add(0.55, pop(), .45); add(0.7, pop(), .45); add(1.05, thump(), .7)
-add(SCS[1]+0.15, pop(), .45); add(SCS[1]+1.0, thump(), .7)
+add(0.2, pop(), .5); add(1.6, pop(), .4); add(1.8, pop(), .4); add(2.0, pop(), .4); add(2.4, thump(), .7)
+add(SCS[1]+0.15, pop(), .45)
 add(SCS[2]+0.1, boom(), .5); add(SCS[2]+0.45, pop(), .35); add(SCS[2]+0.6, pop(), .35); add(SCS[2]+0.75, pop(), .35)
-add(SCS[3]+0.35, pop(), .4); add(SCS[3]+0.75, thump(), .8)
-for k in range(4): add(SCS[4]+0.4+k*0.25, tick(), .6)
-add(SCS[4]+1.4, pop(), .45)
-add(SCS[5]+0.95, key(), .9); add(SCS[5]+1.1, ding(1568,.5), .35)
-add(SCS[6]+0.5, boing(), .45); add(SCS[6]+0.8, pop(), .45)
-for k in range(4): add(SCS[7]+0.35+k*0.3, key(), .7)
-add(SCS[7]+1.45, pop(), .45)
-add(SCS[8]+0.65, pop(), .45); add(SCS[8]+1.25, thump(), .8)
-for k in range(4): add(SCS[9]+0.35+k*0.35, tick(), .6)
-add(SCS[9]+1.4, ding(2093,.5), .35)
-add(SCS[10]+0.2, pop(), .4); add(SCS[10]+0.65, ding(1568,.5), .35)
-add(SCS[11]+0.3, thump(), .7)
-add(SCS[12]+0.45, pop(), .55)
-for k in range(2): add(SCS[12]+0.9+k*0.25, key(), .9)
-add(SCS[13]+0.15, boing(), .55); add(30.9, ding(), .6)
+for k in range(5): add(SCS[3]+0.9+k*0.35, tick(), .6)
+add(SCS[3]+2.9, pop(), .4); add(SCS[3]+3.2, pop(), .4)
+add(SCS[4]+0.95, key(), .9); add(SCS[4]+1.1, ding(1568,.5), .35)
+for k in range(4): add(SCS[5]+0.3+k*0.5, key(), .7)
+add(SCS[6]+0.6, pop(), .45); add(SCS[6]+1.2, thump(), .7)
+for k in range(4): add(SCS[7]+0.3+k*0.45, tick(), .6)
+add(SCS[7]+2.2, ding(2093,.5), .35)
+add(SCS[8]+0.3, thump(), .7)
+add(SCS[9]+0.45, pop(), .55)
+for k in range(2): add(SCS[9]+0.9+k*0.25, key(), .9)
+add(SCS[10]+0.15, boing(), .55); add(33.2, ding(), .6)
 y = y / np.max(np.abs(y)) * .85
 w = wave.open('sfx.wav', 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((y * 32767).astype(np.int16).tobytes()); w.close(); print('ok')
