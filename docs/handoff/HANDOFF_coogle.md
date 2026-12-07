@@ -1,6 +1,6 @@
 # Coogle(@coogle.ai) 인수인계서 — 다른 Claude가 그대로 이어서 진행하기
 
-작성: 2026-12-07 11:4x KST. 이 문서 하나와 운영 저장소만 있으면 지금 하던 일을 이어서 할 수 있게 정리했어요.
+작성: 2026-12-07 11:4x KST, 13:2x 갱신(12/7 DM live). 이 문서 하나와 운영 저장소만 있으면 지금 하던 일을 이어서 할 수 있게 정리했어요.
 **새 Claude는 이 문서를 먼저 읽고, 그다음 저장소 루트 `CLAUDE.md` 맨 위 '리브랜딩: @coogle.ai' 절을 읽어요(모든 규칙의 원본).**
 
 비밀번호·토큰·API 키는 이 문서에 넣지 않았어요. 로그인은 각 서비스에 사용자가 직접 해 둔 상태를 그대로 써요.
@@ -58,20 +58,20 @@
 | jungle.gcc Zorcha 릴스별 DM 설정 · 집 Chrome (`trig_019RVFaiqpp2rFHEPbnsbubg`) | 월·수·금·토·일 12:37 | 오늘 dm.json 보고 Zorcha 자동화 복제 → Live → dm.json `"zorcha":"live"` | **이 컴퓨터(집 Chrome)** |
 | jungle.gcc 주간 회고·벤치마크 (`trig_01MJu3aEuEiJP4mccDLFjeZY`) | 월 02:47 | 벤치마크 15계정·우리 인사이트 → topics.json 순서·playbook 갱신 | 클라우드 |
 
-⚠ 알아 둘 점: 12:37 Zorcha 작업은 일·월·수·금·토에만 돌아요. 편성상 **목요일도 게시**하므로 목요일 DM은 사용자가 'DM 예약해줘'라고 하면 대화에서 직접 걸어요(또는 이 작업 요일에 목(4)을 추가).
+⚠ 알아 둘 점: 12/7 12:37 실행은 DM을 걸지 못해(pending 유지) 13:2x에 대화에서 직접 걸었어요. 12:37 작업이 안 걸었으면 dm.json `zorcha`가 pending인지 보고 직접 거세요. 또 12:37 Zorcha 작업은 일·월·수·금·토에만 돌아요. 편성상 **목요일도 게시**하므로 목요일 DM은 사용자가 'DM 예약해줘'라고 하면 대화에서 직접 걸어요(또는 이 작업 요일에 목(4)을 추가).
 ⚠ 예약 작업 프롬프트 일부엔 옛 이름(@jungle.gcc)·'음악 없는 버전' 같은 예전 표현이 남아 있어요. 충돌하면 CLAUDE.md '리브랜딩: @coogle.ai' 절을 따라요.
 
 ---
 
-## 4. 지금 진행 상황 (2026-12-07 11:40 기준)
+## 4. 지금 진행 상황 (2026-12-07 13:20 기준)
 
 | 날짜 | 주제(키워드) | 상태 |
 |---|---|---|
 | 12/5 토 | 클로드 스킬로 국장 분석(국장) | 게시·DM live |
 | 12/6 일 | 클로드 코드 와이파이 진단(진단) | 완성본 `media/ai/2026-12-06-claude-wifi-doctor/reel_coogle.mp4`, DM live |
-| **12/7 월** | EBS AI이솦 AI 5개 무료(공짜) | **완성본 `media/ai/2026-12-07-free-ai-unlocked/reel_coogle.mp4`·`cover_coogle.jpg` 전달 완료. DM은 `pending` → 12:37 작업이 걸거나 'DM 예약해줘'로** |
+| **12/7 월** | EBS AI이솦 AI 5개 무료(공짜) | 완성본 `media/ai/2026-12-07-free-ai-unlocked/reel_coogle.mp4`·`cover_coogle.jpg` 전달 완료. **DM live**(Zorcha '12.07 EBS AI이솦 AI 5개 0원 · 공짜 → 노션', id 6b1632dab2e01b53a19a8b00, Next Post or Reel — 18:00 사용자 게시 대기). 이 인수인계 시점까지 끝난 마지막 작업 |
 | 12/8 화 | 쉼 | — |
-| 12/9 수 | n=32 고수 — 클로드 코드 만든 사람의 사용법 3가지 | 12/8 08:47 준비 작업이 대본 생성 예정 |
+| 12/9 수 | n=32 고수 — 클로드 코드 만든 사람의 사용법 3가지 | **다음 할 일.** 12/8(화) 08:47 준비 작업이 대본·보드·노션을 만들고 녹음을 요청함 → 녹음 받으면 5절 흐름대로 완성 |
 | 12/10 목 | n=31 한도 — 오후 한도 끝나는 사람 2배 오래 쓰기 | 예정 |
 | 12/11 금 | n=37 프사 | 예정 |
 | 12/12 토 | n=38 면접 | 예정 |
@@ -101,7 +101,7 @@
 8. **렌더·합성**: `node renderall.js fr 0 <D*30>` → `compose.py`의 `D=` 맞추고 `python3 compose.py out.mp4`. 배경음악 `/home/claude/work/g23/bgmPop.wav`(-26 LUFS 로파이 팝, 없으면 러다이트 Music Studio로 새로).
 9. **검사(필수)**: ffprobe 오디오 패킷 틈 0.05초 이상 없음, 끝 = D, `ebur128` I ≈ -14 LUFS, 장면 경계·클립 등장 프레임 타일로 눈 확인, 숫자·고유명사 오타.
 10. **전달**: `media/ai/<id>/reel_coogle.mp4`, `cover_coogle.jpg` → 커밋·push → SendUserFile + 캡션 전문(코드 블록) + 노션 주소 + DM 상태. `topics.json` note 갱신.
-11. **DM 예약**('DM 예약해줘'): Zorcha 자동화 목록 → 최근 'MM.DD … → 노션' Duplicate → 이름 '<MM.DD> <제목> · <키워드> → 노션' → Next Post or Reel → Any keyword → DM 문구·[자료 열기] 링크=노션 공개 주소 → Go Live. 문구는 textarea에 JS value setter+input 이벤트로(한글 누락 방지). 끝나면 dm.json `"zorcha":"live"`.
+11. **DM 예약**('DM 예약해줘'): ① 새 탭 `https://zorcha.com` → `…/automations` ② WhatsApp 번호 팝업은 번호 없이 X로 닫기 ③ 최근 'MM.DD … → 노션' 행 Duplicate → 이름 입력칸에 JS value setter로 dm.json `automation_name` → Duplicate ④ 편집 화면에서 'Next Post or Reel' 타일 클릭(Any post or reel 꺼짐) ⑤ Any keyword 켜짐 확인 ⑥ DM textarea에 JS value setter+input 이벤트로 dm.json `dm_text`(한글 누락 방지) ⑦ '자료 열기' 연필 → URL 입력칸에 노션 공개 주소 → Save Link → 다시 열어 값 확인 ⑧ get_page_text로 공개 답글 3개·Opening Message·Ask to follow·'0 Errors' 확인 ⑨ find로 'Go Live' ref 클릭 → 목록에서 Live 확인 ⑩ dm.json `zorcha:"live"`, `zorcha_auto`, `zorcha_id`(편집 화면 URL 끝 id) 기록·push, 탭 닫기.
 
 ---
 

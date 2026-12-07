@@ -5,8 +5,10 @@
   "notion": "https://app.notion.com/p/42e980830424815994f8e8f287234a3c",
   "notion_public": "https://observant-kiwi-cfe.notion.site/42e980830424815994f8e8f287234a3c",
   "dm_text": "요청하신 'AI 5개 0원' 자료예요 🎁 아래 버튼을 누르면 EBS AI이솦 바로가기랑 쓰는 법, 처음 써 볼 질문 5개가 열려요!",
-  "zorcha": "pending",
+  "zorcha": "live",
   "hook_test": "none (5s-switch 3편 완료 — 주간 회고 대기)",
   "automation_name": "12.07 EBS AI이솦 AI 5개 0원 · 공짜 → 노션",
-  "publish_at": "2026-12-07T18:00:00+09:00"
+  "publish_at": "2026-12-07T18:00:00+09:00",
+  "zorcha_auto": "12.07 EBS AI이솦 AI 5개 0원 · 공짜 → 노션",
+  "zorcha_id": "6b1632dab2e01b53a19a8b00"
 }
