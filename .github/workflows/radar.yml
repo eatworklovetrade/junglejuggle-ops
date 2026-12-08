@@ -1,0 +1,70 @@
+name: Competitor + AI news radar
+
+# Light new-post radar (scripts/radar.py). Separate from collect.yml so the existing collection keeps working.
+# Scoring and Notion are done afterwards by Claude scheduled tasks (ai/radar/README.md, playbook/radar-payday.md).
+on:
+  schedule:
+    - cron: "53 19 * * *"   # 04:53 KST: payday (economy accounts) -> scored ~06:20
+    - cron: "13 20 * * *"   # 05:13 KST: coogle (AI tips accounts) + AI news -> scored ~06:10
+    - cron: "13 5 * * *"    # 14:13 KST: coogle (AI tips accounts) -> scored ~14:50
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "coogle, payday, news or all"
+        default: coogle
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pick modes
+        id: modes
+        run: |
+          MODE="${{ inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            case "${{ github.event.schedule }}" in
+              "53 19 * * *") MODE="payday" ;;
+              "13 20 * * *") MODE="coogle news" ;;
+              *) MODE="coogle" ;;
+            esac
+          fi
+          [ "$MODE" = "all" ] && MODE="payday coogle news"
+          echo "modes=$MODE" >> "$GITHUB_OUTPUT"
+      - name: Install OCR tools
+        if: contains(steps.modes.outputs.modes, 'coogle') || contains(steps.modes.outputs.modes, 'payday')
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-kor >/dev/null
+          pip install -q opencv-python-headless pillow numpy
+      - name: Collect
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_LOGIN_TOKEN: ${{ secrets.IG_LOGIN_TOKEN }}
+          IG_LOGIN_USER_ID: ${{ secrets.IG_LOGIN_USER_ID }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          rc=0
+          for m in ${{ steps.modes.outputs.modes }}; do
+            python scripts/radar.py "$m" || { echo "::warning::radar $m failed"; rc=1; }
+          done
+          exit $rc
+      - name: Save data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/radar data/benchmark/features 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No changes"; else
+            git commit -m "Radar data [skip ci]"; git pull --rebase; git push; fi
