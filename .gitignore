@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 ai/reels/*/v2-final/fr/
 ai/reels/*/v2-final/st/
+ai/reels/*/v3-color/fr/
+ai/reels/*/v3-color/st/
+ai/reels/*/v*/vtmp.mp4
+ai/reels/*/v*/draft.mp4
+ai/reels/*/v*/reel.mp4

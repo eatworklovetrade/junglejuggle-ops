@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+:root{--ink:#111;--c:#FF4B3E}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:Pretendard,'Noto Sans CJK KR',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+html.still body{background:#6b7f99}
+#scrimT{position:absolute;left:0;right:0;top:0;height:820px;background:linear-gradient(to bottom,rgba(0,0,0,.78) 0,rgba(0,0,0,.6) 380px,rgba(0,0,0,.28) 620px,rgba(0,0,0,0) 820px)}
+#scrimB{position:absolute;left:0;right:0;bottom:0;height:760px;background:linear-gradient(to top,rgba(0,0,0,.62) 0,rgba(0,0,0,.34) 420px,rgba(0,0,0,0) 760px)}
+#dim{position:absolute;inset:0;background:rgba(0,0,0,.38);opacity:0}
+/* 로고: brand/coogle/logo_snippet.html 그대로 */
+#logo{position:absolute;left:0;right:0;top:112px;display:flex;justify-content:center;--ink:#fff}
+.coogle{display:inline-flex;align-items:center;font:800 50px 'Inter Display';letter-spacing:-.044em;color:var(--ink,#111)}
+.coogle .ring{display:inline-block;width:.652em;height:.652em;border:.13em solid currentColor;border-radius:50%;box-sizing:border-box;margin:0 .018em;position:relative;top:.096em}
+.coogle .ring.f{background:currentColor}
+.T{position:absolute;left:30px;right:30px;top:300px;text-align:center;font-size:128px;font-weight:900;letter-spacing:-.06em;line-height:1.1;color:#fff;-webkit-text-stroke:16px #111;paint-order:stroke fill;display:none;filter:drop-shadow(0 10px 0 rgba(0,0,0,.35))}
+.T v{-webkit-text-stroke:0;color:#111;background:#fff;border-radius:.14em;padding:0 .12em .04em;display:inline-block;transform:rotate(-1.5deg);box-shadow:0 0 0 8px #111}
+.kick{position:absolute;left:0;right:0;top:222px;text-align:center;font-size:48px;font-weight:900;color:#fff;letter-spacing:-.03em;-webkit-text-stroke:8px #111;paint-order:stroke fill;display:none}
+.chip{position:absolute;white-space:nowrap;font-size:60px;font-weight:900;letter-spacing:-.04em;padding:14px 38px 20px;border-radius:999px;background:#fff;border:7px solid var(--ink);box-shadow:9px 9px 0 var(--ink);opacity:0}
+.chip.k{background:var(--ink);color:#fff;border-color:#fff;box-shadow:9px 9px 0 rgba(0,0,0,.55)}
+.chip.r{background:var(--c);color:#fff;border-color:#111}
+.card{position:absolute;background:#fff;border:6px solid var(--ink);border-radius:30px;box-shadow:12px 12px 0 var(--ink)}
+#prog{position:absolute;left:0;right:0;top:214px;display:none;gap:14px;justify-content:center}
+.pd{height:66px;border-radius:999px;border:5px solid #fff;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:900;background:rgba(0,0,0,.55);color:#fff;padding:0 24px;white-space:nowrap}
+.pd.on{background:#fff;color:#111;border-color:#111;box-shadow:5px 5px 0 #111}
+#cap{position:absolute;left:0;right:0;top:1395px;display:flex;justify-content:center}
+#capIn{max-width:980px;text-align:center;word-break:keep-all;text-wrap:balance;font-size:58px;font-weight:900;letter-spacing:-.04em;line-height:1.2;background:#fff;border:5px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--ink);padding:16px 34px 20px}
+#capIn b{white-space:nowrap;color:#fff;background:var(--ink);border-radius:10px;padding:0 10px 2px;margin:0 2px}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.S{position:absolute;inset:0;display:none}
+</style></head><body>
+<div id="scrimT"></div><div id="scrimB"></div><div id="dim"></div>
+<div id="logo"><span class="coogle">C<span class="ring"></span><span class="ring f"></span>gle</span></div>
+<div id="prog"><span class="pd">① 몰아서</span><span class="pd">② 프로젝트</span><span class="pd">③ 새 대화</span></div>
+
+<div class="T" id="t_a1" style="top:250px;font-size:140px">오후만 되면<br><v>한도 끝</v></div>
+<div class="T" id="t_a2" style="top:250px;font-size:132px">쓰는 방식이<br><v>한도</v>를 먹어요</div>
+<div class="T" id="t_b">질문은<br><v>한 번에</v> 몰아서</div>
+<div class="T" id="t_c">파일은<br><v>프로젝트</v>에</div>
+<div class="T" id="t_d">긴 대화는<br><v>새 대화</v>로</div>
+<div class="kick" id="k_e">한도 끝나기 전에</div>
+<div class="T" id="t_e" style="top:296px;font-size:150px"><v>저장</v>해 두세요</div>
+<div class="kick" id="k_f">팔로우하고 댓글에</div>
+<div class="T" id="t_f" style="top:296px;font-size:150px"><v>'한도'</v> 남기면</div>
+<div class="kick" id="k_g">DM으로 바로</div>
+<div class="T" id="t_g" style="top:296px;font-size:160px"><v>도착!</v></div>
+
+<div class="chip r" id="ch_a1" style="right:60px;top:1190px;transform:rotate(4deg)">한도 100%</div>
+<div class="chip k" id="ch_a2" style="left:60px;top:1200px;transform:rotate(-3deg)">공식 도움말 기준</div>
+<div class="chip r" id="ch_b1" style="left:60px;top:1200px;transform:rotate(-3deg)">하나씩 = 왕복 3번</div>
+<div class="chip" id="ch_b2" style="right:60px;top:1200px;transform:rotate(3deg)">한 번에 = 왕복 1번</div>
+<div class="chip r" id="ch_c1" style="left:60px;top:1200px;transform:rotate(-3deg)">매번 다시 올리면 ✕</div>
+<div class="chip" id="ch_c2" style="right:60px;top:1200px;transform:rotate(3deg)">다시 쓸 때 덜 차감</div>
+<div class="chip r" id="ch_d1" style="left:60px;top:1200px;transform:rotate(-3deg)">길수록 한도 ↑</div>
+<div class="chip" id="ch_d2" style="right:60px;top:1200px;transform:rotate(3deg)">주제 바뀌면 + 새 대화</div>
+
+<div class="S" id="s12">
+ <div class="chip" id="fol" style="left:50%;top:660px;font-size:64px;padding:20px 84px 26px;opacity:1">팔로우</div>
+ <div class="card" id="cbox" style="left:90px;top:880px;width:900px;height:160px;display:flex;align-items:center;padding:0 34px;font-size:60px;font-weight:900"><span style="width:88px;height:88px;border-radius:50%;background:#EBEBEB;border:5px solid #111;margin-right:24px;flex:none"></span><span id="typed"></span><span style="display:inline-block;width:5px;height:62px;background:#111;margin-left:6px"></span><span style="margin-left:auto;font-size:38px">게시</span></div>
+</div>
+<div class="S" id="s13">
+ <div class="card" id="dm" style="left:90px;top:640px;width:900px;padding:30px 34px;background:#EBEBEB">
+  <div style="display:flex;align-items:center;gap:16px;font-size:36px;font-weight:900"><span style="width:68px;height:68px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px">C</span>coogle.ai<span style="margin-left:auto;font-size:28px;color:#666">방금</span></div>
+  <div style="margin-top:18px;background:#fff;border:5px solid #111;border-radius:22px;padding:18px 26px;font-size:44px;font-weight:900;line-height:1.35">클로드 한도 아끼는 법 정리본이 도착했어요</div></div>
+</div>
+
+<div id="cap"><div id="capIn"></div></div>
+<div id="flash"></div>
+<script src="main.js"></script>
+</body></html>
