@@ -1,6 +1,6 @@
 import subprocess,json,sys
 D=34.2; SW=0.0
-CL=json.load(open('clips.json'))
+import os; CL=json.load(open(os.environ.get('CLIPS','clips.json')))
 ins=['-f','lavfi','-i',f'color=c=white:s=1080x1920:r=30:d={D},format=rgb24']
 fc=[];last='[0:v]'
 for k,c in enumerate(CL):
