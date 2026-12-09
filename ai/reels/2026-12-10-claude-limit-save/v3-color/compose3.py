@@ -8,9 +8,10 @@ for k,s in enumerate(SEG):
     ch=(f"[{k}:v]fps={FPS},trim=start={s['ss']}:duration={dur*sp+0.2},setpts=(PTS-STARTPTS)/{sp},fps={FPS},trim=end_frame={n},setpts=PTS-STARTPTS,"
         f"scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,setsar=1")
     if s.get('z'): ch+=f",scale={int(1080*s['z'])//2*2}:{int(1920*s['z'])//2*2}:flags=lanczos,crop=1080:1920:(iw-1080)/2:'max(0,min(ih-1920,(ih-1920)/2-({s.get('dy',0)})))'"
+    if s.get('down'): ch+=f",split[m{k}a][m{k}b];[m{k}a]crop=1080:4:0:0,scale=1080:{int(s['down'])//2*2},setsar=1[m{k}t];[m{k}t][m{k}b]vstack,crop=1080:1920:0:0"
     if s.get('zoom'): ch+=f",scale=w='trunc(1080*(1+{s['zoom']}*n/{n})/2)*2':h='trunc(1920*(1+{s['zoom']}*n/{n})/2)*2':eval=frame,crop=1080:1920"
     if s.get('blur'): ch+=",gblur=sigma=22,eq=brightness=-0.08:saturation=1.1"
-    ch+=f",tpad=stop_mode=clone:stop_duration=1,trim=end_frame={n},format=yuv420p[s{k}]"
+    ch+=f",setsar=1,tpad=stop_mode=clone:stop_duration=1,trim=end_frame={n},format=yuv420p[s{k}]"
     fc.append(ch); lab.append(f"[s{k}]")
 m=len(SEG)
 fc.append(''.join(lab)+f"concat=n={m}:v=1:a=0[bg]")
