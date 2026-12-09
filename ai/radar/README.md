@@ -24,7 +24,7 @@
 ```
 Coogle(@coogle.ai) 레이더 점수화. 한국어로 일하고 보고한다. 사용자에게 할 일을 넘기지 않는다.
 
-1. 저장소 monkeywarr12345-star/junglejuggle-ops를 clone한다(세션에 없으면 add_repo로 붙인 뒤 clone). 루트 CLAUDE.md의 리브랜딩·AI 실사용 릴스 절(특히 벤치마크 구조 규칙 ⑨)과 playbook/benchmark/ 안 가장 최근 *-ai.md 주간 회고, ai/topics.json을 읽는다. 남의 캡션 원문·이미지는 저장·복사하지 않는다(뼈대·OCR·수치만).
+1. 저장소 eatworklovetrade/junglejuggle-ops를 clone한다(세션에 없으면 add_repo로 붙인 뒤 clone). 루트 CLAUDE.md의 리브랜딩·AI 실사용 릴스 절(특히 벤치마크 구조 규칙 ⑨)과 playbook/benchmark/ 안 가장 최근 *-ai.md 주간 회고, ai/topics.json을 읽는다. 남의 캡션 원문·이미지는 저장·복사하지 않는다(뼈대·OCR·수치만).
 2. data/radar/coogle/ 에서 가장 최근 파일 1개(지금 기준 3시간 안)와, 지금이 아침 실행(12시 전)이면 data/radar/news/ 의 오늘 파일을 읽는다. 해당 파일이 없거나 3시간보다 오래됐으면 Actions가 아직 안 돌았거나 실패한 것이니 노션에는 아무것도 넣지 않고 '수집 파일 없음(마지막 파일 <이름>)'만 보고하고 끝낸다. 파일의 skipped(실패 계정)와 news sources ok=false는 보고에 한 줄로 적는다.
 3. 후보 만들기: 경쟁 게시물(posts)은 x_early 상위 + hot=true를 우선 보고, 뉴스(items)는 전부 본다. 같은 소재(같은 도구·같은 기능)는 하나로 묶는다. 뉴스는 링크를 WebFetch로 열어 무엇이 바뀌었는지 실제로 확인한다(열지 못하면 '사실 확인 가능성' 0점).
 4. 점수(0~10, 소수 첫째 자리):

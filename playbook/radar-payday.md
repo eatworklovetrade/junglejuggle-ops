@@ -16,7 +16,7 @@
 ```
 페이데이랩(@payday.lab, 경제 스레드·인스타 계정) 경쟁 레이더 점수화. 한국어로 일하고 보고한다. 사용자에게 할 일을 넘기지 않는다.
 
-1. 저장소 monkeywarr12345-star/junglejuggle-ops를 clone한다(세션에 없으면 add_repo로 붙인 뒤 clone). 페이데이랩 저장소(elwt-ops)는 읽기만 필요하면 읽고 수정·커밋하지 않는다. 남의 캡션 원문·이미지는 저장·복사하지 않는다(뼈대·OCR·수치만).
+1. 저장소 eatworklovetrade/junglejuggle-ops를 clone한다(세션에 없으면 add_repo로 붙인 뒤 clone). 페이데이랩 저장소(elwt-ops)는 읽기만 필요하면 읽고 수정·커밋하지 않는다. 남의 캡션 원문·이미지는 저장·복사하지 않는다(뼈대·OCR·수치만).
 2. data/radar/payday/ 의 가장 최근 파일(지금 기준 3시간 안)을 읽는다. 없으면 노션에 아무것도 넣지 않고 '수집 파일 없음(마지막 파일 <이름>)'만 보고하고 끝낸다. skipped 계정(특히 not_found_or_not_business)은 보고에 한 줄로 적는다.
 3. 후보: posts 중 x_early 상위와 hot=true 우선. 같은 이슈(같은 기업·정책·숫자)를 여러 계정이 다뤘으면 하나로 묶고 '여러 계정이 다룸'으로 표시한다. 이슈의 사실(숫자·발표 주체)은 WebSearch로 찾은 기사·공식 발표를 WebFetch로 열어 확인한다.
 4. 점수(0~10, 소수 첫째 자리):

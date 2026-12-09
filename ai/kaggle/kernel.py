@@ -5,7 +5,7 @@ import os, subprocess, json, time, re, difflib, urllib.request, glob, sys, trace
 W, T = "/kaggle/working", "/tmp/jj"
 os.makedirs(T, exist_ok=True)
 os.environ.setdefault("HF_HOME", "/tmp/hf")
-RAW = "https://raw.githubusercontent.com/monkeywarr12345-star/junglejuggle-ops/main/"
+RAW = "https://raw.githubusercontent.com/eatworklovetrade/junglejuggle-ops/main/"
 REEL = "media/ai/2026-11-15-claude-watch/"
 LOG = []
 STEPS = [s.strip() for s in os.environ.get("JJ_STEPS", "tts").split(",")]  # upscale done 11-15 14:39

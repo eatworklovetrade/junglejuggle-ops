@@ -21,7 +21,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = "Mozilla/5.0 (compatible; junglejuggle-render/1.0; +https://github.com/monkeywarr12345-star/junglejuggle-ops)"
+UA = "Mozilla/5.0 (compatible; junglejuggle-render/1.0; +https://github.com/eatworklovetrade/junglejuggle-ops)"
 PHOTO_TYPES = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp"}
 
 

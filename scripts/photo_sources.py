@@ -21,7 +21,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-UA = "junglejuggle-render/1.0 (+https://github.com/monkeywarr12345-star/junglejuggle-ops)"
+UA = "junglejuggle-render/1.0 (+https://github.com/eatworklovetrade/junglejuggle-ops)"
 PHOTO_TYPES = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp"}
 MIN_SIDE = 1000
 OK_WIKI = re.compile(r"^(public domain|pd|cc0|cc[- ]by(-sa)?[- ]?[0-9.]*)", re.I)

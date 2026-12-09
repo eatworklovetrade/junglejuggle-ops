@@ -9,7 +9,7 @@
 
 ## 0. 새 Claude가 처음 할 일 (체크리스트)
 
-1. 운영 저장소 연결: GitHub `monkeywarr12345-star/junglejuggle-ops` (push 권한). `git clone https://github.com/monkeywarr12345-star/junglejuggle-ops`.
+1. 운영 저장소 연결: GitHub `eatworklovetrade/junglejuggle-ops` (push 권한). `git clone https://github.com/eatworklovetrade/junglejuggle-ops`.
 2. `CLAUDE.md`(맨 위 '리브랜딩: @coogle.ai' 절이 최우선) → 이 문서 → `docs/handoff/hook_rules.md`(대본·후킹 규칙집) → `ai/topics.json` → 최근 릴스 폴더 `ai/reels/2026-12-06-claude-wifi-doctor/v2-final/` 순서로 읽기.
 3. 커넥터 연결 확인(아래 2절): Ludyte, Notion, Zorcha, Claude in Chrome(집 Chrome), Higgsfield(선택), Claude Docs.
 4. 예약 작업 3개 다시 만들기(같은 계정이면 이미 있음, 새 계정이면 `docs/handoff/scheduled_tasks.md` 원문으로 다시 생성).
@@ -36,7 +36,7 @@
 
 | 서비스 | 용도 | 연결 정보 / 고정 ID |
 |---|---|---|
-| **GitHub** | 운영 저장소(모든 파일·영상·기록) | `monkeywarr12345-star/junglejuggle-ops` (public). 옛 자료실 `junglegcc/junglegcc.github.io`(노션 표지 배너 올릴 때만) |
+| **GitHub** | 운영 저장소(모든 파일·영상·기록) | `eatworklovetrade/junglejuggle-ops` (public). 옛 자료실 `junglegcc/junglegcc.github.io`(노션 표지 배너 올릴 때만) |
 | **Ludyte** (러다이트) | 흑백 카툰 캐릭터 이미지·5초 클립, 음악(Music Studio), 캐릭터 교체(스턴트) | 커스텀 커넥터 `https://mcp.ludyte.com/mcp`. Pro 구독. 계약 버전 `ludyte.task-agent` 1.22.0. **이미지·업스케일(1080p) 하루 한도 → 09:00 KST 리셋** |
 | **Notion** | 릴스별 자료 페이지(DM 링크 대상) | DB '정글 GCC 자료' `collection://41898083-0424-81f2-ab2d-000b924bd01a`. 공개 주소 형식 `https://observant-kiwi-cfe.notion.site/<id(하이픈 없이)>` (app.notion.com 주소는 쓰지 않음). 행 속성: 상태 '공개', 게시일, 도구, 키워드, **목록 표시 체크 금지**. 기준 페이지 41898083-0424-8114-ae85-dd3d286cdf88 · 41898083-0424-819d-8be1-d60c884c062a |
 | **Zorcha** | 댓글 → DM 자동화 | 커넥터 `https://zorcha.com/mcp`(무료 플랜이라 MCP 생성은 막힘) → **집 Chrome으로** `https://zorcha.com` 먼저 연 뒤 `https://zorcha.com/app/6af6631a8643761109c34a37/automations`. ⚠ WhatsApp 번호 입력 팝업이 뜨면 번호 넣지 말고 X로 닫기 |
@@ -94,7 +94,7 @@
 4. **보드 → 최종**: `v1-board/{index.html,main.js,faces.js}`를 `v2-final/`로 복사. main.js의 `CAPS` 시작 시각(=starts−0.05), `SC` 장면 시작, `DUR`(목소리 끝+0.7~0.8초) 교체. s1 카드의 `rotate(-2deg)` 제거(영상 구멍과 어긋남). index.html `<style>` 앞에 `html.tr .cc{background:transparent!important}html.tr .cc .tag,html.tr .cc .ph{display:none!important}` 추가.
 5. **러다이트 클립 받기**(샌드박스는 러다이트·R2 주소에 직접 못 감 → Chrome 중계):
    - `get_session`으로 runs → `get_runs`로 child run → 결과 R2 주소.
-   - 집 Chrome에서 `https://github.com/monkeywarr12345-star/junglejuggle-ops/upload/main/xfer/<폴더>` 열기 → JS로 빨간 XFER 버튼 추가(`window.open(R2주소,'_blank')`, 창 옵션 없이 — 그래야 탭 그룹에 들어감) → find로 버튼 ref 찾아 클릭 → 새 탭에서 fetch로 blob 받아 `window.opener.postMessage({xfer:[{n,b}]},'https://github.com')` → 원래 탭에서 DataTransfer로 file input에 넣고 'Commit changes' 클릭 → `git pull` → `git mv xfer/<폴더>/*.mp4 …/v2-final/lud/`.
+   - 집 Chrome에서 `https://github.com/eatworklovetrade/junglejuggle-ops/upload/main/xfer/<폴더>` 열기 → JS로 빨간 XFER 버튼 추가(`window.open(R2주소,'_blank')`, 창 옵션 없이 — 그래야 탭 그룹에 들어감) → find로 버튼 ref 찾아 클릭 → 새 탭에서 fetch로 blob 받아 `window.opener.postMessage({xfer:[{n,b}]},'https://github.com')` → 원래 탭에서 DataTransfer로 file input에 넣고 'Commit changes' 클릭 → `git pull` → `git mv xfer/<폴더>/*.mp4 …/v2-final/lud/`.
    - **흑백 카툰인지 꼭 확인**: 가끔 회색 3D 그림체·애플 로고가 나옴(12/7 C·D). 그러면 같은 세션에 "EXACT art style… flat 2D ink line art, pure white background, NO shading/gradients/3D, laptop lid plain no logo"를 넣어 다시 생성(reference_ids에 first_frame 첨부 id).
 6. **clips.json**: 카드 구멍 `rect`(index.html의 `.cc` left/top/width/height), `t0`=장면 시작+data-a, `dur`=다음 장면까지, `ss`(클립 안 시작점), `crop`(1080 기준 정사각형에서 카드 비율로).
 7. **효과음**: `sfx.py`의 `SCS=[…]`(장면 시작)와 장면별 pop/thump/key/ding/boing 큐 수정, `D=`길이.
