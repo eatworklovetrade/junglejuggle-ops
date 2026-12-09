@@ -249,7 +249,7 @@
    "tool": "Claude",
    "keyword": "고수",
    "evidence": "W49 벤치마크 최고 AI 주제: ai.trend.kr '클로드 코드 만든 사람이 직접 이렇게 쓰세요' 40.7x(댓글 8,596) — 내부자(앤트로픽) 앵글(⑨)",
-   "status": "doing",
+   "status": "done",
    "note": "W49 회고 추가. 12/6(일) 후보(일요일 x 1.54 최고 — 가장 센 주제). 공개 영상·글 원문은 쓰지 않고 우리가 직접 따라 해 본 결과로. 출처 공개 자료만, 본인 사진·영상 사용 금지 | 12/8 대화에서 완성: media/ai/2026-12-09-claude-code-creator-way/reel_coogle.mp4(33.7초, 장면 11개·원래 속도로 다시 만듦), 노션 42f98083042481e0b0ced4c880c4602e, DM pending(12/9 12:37 작업)",
    "plan_date": "2026-12-09T18:00:00+09:00",
    "reel": "2026-12-09-claude-code-creator-way",
@@ -262,9 +262,11 @@
    "tool": "Claude",
    "keyword": "한도",
    "evidence": "W49 벤치마크: prompt_what '클로드 한도 끝나면 깔아 둘 도구 3가지' 14.2x·5.7x(키워드 토큰) · roy.branding 컨텍스트 낭비 줄이는 팁 3.5x",
-   "status": "todo",
+   "status": "doing",
    "note": "W49 회고 추가. '2배' 같은 숫자는 실제로 재 보고 맞는 숫자만",
-   "plan_date": "2026-12-10T18:00:00+09:00"
+   "plan_date": "2026-12-10T18:00:00+09:00",
+   "reel": "2026-12-10-claude-limit-save",
+   "publish_at": "2026-12-10T18:00:00+09:00"
   },
   {
    "n": 37,
