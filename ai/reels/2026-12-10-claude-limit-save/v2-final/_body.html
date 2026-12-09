@@ -1,0 +1,81 @@
+<style>
+.bub2{position:absolute;max-width:640px;background:#EBEBEB;border:5px solid var(--ink);border-radius:30px;padding:18px 30px 22px;font-size:42px;font-weight:800;letter-spacing:-.04em}
+.bub2.me{background:#111;color:#fff}
+.meter{position:absolute;left:110px;width:860px;height:64px;border:6px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;box-shadow:8px 8px 0 var(--ink)}
+.meter i{display:block;height:100%;background:#111}
+.mlab{position:absolute;left:110px;font-size:38px;font-weight:900;letter-spacing:-.04em}
+.chatlog{position:absolute;left:90px;width:540px;height:520px;background:#fff;border:6px solid var(--ink);border-radius:30px;box-shadow:12px 12px 0 var(--ink);overflow:hidden}
+.chatlog .ln{height:22px;border-radius:11px;background:#d9d9d9;margin:22px 30px 0}
+.chatlog .ln.s{width:55%}
+.newc{position:absolute;left:680px;width:310px;height:150px;border-radius:30px;background:#111;color:#fff;border:6px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:900;box-shadow:12px 12px 0 #555}
+</style>
+
+<!-- 1 훅: 손해 경고 + 클립 A -->
+<div class="S" id="s1">
+ <div class="kick" style="top:228px">오후만 되면 끝나는 클로드 한도</div>
+ <div class="title" style="top:296px;font-size:100px">쓰는 방식이<br><v>한도</v>를 먹어요</div>
+ <div class="cc" id="c1" style="left:70px;top:660px;width:560px;height:560px"><div class="ph" data-ph="A"></div><div class="tag">러다이트 클립 A</div></div>
+ <div class="card" data-a="0.6" style="left:670px;top:700px;width:340px;padding:30px 26px;text-align:center"><div style="font-size:36px;font-weight:900;color:#666">현재 세션</div><div style="font-size:96px;font-weight:900;line-height:1.05;letter-spacing:-.05em">100%</div><div style="font-size:34px;font-weight:900">한도 도달</div></div>
+ <div class="chip k" data-a="2.6" style="left:670px;top:1110px;font-size:38px;transform:rotate(-3deg)">공식 도움말 기준</div>
+</div>
+
+<!-- 2 ① 질문 몰아서 + 클립 B -->
+<div class="S" id="s2">
+ <div class="title" data-a="0.05" style="top:330px">질문은 <v>한 번에</v> 몰아서</div>
+ <div class="bub2" id="q1" style="left:90px;top:590px">요약해 줘</div>
+ <div class="bub2" id="q2" style="left:90px;top:700px">표로도 만들어 줘</div>
+ <div class="bub2" id="q3" style="left:90px;top:810px">제목도 3개 뽑아 줘</div>
+ <div class="bub2 me" id="q4" style="left:90px;top:600px;width:520px;line-height:1.45">요약해 주고,<br>표로 정리하고,<br>제목도 3개 뽑아 줘</div>
+ <div class="chip" id="x3" style="left:200px;top:1010px;font-size:44px">왕복 3번</div>
+ <div class="chip k" id="x1" style="left:200px;top:1010px;font-size:44px">왕복 1번</div>
+ <div class="cc" id="c2" data-a="0.3" style="left:650px;top:640px;width:360px;height:360px"><div class="ph" data-ph="B"></div><div class="tag">러다이트 클립 B</div></div>
+</div>
+
+<!-- 3 ② 프로젝트 + 클립 C -->
+<div class="S" id="s3">
+ <div class="title" data-a="0.05" style="top:330px">파일은 <v>프로젝트</v>에</div>
+ <div class="cc" id="c3" data-a="0.2" style="left:70px;top:600px;width:480px;height:480px"><div class="ph" data-ph="C"></div><div class="tag">러다이트 클립 C</div></div>
+ <div class="card" data-a="0.6" style="left:600px;top:600px;width:400px;padding:30px 30px 34px">
+  <div style="font-size:38px;font-weight:900;display:flex;align-items:center;gap:14px"><svg viewBox="0 0 100 80" width="62" height="50"><path d="M6 14 H38 L46 24 H94 V74 H6Z" fill="#111" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>프로젝트</div>
+  <div id="f1" style="margin-top:20px;font-size:34px;font-weight:800;border:4px solid #111;border-radius:16px;padding:10px 16px">보고서 양식</div>
+  <div id="f2" style="margin-top:12px;font-size:34px;font-weight:800;border:4px solid #111;border-radius:16px;padding:10px 16px">회사 자료</div></div>
+ <div class="chip k" id="cache3" style="left:600px;top:1010px;font-size:40px;transform:rotate(-2deg)">다시 쓸 때 덜 차감</div>
+</div>
+
+<!-- 4 ③ 대화 길이 -->
+<div class="S" id="s4">
+ <div class="title" data-a="0.05" style="top:330px">긴 대화는 <v>새 대화</v>로</div>
+ <div class="chatlog" id="log4" style="top:600px"><div class="ln"></div><div class="ln s"></div><div class="ln"></div><div class="ln"></div><div class="ln s"></div><div class="ln"></div><div class="ln s"></div><div class="ln"></div><div class="ln"></div><div class="ln s"></div><div class="ln"></div><div class="ln"></div><div class="ln s"></div></div>
+ <div class="card" id="len4" style="left:680px;top:600px;width:310px;padding:26px 20px;text-align:center"><div style="font-size:34px;font-weight:900;color:#666">길수록</div><div style="font-size:70px;font-weight:900">한도 ↑</div></div>
+ <div class="newc" id="new4" style="top:930px">+ 새 대화</div>
+ <div class="chip" id="topic4" style="left:680px;top:1110px;font-size:36px">주제가 바뀌면</div>
+</div>
+
+<!-- 5 저장 + 클립 D -->
+<div class="S" id="sv">
+ <div class="kick" data-a="0">한도 끝나기 전에</div><div class="title" data-a="0.05"><v>저장</v>해 두세요</div>
+ <div class="card" data-a="0.15" style="left:110px;top:640px;width:340px;height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;font-size:48px;font-weight:900"><svg viewBox="0 0 100 120" width="150" height="180"><path d="M15 8 H85 V112 L50 84 L15 112Z" fill="#111" stroke="#111" stroke-width="8" stroke-linejoin="round"/></svg>저장</div>
+ <div class="cc" id="c5" data-a="0.3" style="left:500px;top:620px;width:480px;height:480px"><div class="ph" data-ph="D"></div><div class="tag">러다이트 클립 D</div></div>
+</div>
+
+<!-- 6 CTA -->
+<div class="S" id="s12">
+ <div class="kick" data-a="0">팔로우하고 댓글에</div><div class="title" data-a="0.05"><v>'한도'</v> 남기면</div>
+ <div class="chip" id="fol" style="left:50%;top:640px;font-size:52px;padding:18px 70px;transform:translateX(-50%)">팔로우</div>
+ <div class="card" id="cbox" style="left:90px;top:840px;width:900px;height:150px;display:flex;align-items:center;padding:0 34px;font-size:56px;font-weight:900"><span style="width:84px;height:84px;border-radius:50%;background:#EBEBEB;border:5px solid #111;margin-right:24px;flex:none"></span><span id="typed"></span><span style="display:inline-block;width:5px;height:58px;background:#111;margin-left:6px"></span><span style="margin-left:auto;font-size:36px">게시</span></div>
+</div>
+
+<!-- 7 DM -->
+<div class="S" id="s13">
+ <div class="kick" data-a="0">DM으로 바로</div><div class="title" data-a="0.05"><v>도착!</v></div>
+ <div class="card" id="dm" style="left:110px;top:580px;width:860px;padding:28px 32px;background:#EBEBEB">
+  <div style="display:flex;align-items:center;gap:16px;font-size:32px;font-weight:900"><span style="width:62px;height:62px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px">C</span>coogle.ai<span style="margin-left:auto;font-size:26px;color:#666">방금</span></div>
+  <div style="margin-top:16px;background:#fff;border:5px solid #111;border-radius:22px;padding:16px 24px;font-size:38px;font-weight:900;line-height:1.35">클로드 한도 아끼는 법 정리본이 도착했어요</div></div>
+</div>
+
+<div id="prog"><span class="pd">① 몰아서</span><span class="pd">② 프로젝트</span><span class="pd">③ 새 대화</span></div>
+<div id="cap"><div id="capIn"></div></div>
+<div id="flash"></div>
+<script src="faces.js"></script>
+<script src="main.js"></script>
+</body></html>
