@@ -5,8 +5,10 @@
   "notion": "https://app.notion.com/p/4319808304248144b297ca9c37709853",
   "notion_public": "https://observant-kiwi-cfe.notion.site/4319808304248144b297ca9c37709853",
   "dm_text": "요청하신 '클로드 한도 아끼는 법' 정리본이에요 🎁 아래 버튼을 누르면 남은 양 확인하는 곳, 프로젝트 만드는 순서, 바로 붙여 쓰는 문장이 열려요!",
-  "zorcha": "pending",
+  "zorcha": "live",
   "hook_test": "none",
   "automation_name": "12.10 클로드 한도 아끼는 법 · 한도 → 노션",
-  "publish_at": "2026-12-10T18:00:00+09:00"
+  "publish_at": "2026-12-10T18:00:00+09:00",
+  "zorcha_auto": "12.10 클로드 한도 아끼는 법 · 한도 → 노션",
+  "zorcha_id": "6b1a2976df82525788a44b58"
 }
