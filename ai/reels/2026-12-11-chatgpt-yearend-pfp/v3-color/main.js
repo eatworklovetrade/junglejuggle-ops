@@ -43,7 +43,7 @@ function render(t) {
  document.querySelectorAll('.T,.kick').forEach((e) => (e.style.display = 'none'));
  document.querySelectorAll('.chip[id^=ch_]').forEach((e) => (e.style.opacity = 0));
  const T = $('#' + tid); T.style.display = 'block';
- const tk = prevT === tid ? 1 : bo(seg(lt, 0.0, 0.38), 2.2); T.style.transform = `scale(${lerp(0.6, 1, tk)})`;
+ const tk = (prevT === tid || i === 0) ? 1 : bo(seg(lt, 0.0, 0.38), 2.2); T.style.transform = `scale(${lerp(0.6, 1, tk)})`;
  if (kid) { const K = $('#' + kid); K.style.display = 'block'; }
  if (cid) { const C = $('#' + cid); const base = C.dataset.b ?? (C.dataset.b = C.style.transform || ''); pop(C, lt, ca, base); }
  document.querySelectorAll('.S').forEach((e) => (e.style.display = e.id === id ? 'block' : 'none'));
