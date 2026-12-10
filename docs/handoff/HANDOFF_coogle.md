@@ -25,7 +25,7 @@
 | 소개 3줄 | '🔍 구글링 말고 쿠글링 / 클로드·챗GPT 직접 써 보고 진짜 되는 것만 / 🎁 놓치면 안될 AI 꿀팁 및 트렌드' |
 | 프로필 사진 | 검정 배경 흰 'Coogle' C안 — `brand/coogle/pfp_C.png`, 로고 코드 `brand/coogle/logo_snippet.html`(Inter Display 800, 'C + 테두리 원 + 꽉 찬 원 + gle', 다른 글꼴 금지) |
 | 둘러보기용 개인 인스타 | @wig_glwiggl (운영 계정으로 남의 게시물 둘러보지 않음) |
-| 브라우저 | 집 Chrome만(monkeywarr12345 gmail 로그인). Claude in Chrome에 여러 대 있으면 'Browser 1'(Windows, deviceId d8d49c46-4332-4ce1-b6da-55fdead33640). 회사 노트북 브라우저 금지 |
+| 브라우저 | 집 Chrome만(monkeywarr12345 gmail 로그인). Claude in Chrome에 여러 대 있으면 이름이 'Browser 1'인 것(Windows)만 쓴다 — deviceId는 다시 연결하면 바뀌니 이름으로 고른다(2026-12-10 확인 값 51cff24e-dda8-48dc-8baf-08492b506fe5). 'Browser 2'는 쓰지 않음. 회사 노트북 브라우저 금지 |
 | 게시 | **사용자가 인스타 앱에서 직접** 올림(자동 게시 꺼짐, `pause.json` until 2099). Claude는 영상·표지·캡션·노션·DM까지 |
 | 편성 | 화요일만 쉬고 월·수·목·금·토·일 **18:00** 게시 |
 | 말투 | 화면·캡션·DM 모두 해요체. 대사는 '친구한테 말하듯' 사람 말(가운뎃점 나열·명사 끝맺음 금지) |
