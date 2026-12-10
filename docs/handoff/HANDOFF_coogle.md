@@ -25,7 +25,7 @@
 | 소개 3줄 | '🔍 구글링 말고 쿠글링 / 클로드·챗GPT 직접 써 보고 진짜 되는 것만 / 🎁 놓치면 안될 AI 꿀팁 및 트렌드' |
 | 프로필 사진 | 검정 배경 흰 'Coogle' C안 — `brand/coogle/pfp_C.png`, 로고 코드 `brand/coogle/logo_snippet.html`(Inter Display 800, 'C + 테두리 원 + 꽉 찬 원 + gle', 다른 글꼴 금지) |
 | 둘러보기용 개인 인스타 | @wig_glwiggl (운영 계정으로 남의 게시물 둘러보지 않음) |
-| 브라우저 | 집 Chrome만(monkeywarr12345 gmail 로그인). Claude in Chrome에 여러 대 있으면 'Browser 2'(Windows, deviceId d8d49c46-4332-4ce1-b6da-55fdead33640). 회사 노트북 브라우저 금지 |
+| 브라우저 | 집 Chrome만(monkeywarr12345 gmail 로그인). Claude in Chrome에 여러 대 있으면 'Browser 1'(Windows, deviceId d8d49c46-4332-4ce1-b6da-55fdead33640). 회사 노트북 브라우저 금지 |
 | 게시 | **사용자가 인스타 앱에서 직접** 올림(자동 게시 꺼짐, `pause.json` until 2099). Claude는 영상·표지·캡션·노션·DM까지 |
 | 편성 | 화요일만 쉬고 월·수·목·금·토·일 **18:00** 게시 |
 | 말투 | 화면·캡션·DM 모두 해요체. 대사는 '친구한테 말하듯' 사람 말(가운뎃점 나열·명사 끝맺음 금지) |
@@ -40,7 +40,7 @@
 | **Ludyte** (러다이트) | 흑백 카툰 캐릭터 이미지·5초 클립, 음악(Music Studio), 캐릭터 교체(스턴트) | 커스텀 커넥터 `https://mcp.ludyte.com/mcp`. Pro 구독. 계약 버전 `ludyte.task-agent` 1.22.0. **이미지·업스케일(1080p) 하루 한도 → 09:00 KST 리셋** |
 | **Notion** | 릴스별 자료 페이지(DM 링크 대상) | DB '정글 GCC 자료' `collection://41898083-0424-81f2-ab2d-000b924bd01a`. 공개 주소 형식 `https://observant-kiwi-cfe.notion.site/<id(하이픈 없이)>` (app.notion.com 주소는 쓰지 않음). 행 속성: 상태 '공개', 게시일, 도구, 키워드, **목록 표시 체크 금지**. 기준 페이지 41898083-0424-8114-ae85-dd3d286cdf88 · 41898083-0424-819d-8be1-d60c884c062a |
 | **Zorcha** | 댓글 → DM 자동화 | 커넥터 `https://zorcha.com/mcp`(무료 플랜이라 MCP 생성은 막힘) → **집 Chrome으로** `https://zorcha.com` 먼저 연 뒤 `https://zorcha.com/app/6af6631a8643761109c34a37/automations`. ⚠ WhatsApp 번호 입력 팝업이 뜨면 번호 넣지 말고 X로 닫기 |
-| **Claude in Chrome** | 집 Chrome 조작(Zorcha, 러다이트 결과 받기) | 위 Browser 2 |
+| **Claude in Chrome** | 집 Chrome 조작(Zorcha, 러다이트 결과 받기) | 위 Browser 1 |
 | **Higgsfield** | (예전) 진행자·TTS. 지금은 거의 안 씀 | `https://mcp.higgsfield.ai/mcp`. 잔액 0.18 크레딧 — **크레딧 사용은 사용자 허락 필수, 결제·충전 금지** |
 | **ElevenLabs** | 사용자 본인 목소리 녹음 | 사용자가 직접 만들어서 mp3를 대화에 보냄(파일명 `ElevenLabs_…_30대_한국_남성_개발자_크리에이터_ivc_s50_sim75_v4.mp3`) |
 | **Claude Docs** | 규칙 문서 | 'Coogle 릴스 대본·후킹 규칙집' https://claude.ai/artifact/V4byzW5R1iEedaWEBrM6FS — 저장소 사본 `docs/handoff/hook_rules.md`(문서에 접근 못 하는 Claude는 이걸 읽기) |
