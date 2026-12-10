@@ -1,0 +1,193 @@
+{
+ "collected_at": "2026-12-10T08:53:28+00:00",
+ "collected_kst": "2026-12-10 17:53",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 282,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1453,
+   "new": 4
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 4
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 5
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 1
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 932,
+   "new": 4
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 3
+  }
+ },
+ "items": [
+  {
+   "source": "OpenAI",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "date": "2026-12-09T18:00+00:00",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses t…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "date": "2026-12-09T16:00+00:00",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynam…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How much water and electricity does AI use?",
+   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "date": "2026-12-09T09:00+00:00",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "date": "2026-12-08T18:00+00:00",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defen…"
+  },
+  {
+   "source": "Google AI",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "date": "2026-12-09T22:30+00:00",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+  },
+  {
+   "source": "Google AI",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "date": "2026-12-09T17:00+00:00",
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa."
+  },
+  {
+   "source": "Google AI",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "date": "2026-12-08T17:00+00:00",
+   "summary": "Create and edit images in Google Search with Nano Banana 3."
+  },
+  {
+   "source": "Google AI",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "date": "2026-12-08T17:00+00:00",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics."
+  },
+  {
+   "source": "Gemini",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "date": "2026-12-09T22:30+00:00",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+  },
+  {
+   "source": "Gemini",
+   "title": "7 ways to take the stress out of wedding planning with Gemini",
+   "link": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+   "date": "2026-12-09T17:00+00:00",
+   "summary": "Let Gemini take the stress out of wedding planning."
+  },
+  {
+   "source": "Gemini",
+   "title": "Bringing Nano Banana 3 to Google Flow",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+   "date": "2026-12-08T17:00+00:00",
+   "summary": "Today we're bringing Nano Banana 3 into Google Flow alongside a new image editor and dedicated image editing Flow Tools…"
+  },
+  {
+   "source": "Gemini",
+   "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+   "date": "2026-12-08T17:00+00:00",
+   "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflow…"
+  },
+  {
+   "source": "Gemini",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "date": "2026-12-08T17:00+00:00",
+   "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-tu…"
+  },
+  {
+   "source": "Google DeepMind",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "date": "2026-12-08T14:20+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "date": "2026-12-09T19:14+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "date": "2026-12-09T17:04+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "link": "https://huggingface.co/blog/recall-eval",
+   "date": "2026-12-09T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "link": "https://huggingface.co/blog/allenai/specter3",
+   "date": "2026-12-08T20:06+00:00",
+   "summary": ""
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "Misakago/langcore-live2d-studio",
+   "link": "https://github.com/Misakago/langcore-live2d-studio",
+   "date": "2026-12-09T12:17:22Z",
+   "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, …",
+   "stars": 913
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "DominikScholz/walzer",
+   "link": "https://github.com/DominikScholz/walzer",
+   "date": "2026-12-07T22:52:50Z",
+   "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a smal…",
+   "stars": 664
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "suyash-singh101/fast-dpdfnet",
+   "link": "https://github.com/suyash-singh101/fast-dpdfnet",
+   "date": "2026-12-05T13:20:47Z",
+   "summary": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+   "stars": 620
+  }
+ ]
+}
