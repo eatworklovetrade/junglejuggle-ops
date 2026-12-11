@@ -1,0 +1,271 @@
+{
+ "collected_at": "2026-12-11T10:19:26+00:00",
+ "collected_kst": "2026-12-11 19:19",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 283,
+   "new": 1
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1457,
+   "new": 6
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 6
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 5
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 2
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 935,
+   "new": 8
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 4
+  }
+ },
+ "items": [
+  {
+   "source": "Anthropic",
+   "title": "risk report updates",
+   "link": "https://www.anthropic.com/news/risk-report-updates",
+   "date": "2026-12-11T00:24:09.783Z",
+   "summary": "(제목은 주소에서 만든 것 — 원문 확인 필요)"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Investing in San Francisco",
+   "link": "https://openai.com/index/investing-in-san-francisco-housing",
+   "date": "2026-12-10T15:00+00:00",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Honoring human rights defenders",
+   "link": "https://openai.com/index/honoring-human-rights-defenders",
+   "date": "2026-12-10T14:00+00:00",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Additional privacy information for Australian users",
+   "link": "https://openai.com/policies/au-privacy-information",
+   "date": "2026-12-10T12:00+00:00",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Aust…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Reconstructing molecular structures with AI",
+   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "date": "2026-12-10T08:00+00:00",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks."
+  },
+  {
+   "source": "OpenAI",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "date": "2026-12-09T18:00+00:00",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses t…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "date": "2026-12-09T16:00+00:00",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynam…"
+  },
+  {
+   "source": "Google AI",
+   "title": "New updates to SynthID Detector",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "date": "2026-12-10T17:00+00:00",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API."
+  },
+  {
+   "source": "Google AI",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "date": "2026-12-10T17:00+00:00",
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages."
+  },
+  {
+   "source": "Google AI",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "date": "2026-12-10T17:00+00:00",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations."
+  },
+  {
+   "source": "Google AI",
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "date": "2026-12-10T16:00+00:00",
+   "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directl…"
+  },
+  {
+   "source": "Google AI",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "date": "2026-12-09T22:30+00:00",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+  },
+  {
+   "source": "Google AI",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "date": "2026-12-09T17:00+00:00",
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa."
+  },
+  {
+   "source": "Gemini",
+   "title": "Get more done in Chrome with 3 updates to skills",
+   "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "date": "2026-12-10T18:00+00:00",
+   "summary": "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you."
+  },
+  {
+   "source": "Gemini",
+   "title": "Hand off more to-dos with new connected apps in Gemini.",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+   "date": "2026-12-10T17:00+00:00",
+   "summary": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done."
+  },
+  {
+   "source": "Gemini",
+   "title": "Accurate, robust transcription for real-world audio",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "date": "2026-12-10T17:00+00:00",
+   "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term …"
+  },
+  {
+   "source": "Gemini",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "date": "2026-12-09T22:30+00:00",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+  },
+  {
+   "source": "Gemini",
+   "title": "7 ways to take the stress out of wedding planning with Gemini",
+   "link": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+   "date": "2026-12-09T17:00+00:00",
+   "summary": "Let Gemini take the stress out of wedding planning."
+  },
+  {
+   "source": "Google DeepMind",
+   "title": "Accurate, robust transcription for real-world audio",
+   "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "date": "2026-12-10T17:06+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "date": "2026-12-10T13:59+00:00",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+  },
+  {
+   "source": "Hugging Face",
+   "title": "The Open Data Behind Nemotron Models",
+   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "date": "2026-12-10T19:15+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "date": "2026-12-10T15:05+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "date": "2026-12-10T09:18+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Phonon TTS now speaks 15 languages",
+   "link": "https://huggingface.co/blog/phonon-15-languages",
+   "date": "2026-12-10T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Accelerating Color’s beta development with open models",
+   "link": "https://huggingface.co/blog/color-speech",
+   "date": "2026-12-10T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "date": "2026-12-10T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "date": "2026-12-09T19:14+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "date": "2026-12-09T17:04+00:00",
+   "summary": ""
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "Covex-Code/covex-neuron",
+   "link": "https://github.com/Covex-Code/covex-neuron",
+   "date": "2026-12-05T14:06:06Z",
+   "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+   "stars": 3064
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "51bodila/all-uncensored-ai",
+   "link": "https://github.com/51bodila/all-uncensored-ai",
+   "date": "2026-12-10T16:25:28Z",
+   "summary": "Your own uncensored AI on your computer or phone.",
+   "stars": 2892
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "maobao-ai/banana3-25d-parallax",
+   "link": "https://github.com/maobao-ai/banana3-25d-parallax",
+   "date": "2026-12-09T16:31:18Z",
+   "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth…",
+   "stars": 718
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "RitOnchain/awesome-free-ai-apis",
+   "link": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "date": "2026-12-10T15:21:20Z",
+   "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "stars": 715
+  }
+ ]
+}
