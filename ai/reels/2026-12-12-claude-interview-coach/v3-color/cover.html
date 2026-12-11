@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:#000;overflow:hidden;font-family:Pretendard,'Noto Sans CJK KR',sans-serif}
+#bg{position:absolute;inset:0;background:url(cover_bg.png) center/cover;transform:translateY(170px) scale(1.0);transform-origin:50% 40%}
+#sc{position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(to bottom,rgba(0,0,0,.86) 0,rgba(0,0,0,.7) 430px,rgba(0,0,0,.25) 720px,rgba(0,0,0,0) 900px)}
+#sb{position:absolute;left:0;right:0;bottom:0;height:640px;background:linear-gradient(to top,rgba(0,0,0,.8) 0,rgba(0,0,0,.45) 360px,rgba(0,0,0,0) 640px)}
+.coogle{display:inline-flex;align-items:center;font:800 50px 'Inter Display';letter-spacing:-.044em;color:var(--ink,#111)}
+.coogle .ring{display:inline-block;width:.652em;height:.652em;border:.13em solid currentColor;border-radius:50%;box-sizing:border-box;margin:0 .018em;position:relative;top:.096em}
+.coogle .ring.f{background:currentColor}
+#logo{position:absolute;left:0;right:0;top:268px;display:flex;justify-content:center;--ink:#fff}
+.k{position:absolute;left:0;right:0;top:356px;text-align:center;font-size:46px;font-weight:900;color:#fff;letter-spacing:-.03em;-webkit-text-stroke:8px #111;paint-order:stroke fill}
+.T{position:absolute;left:20px;right:20px;top:420px;text-align:center;font-size:150px;font-weight:900;letter-spacing:-.06em;line-height:1.12;color:#fff;-webkit-text-stroke:18px #111;paint-order:stroke fill;filter:drop-shadow(0 10px 0 rgba(0,0,0,.35))}
+.T v{-webkit-text-stroke:0;color:#111;background:#fff;border-radius:.14em;padding:0 .12em .04em;display:inline-block;transform:rotate(-1.5deg);box-shadow:0 0 0 9px #111}
+.chip{position:absolute;white-space:nowrap;font-size:64px;font-weight:900;letter-spacing:-.04em;padding:16px 44px 22px;border-radius:999px;border:8px solid #111;box-shadow:10px 10px 0 #111}
+</style></head><body>
+<div id="bg"></div><div id="sc"></div><div id="sb"></div>
+<div id="logo"><span class="coogle">C<span class="ring"></span><span class="ring f"></span>gle</span></div>
+<div class="k">면접은 예상 질문 말고</div>
+<div class="T" style="font-size:146px;top:450px"><v>꼬리 질문</v>에서<br>떨어져요</div>
+<div class="chip" style="right:50px;top:1330px;background:#FF4B3E;color:#fff;transform:rotate(4deg)">면접관 3명 전원 ✕</div>
+<div class="chip" style="left:50%;top:1500px;background:#fff;color:#111;transform:translateX(-50%)">무료 클로드로 미리 맞아 보기</div>
+<script>document.fonts.ready.then(()=>{const i=new Image();i.onload=()=>window.__ready=true;i.src='cover_bg.png'})</script></body></html>
