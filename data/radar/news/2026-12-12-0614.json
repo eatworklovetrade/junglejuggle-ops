@@ -1,0 +1,203 @@
+{
+ "collected_at": "2026-12-11T21:14:19+00:00",
+ "collected_kst": "2026-12-12 06:14",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 283,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1459,
+   "new": 6
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 5
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 4
+  },
+  "Google DeepMind": {
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 937,
+   "new": 8
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 0
+  }
+ },
+ "items": [
+  {
+   "source": "OpenAI",
+   "title": "Introducing GPT‑6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "date": "2026-12-11T19:00+00:00",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "date": "2026-12-11T00:00+00:00",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Investing in San Francisco",
+   "link": "https://openai.com/index/investing-in-san-francisco-housing",
+   "date": "2026-12-10T15:00+00:00",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Honoring human rights defenders",
+   "link": "https://openai.com/index/honoring-human-rights-defenders",
+   "date": "2026-12-10T14:00+00:00",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Additional privacy information for Australian users",
+   "link": "https://openai.com/policies/au-privacy-information",
+   "date": "2026-12-10T12:00+00:00",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Aust…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Reconstructing molecular structures with AI",
+   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "date": "2026-12-10T08:00+00:00",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks."
+  },
+  {
+   "source": "Google AI",
+   "title": "New updates to SynthID Detector",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "date": "2026-12-10T17:00+00:00",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API."
+  },
+  {
+   "source": "Google AI",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "date": "2026-12-10T17:00+00:00",
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages."
+  },
+  {
+   "source": "Google AI",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "date": "2026-12-10T17:00+00:00",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations."
+  },
+  {
+   "source": "Google AI",
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "date": "2026-12-10T16:00+00:00",
+   "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directl…"
+  },
+  {
+   "source": "Google AI",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "date": "2026-12-09T22:30+00:00",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+  },
+  {
+   "source": "Gemini",
+   "title": "Get more done in Chrome with 3 updates to skills",
+   "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "date": "2026-12-10T18:00+00:00",
+   "summary": "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you."
+  },
+  {
+   "source": "Gemini",
+   "title": "Hand off more to-dos with new connected apps in Gemini.",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+   "date": "2026-12-10T17:00+00:00",
+   "summary": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done."
+  },
+  {
+   "source": "Gemini",
+   "title": "Accurate, robust transcription for real-world audio",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "date": "2026-12-10T17:00+00:00",
+   "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term …"
+  },
+  {
+   "source": "Gemini",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "date": "2026-12-09T22:30+00:00",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "link": "https://huggingface.co/blog/training-swarms-part-2",
+   "date": "2026-12-11T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "link": "https://huggingface.co/blog/hf-s3ream",
+   "date": "2026-12-11T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "The Open Data Behind Nemotron Models",
+   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "date": "2026-12-10T19:15+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "date": "2026-12-10T15:05+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "date": "2026-12-10T09:18+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Phonon TTS now speaks 15 languages",
+   "link": "https://huggingface.co/blog/phonon-15-languages",
+   "date": "2026-12-10T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Accelerating Color’s beta development with open models",
+   "link": "https://huggingface.co/blog/color-speech",
+   "date": "2026-12-10T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "date": "2026-12-10T00:00+00:00",
+   "summary": ""
+  }
+ ]
+}
