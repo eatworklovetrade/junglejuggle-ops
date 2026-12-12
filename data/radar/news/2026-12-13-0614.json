@@ -1,0 +1,93 @@
+{
+ "collected_at": "2026-12-12T21:14:27+00:00",
+ "collected_kst": "2026-12-13 06:14",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 283,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1459,
+   "new": 2
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 1
+  },
+  "Google DeepMind": {
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 937,
+   "new": 2
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 2
+  }
+ },
+ "items": [
+  {
+   "source": "OpenAI",
+   "title": "Introducing GPT‑6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "date": "2026-12-11T19:00+00:00",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "date": "2026-12-11T00:00+00:00",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber."
+  },
+  {
+   "source": "Gemini",
+   "title": "14 of the top Nano Banana trends of 2026",
+   "link": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+   "date": "2026-12-11T17:00+00:00",
+   "summary": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and trave…"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "link": "https://huggingface.co/blog/training-swarms-part-2",
+   "date": "2026-12-11T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "link": "https://huggingface.co/blog/hf-s3ream",
+   "date": "2026-12-11T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "ACE-Music/ACE-Music-V1-Flash",
+   "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "date": "2026-12-11T04:21:45Z",
+   "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play.",
+   "stars": 1189
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "51bodila/awesome-chatgpt-trading",
+   "link": "https://github.com/51bodila/awesome-chatgpt-trading",
+   "date": "2026-12-11T21:31:11Z",
+   "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, Trad…",
+   "stars": 810
+  }
+ ]
+}
