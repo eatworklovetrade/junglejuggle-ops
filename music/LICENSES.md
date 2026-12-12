@@ -5,12 +5,12 @@ CC BY/BY-SA 곡은 캡션에 크레딧(곡명 - 아티스트, 라이선스)을 �
 
 | 파일 | 곡 | 아티스트 | 라이선스 | 원본 | 추가일 |
 | --- | --- | --- | --- | --- | --- |
+| music/library/upbeat/caroline-the-game-6910f8.mp3 | The Game | Caroline | CC BY-SA 3.0 | https://www.jamendo.com/track/1504822 | 2026-12-12 |
 | music/library/upbeat/caroline-so-high-dc500b.mp3 | So High | Caroline | CC BY 3.0 | https://www.jamendo.com/track/1533251 | 2026-11-21 |
 | music/library/upbeat/tryad-alone-648616.mp3 | Alone | Tryad | CC BY-SA 2.5 | https://www.jamendo.com/track/26738 | 2026-11-14 |
 | music/library/upbeat/devon-elizabeth-nothing-new-bf7d0f.mp3 | Nothing New | Devon Elizabeth | CC BY 3.0 | https://www.jamendo.com/track/1227192 | 2026-11-14 |
 | music/library/upbeat/david-amber-i-luv-it-feat-ashley-jana-421431.mp3 | i LuV iT (feat. Ashley Jana) | David Amber | CC BY 3.0 | https://www.jamendo.com/track/1243461 | 2026-11-14 |
 | music/library/upbeat/lawrence-beamen-looking-for-me-08fbf0.mp3 | Looking For Me | LAWRENCE BEAMEN | CC BY-SA 3.0 | https://www.jamendo.com/track/1439531 | 2026-11-14 |
-| music/library/upbeat/urtzi-azkue-tell-me-feat-khaoula-bouchkhi-43db0f.mp3 | Tell Me (feat Khaoula Bouchkhi) | Urtzi Azkue | CC BY-SA 3.0 | https://www.jamendo.com/track/508903 | 2026-11-14 |
 | music/library/upbeat/felixjd-make-believe-aa349a.mp3 | Make Believe | Felixjd | CC BY 3.0 | https://www.jamendo.com/track/366748 | 2026-11-09 |
 | music/library/upbeat/manhat10-dreams-822c17.mp3 | Dreams | Manhat10 | CC BY 3.0 | https://www.jamendo.com/track/1215808 | 2026-11-09 |
 | music/library/upbeat/neon-niteclub-i-want-you-d485c8.mp3 | I Want You | Neon NiteClub | CC BY-SA 3.0 | https://www.jamendo.com/track/1187780 | 2026-11-09 |
@@ -32,6 +32,8 @@ CC BY/BY-SA 곡은 캡션에 크레딧(곡명 - 아티스트, 라이선스)을 �
 | music/library/upbeat/hasenchat-all-my-life-male-pop-mix-d42ba7.mp3 | All my Life ( Male Pop Mix ) | Hasenchat | CC BY-SA 3.0 | https://www.jamendo.com/track/1270845 | 2026-11-08 |
 | music/library/upbeat/seth-power-only-life-68e7d5.mp3 | Only Life | Seth Power | CC BY 3.0 | https://www.jamendo.com/track/1483589 | 2026-11-08 |
 | music/library/upbeat/lilly-wolf-nightmare-277a3b.mp3 | Nightmare | Lilly Wolf | CC BY 3.0 | https://www.jamendo.com/track/1093610 | 2026-11-08 |
+| music/library/tense/jonathan-dimmel-my-thoughts-5bd294.mp3 | My Thoughts | Jonathan Dimmel | CC BY-SA 3.0 | https://www.jamendo.com/track/938330 | 2026-12-12 |
+| music/library/tense/non-camera-to-be-alive-9ce1f1.mp3 | To Be Alive | Non Camera | CC BY 3.0 | https://www.jamendo.com/track/1111315 | 2026-12-12 |
 | music/library/tense/josh-woodward-insomnia-e0dbc1.mp3 | Insomnia | Josh Woodward | CC BY 3.0 | https://www.jamendo.com/track/78306 | 2026-11-21 |
 | music/library/tense/devon-elizabeth-like-a-sigh-5fd0b5.mp3 | Like A Sigh | Devon Elizabeth | CC BY 3.0 | https://www.jamendo.com/track/1227194 | 2026-11-21 |
 | music/library/tense/tryad-i-see-7a9ce3.mp3 | I see | Tryad | CC BY-SA 2.0 | https://www.jamendo.com/track/774 | 2026-11-21 |
@@ -44,8 +46,6 @@ CC BY/BY-SA 곡은 캡션에 크레딧(곡명 - 아티스트, 라이선스)을 �
 | music/library/tense/kidd-young-paradise-featuring-scolla-cbb641.mp3 | Paradise (Featuring Scolla) | Kidd Young | CC BY-SA 3.0 | https://www.jamendo.com/track/1157594 | 2026-11-14 |
 | music/library/tense/zero-project-pass-me-by-feat-konnie-689ae5.mp3 | Pass me by (feat. Konnie) | zero-project | CC BY 3.0 | https://www.jamendo.com/track/2250638 | 2026-11-14 |
 | music/library/tense/jason-silver-bye-bye-love-b31628.mp3 | Bye Bye Love | Jason Silver | CC BY-SA 3.0 | https://www.jamendo.com/track/398186 | 2026-11-14 |
-| music/library/tense/finn-anderson-some-days-99134a.mp3 | Some Days | Finn Anderson | CC BY 3.0 | https://www.jamendo.com/track/1442650 | 2026-11-14 |
-| music/library/tense/dj-fubu-g-our-fubu-g-09-fubu-entre-nos-9e0449.mp3 | 09 Fubu - Entre Nos | Dj Fubu G our Fubu G | CC BY-SA 3.0 | https://www.jamendo.com/track/1172514 | 2026-11-14 |
 | music/library/tense/melanie-ungar-what-is-love-7872ad.mp3 | What Is Love | Melanie Ungar | CC BY 3.0 | https://www.jamendo.com/track/1204669 | 2026-11-09 |
 | music/library/tense/chaz-robinson-love-will-come-back-again-f6eb10.mp3 | Love Will Come Back Again | Chaz Robinson | CC BY-SA 3.0 | https://www.jamendo.com/track/1141572 | 2026-11-09 |
 | music/library/tense/modern-pitch-boys-girls-toys-words-fb1ecf.mp3 | Boys, Girls, Toys & Words | Modern Pitch | CC BY-SA 3.0 | https://www.jamendo.com/track/1165005 | 2026-11-09 |
