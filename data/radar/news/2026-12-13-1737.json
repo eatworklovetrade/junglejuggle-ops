@@ -1,0 +1,56 @@
+{
+ "collected_at": "2026-12-13T08:37:48+00:00",
+ "collected_kst": "2026-12-13 17:37",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 283,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1459,
+   "new": 1
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 1
+  },
+  "Google DeepMind": {
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 937,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 0
+  }
+ },
+ "items": [
+  {
+   "source": "OpenAI",
+   "title": "Introducing GPT‑6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "date": "2026-12-11T19:00+00:00",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+   "source": "Gemini",
+   "title": "14 of the top Nano Banana trends of 2026",
+   "link": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+   "date": "2026-12-11T17:00+00:00",
+   "summary": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and trave…"
+  }
+ ]
+}
