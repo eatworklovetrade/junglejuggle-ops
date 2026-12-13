@@ -8,5 +8,7 @@
   "automation_name": "12.14 사진 폴더 정리 · 앨범 → 노션",
   "hook_test": "none",
   "publish_at": "2026-12-14T18:00:00+09:00",
-  "zorcha": "pending"
+  "zorcha": "live",
+  "zorcha_auto": "12.14 사진 폴더 정리 · 앨범 → 노션",
+  "zorcha_id": "6b1f2f452d775b07c7b999d4"
 }
