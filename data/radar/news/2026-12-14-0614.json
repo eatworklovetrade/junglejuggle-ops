@@ -1,0 +1,41 @@
+{
+ "collected_at": "2026-12-13T21:14:07+00:00",
+ "collected_kst": "2026-12-14 06:14",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 283,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1459,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Google DeepMind": {
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 937,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 0
+  }
+ },
+ "items": []
+}
