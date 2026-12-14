@@ -7,3 +7,8 @@
 - 조립: shots.json(컷별 말 구간 sa/sb는 스펙트로그램으로 확인) → build3.py plan/video/mix, 오버레이 overlay2.html + render2.js.
 - 배경음: 러다이트 Music Studio 연주곡 'Coogle and Nyang'(피치카토·우쿨렐레·마림바), -26 LUFS 덕킹, 최종 -14 LUFS.
 - 확인 못 한 것: 소리(대사 발음·목소리 톤)는 귀로 확인하지 못함. 스펙트로그램으로 말소리 구간만 확인.
+
+## v2 목소리 수정(2026-12-14 15:56 사용자 지적: 쿠글 목소리가 컷마다 다름, 냥 목소리가 너무 남성적 → 짱구 느낌)
+- 쿠글: 첫 컷(S1) 대사 음성을 잘라 voice_timbre로 올리고(vref/coogle_voice.wav), 쿠글 컷 S3·S4·S6을 그 목소리로 다시 뽑음(C3·C4·C6). 음높이 중앙값 S1 533Hz → 새 컷 516Hz(이전 254~372Hz).
+- 냥: '장난스러운 다섯 살 꼬마, 살짝 쉰 코맹맹이, 느릿한 놀리는 말투, 어른 남자 아님'으로 N2를 먼저 뽑고(131Hz → 302Hz), 그 음성을 voice_timbre(vref/nyang_voice.wav)로 올려 N5·N7·N8을 같은 목소리로 맞춤(286~302Hz).
+- 업로드는 Chrome에서 mcp.ludyte.com 페이지를 열고 raw.githubusercontent 파일을 받아 upload_url로 PUT(샌드박스는 그 호스트가 막혀 있음).
