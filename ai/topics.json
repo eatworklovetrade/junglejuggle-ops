@@ -531,6 +531,28 @@
    "status": "todo",
    "plan_date": null,
    "note": "W51 회고 추가(시즌, 도구 교대). '망가지는 결과 → 고치기' 틀: 무너지는 계획표 → 챗GPT가 주간 점검·작게 쪼개기. 무료 챗GPT에서 되는 기능만 2026-12-14 사용자 결정으로 날짜 해제 — 레이더 후보가 없을 때만 쓰는 예비 주제"
+  },
+  {
+   "n": 47,
+   "slug": "gov-ai-free",
+   "title": "정부 AI 3종(에이닷올·톡톡박사·이음큐브) 전 국민 무료",
+   "status": "todo",
+   "plan_date": "2026-12-16T18:00:00+09:00",
+   "user_fixed": true,
+   "source": "radar",
+   "radar": "https://app.notion.com/p/43598083042481e395e5ff92b1480350",
+   "note": "2026-12-14 사용자 지시: 12/15 공개 후 쏟아지는 영상 중 가장 터진 것을 기준으로 12/15 저녁에 제작 시작(08:47 준비 작업은 손대지 않음)"
+  },
+  {
+   "n": 48,
+   "slug": "claude-superpowers",
+   "title": "클로드가 '다 됐어요' 하고 반만 해 놨다면, 무료 플러그인 슈퍼파워즈",
+   "status": "todo",
+   "plan_date": "2026-12-17T18:00:00+09:00",
+   "user_fixed": true,
+   "source": "radar",
+   "radar": "https://app.notion.com/p/4359808304248193aef7f6cbe6e70599",
+   "note": "2026-12-14 사용자 지정 목요일 주제"
   }
  ]
 }
