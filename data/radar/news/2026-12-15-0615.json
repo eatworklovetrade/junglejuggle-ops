@@ -1,0 +1,86 @@
+{
+ "collected_at": "2026-12-14T21:15:16+00:00",
+ "collected_kst": "2026-12-15 06:15",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 283,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1462,
+   "new": 3
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 2
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 937,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 1
+  }
+ },
+ "items": [
+  {
+   "source": "OpenAI",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "link": "https://openai.com/index/norad-tracks-santa-2026",
+   "date": "2026-12-14T20:00+00:00",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Meet Skydive",
+   "link": "https://openai.com/index/meet-skydive",
+   "date": "2026-12-14T18:00+00:00",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time."
+  },
+  {
+   "source": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "date": "2026-12-14T00:00+00:00",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the w…"
+  },
+  {
+   "source": "Gemini",
+   "title": "Meet the new Gemini agent, built to stay steps ahead",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "date": "2026-12-14T17:00+00:00",
+   "summary": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in sel…"
+  },
+  {
+   "source": "Gemini",
+   "title": "The biggest upgrade to Gemini Live yet",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "date": "2026-12-14T17:00+00:00",
+   "summary": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent."
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "papapitufo/atlas",
+   "link": "https://github.com/papapitufo/atlas",
+   "date": "2026-12-07T16:42:54Z",
+   "summary": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+   "stars": 826
+  }
+ ]
+}
