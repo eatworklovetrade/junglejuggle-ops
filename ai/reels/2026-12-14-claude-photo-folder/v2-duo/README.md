@@ -12,3 +12,9 @@
 - 쿠글: 첫 컷(S1) 대사 음성을 잘라 voice_timbre로 올리고(vref/coogle_voice.wav), 쿠글 컷 S3·S4·S6을 그 목소리로 다시 뽑음(C3·C4·C6). 음높이 중앙값 S1 533Hz → 새 컷 516Hz(이전 254~372Hz).
 - 냥: '장난스러운 다섯 살 꼬마, 살짝 쉰 코맹맹이, 느릿한 놀리는 말투, 어른 남자 아님'으로 N2를 먼저 뽑고(131Hz → 302Hz), 그 음성을 voice_timbre(vref/nyang_voice.wav)로 올려 N5·N7·N8을 같은 목소리로 맞춤(286~302Hz).
 - 업로드는 Chrome에서 mcp.ludyte.com 페이지를 열고 raw.githubusercontent 파일을 받아 upload_url로 PUT(샌드박스는 그 호스트가 막혀 있음).
+
+## 다음 릴스에서 재사용할 러다이트 자산
+- 쿠글 기준 그림 asset 547b6869-e9fd-4078-970b-33d187e881a6, 냥 기준 그림 asset 3c46e932-1d67-4b87-b317-0f16c6b7e6de (새 세션에 attach_session_asset role=identity)
+- 목소리 기준: 쿠글 asset 10f57175-bcfc-4cdc-a3f3-01d7293d54a6, 냥 asset a2097216-b863-4d9d-883a-4eaab2fd9538 (role=voice_timbre로 붙이고 프롬프트에 'use EXACTLY the same voice as the attached voice reference audio'). 새 세션에 안 붙으면 vref/*.wav를 create_session_upload로 다시 올린다(Chrome에서 mcp.ludyte.com 페이지 → raw.githubusercontent에서 받아 PUT).
+- 샷 요청: duration 5~7, 9:16, native_high, upscale=false, audio_policy 생략(대사 소리 필요), 한국어 대사를 따옴표로 넣고 'mouth in sync', 'Only X speaks'.
+- 배경음 src/bgm_animals2.m4a(Coogle and Nyang 2).
