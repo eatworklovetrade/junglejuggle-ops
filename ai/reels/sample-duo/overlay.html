@@ -1,0 +1,147 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/jua/index.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:Pretendard,'Noto Sans CJK KR',sans-serif;color:#111;-webkit-font-smoothing:antialiased}
+.abs{position:absolute}.c{left:0;width:1080px;display:flex;justify-content:center}
+.jua{font-family:Jua,Pretendard,sans-serif}
+.coogle{display:inline-flex;align-items:center;font:800 46px 'Inter Display',Inter;letter-spacing:-.044em}
+.coogle .ring{display:inline-block;width:.652em;height:.652em;border:.13em solid currentColor;border-radius:50%;margin:0 .018em;position:relative;top:.096em}
+.coogle .ring.f{background:currentColor}
+/* ---------- t1 / t2 : full-frame video ---------- */
+.full #shade{top:0;left:0;width:1080px;height:760px;background:linear-gradient(#000c 0%,#0008 45%,#0000 100%)}
+.full #logo{top:150px;color:#fff}
+.full #title{top:232px;flex-direction:column;align-items:center;gap:6px;font-weight:900;color:#fff;line-height:1.08;text-align:center}
+.full #title .l1{font-size:92px;-webkit-text-stroke:14px #111;paint-order:stroke fill}
+.full #title .l2{font-size:132px;-webkit-text-stroke:16px #111;paint-order:stroke fill}
+.full #title .box{background:#FF4B3E;color:#fff;-webkit-text-stroke:0;padding:0 22px;border-radius:18px;border:7px solid #111;display:inline-block;transform:rotate(-3deg);margin-left:10px}
+.full #prompt{top:545px}
+.full #prompt .card{background:#fff;border:7px solid #111;border-radius:30px;box-shadow:10px 10px 0 #111;padding:16px 38px 20px;text-align:center}
+.full #prompt .k{font:800 34px Pretendard;color:#666}
+.full #prompt .v{font-size:84px;line-height:1.1}
+.full #stamp{top:712px;left:80px;font-size:70px;background:#22B866;color:#fff;border:7px solid #111;border-radius:20px;padding:4px 26px;box-shadow:8px 8px 0 #111}
+.full #sub{top:1440px}
+.sub1{position:relative;background:#fff;border:7px solid #111;border-radius:34px;box-shadow:10px 10px 0 #111;padding:22px 44px 24px;font-size:72px;line-height:1.18;text-align:center;max-width:980px}
+.sub1 .who{position:absolute;top:-46px;left:36px;font-size:44px;border:6px solid #111;border-radius:999px;padding:0 26px;line-height:1.45}
+.who.h{background:#FFD43B}.who.g{background:#A9C4E4}
+.hl{background:#FFE14D;border-radius:12px;padding:0 10px}
+.full #cta{top:250px;flex-direction:column;align-items:center;gap:26px}
+.cta .row{display:flex;align-items:center;gap:22px;background:#fff;border:7px solid #111;border-radius:999px;box-shadow:10px 10px 0 #111;padding:16px 26px 16px 34px;font-size:62px}
+.cta .btn{font-size:50px;border-radius:999px;padding:6px 34px;border:6px solid #111;background:#2F7BFF;color:#fff}
+.cta .btn.on{background:#fff;color:#111}
+.cta .inp{min-width:330px;border:5px solid #111;border-radius:22px;padding:2px 26px;background:#F4F4F4}
+.cta .send{width:76px;height:76px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font:900 46px Pretendard}
+.cta .sulk{font-size:76px;background:#FF4B3E;color:#fff;border:7px solid #111;border-radius:24px;padding:4px 34px;box-shadow:10px 10px 0 #111}
+/* ---------- t3 : flat dark skit ---------- */
+.t3 #logo{top:150px;color:#fff}
+.t3 #chip{top:322px;left:56px;font-size:66px;background:#151515;color:#fff;border:6px solid #F26B3A;padding:6px 26px 2px;transform:rotate(-2deg);box-shadow:8px 8px 0 #0008}
+.t3 #chip b{color:#FFD43B;font-weight:400}
+.t3 #stage{top:450px}
+.pol{background:#FBF7EE;border:6px solid #151515;padding:26px 26px 18px;box-shadow:12px 12px 0 #0007;text-align:center;width:500px}
+.pol .ph{height:360px;background:#D9E7EF;display:flex;align-items:center;justify-content:center;font-size:230px;position:relative;overflow:hidden}
+.pol .cap{font-size:62px;margin-top:12px}
+.pol .bad{color:#E8372C}.pol .good{color:#169B52}
+.finger{position:absolute;font-size:120px;top:6px;right:54px;transform:rotate(24deg)}
+.phone{width:640px;background:#fff;border:8px solid #151515;border-radius:54px;box-shadow:12px 12px 0 #0007;padding:26px 30px 30px}
+.phone .hd{display:flex;align-items:center;gap:14px;font:800 40px Pretendard;color:#333;padding-bottom:16px;border-bottom:4px solid #eee}
+.phone .dot{width:34px;height:34px;border-radius:50%;background:conic-gradient(#4E8DF5,#9B72F2,#E8677A,#4E8DF5)}
+.phone .msg{margin-top:22px;background:#F1F3F6;border-radius:28px;padding:20px 26px;font:600 38px Pretendard;color:#555;line-height:1.35}
+.phone .inp{margin-top:20px;border:5px solid #151515;border-radius:28px;padding:16px 24px;font-size:66px;min-height:118px;display:flex;align-items:center;gap:6px}
+.cur{display:inline-block;width:6px;height:64px;background:#151515}
+.t3 #sub{top:1530px;gap:12px;flex-wrap:wrap;padding:0 60px}
+.wchip{font-size:68px;background:#F26B3A;color:#fff;border:5px solid #151515;padding:2px 20px 0;box-shadow:6px 6px 0 #0008}
+.wchip.g{background:#fff;color:#151515}
+.t3 #cta{top:470px;flex-direction:column;align-items:center;gap:30px}
+.t3 #dim{top:0;left:0;width:1080px;height:1920px;background:#000a}
+/* ---------- t4 : cream explainer ---------- */
+.t4 #grid{top:0;left:0;width:1080px;height:1920px;background-image:linear-gradient(#7a5a3a14 2px,transparent 2px),linear-gradient(90deg,#7a5a3a14 2px,transparent 2px);background-size:60px 60px}
+.t4 #logo{top:150px;color:#3B2A22}
+.t4 #tcard{top:226px}
+.t4 #tcard .card{width:940px;background:#3B2A22;border-radius:34px;padding:22px 30px 26px;text-align:center;box-shadow:0 12px 0 #2a1d17}
+.t4 #tcard .k{font:800 34px Pretendard;color:#F7B733;letter-spacing:.02em}
+.t4 #tcard .l1{font-size:86px;color:#fff;line-height:1.12}
+.t4 #tcard .l2{font-size:86px;color:#F7B733;line-height:1.12}
+.t4 #stage{top:520px}
+.t4 .pol{width:420px;padding:18px 18px 10px;border-color:#3B2A22;box-shadow:0 10px 0 #3B2A2233}
+.t4 .pol .ph{height:158px;font-size:118px}.t4 .pol .cap{font-size:42px;margin-top:2px}
+.t4 .finger{font-size:76px;right:70px;top:2px}
+.t4 .phone{width:820px;border-color:#3B2A22;border-radius:40px;padding:18px 26px 22px;box-shadow:0 10px 0 #3B2A2233}
+.t4 .phone .msg{display:none}.t4 .phone .hd{font-size:34px;padding-bottom:10px}
+.t4 .phone .inp{font-size:62px;min-height:104px;margin-top:14px;border-color:#3B2A22}
+.t4 #sub{top:806px}
+.band{background:#241812;color:#fff;font-size:62px;padding:8px 34px 4px;border-radius:14px;line-height:1.2;text-align:center}
+.band .y{color:#F7B733}
+.t4 #cta{top:490px;flex-direction:column;align-items:center;gap:12px}
+.t4 .cta .row{font-size:46px;padding:6px 18px 6px 26px;border-width:6px;border-color:#3B2A22;box-shadow:0 8px 0 #3B2A2233}
+.t4 .cta .btn{font-size:38px;padding:2px 28px}.t4 .cta .sulk{font-size:44px;padding:0 26px;border-width:5px;box-shadow:0 8px 0 #3B2A2233}
+.t4 .cta .send{width:58px;height:58px;font-size:34px}.t4 .finger{font-size:64px}
+</style></head><body>
+<div id="root"></div>
+<script src="timing.js"></script>
+<script>
+const q=new URLSearchParams(location.search);const TYPE=q.get('type')||'t1';const T=window.TIMING[TYPE];
+const full=(TYPE==='t1'||TYPE==='t2');document.body.className=(full?'full ':'')+TYPE;
+const LOGO='<span class="coogle">C<span class="ring"></span><span class="ring f"></span>gle</span>';
+const CTA=`<div id="cta" class="abs c cta jua"><div class="row" id="r1"><span>@coogle.ai</span><span class="btn" id="fbtn">팔로우</span></div>
+<div class="row" id="r2"><span>댓글</span><span class="inp"><span id="ctyp"></span><span class="cur" id="ccur" style="height:56px;vertical-align:-8px"></span></span><span class="send">↑</span></div>
+<div class="sulk" id="sulk">안 달면 삐짐</div></div>`;
+const POL=`<div class="pol jua" id="pol"><div class="ph"><span>🖐</span><span class="finger" id="fx">☝</span></div><div class="cap bad" id="pcap">손가락 6개?!</div></div>`;
+const PHONE=`<div class="phone jua" id="phone"><div class="hd"><span class="dot"></span>Gemini</div><div class="msg">사진 합성해 줘 + 맨 끝에 한 줄</div><div class="inp"><span id="typ"></span><span class="cur" id="cur"></span></div></div>`;
+const R=document.getElementById('root');
+if(full){R.innerHTML=`<div id="shade" class="abs"></div><div id="logo" class="abs c">${LOGO}</div>
+<div id="title" class="abs c"><div class="l1">AI로 합성했더니</div><div class="l2">손가락이<span class="box">6개?!</span></div></div>
+<div id="stamp" class="abs jua">해결!</div>
+<div id="prompt" class="abs c"><div class="card"><div class="k">제미나이에 이 한 줄</div><div class="v jua"><span id="typ"></span><span class="cur" id="cur" style="height:74px;vertical-align:-8px"></span></div></div></div>
+${CTA}<div id="sub" class="abs c jua"></div>`;}
+else if(TYPE==='t3'){R.innerHTML=`<div id="logo" class="abs c">${LOGO}</div><div id="chip" class="abs jua">합성하면 <b>손가락 6개</b>?!</div>
+<div id="stage" class="abs c">${POL}${PHONE}</div><div id="dim" class="abs"></div>${CTA}<div id="sub" class="abs c jua"></div>`;}
+else{R.innerHTML=`<div id="grid" class="abs"></div><div id="logo" class="abs c">${LOGO}</div>
+<div id="tcard" class="abs c"><div class="card jua"><div class="k">제미나이 사진 합성</div><div class="l1">손가락 6개 나올 때</div><div class="l2">이 한 줄이면 끝</div></div></div>
+<div id="stage" class="abs c">${POL}${PHONE}</div>${CTA}<div id="sub" class="abs c jua"></div>`;}
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const back=x=>{x=cl(x);const c=1.70158*1.3;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+// pop: visible in [a,b); scale-in over .22s
+function pop(el,t,a,b,rot=0,extra=''){if(!el)return;if(t<a||t>=b){el.style.opacity=0;return}const s=back((t-a)/.22);el.style.opacity=1;el.style.transform=`scale(${s}) rotate(${rot}deg) ${extra}`}
+const PROMPT='손은 그대로 둬';
+const SUBS=[['L1','h','글아! 합성했더니<br>손가락이 <span class="hl">여섯 개</span>야!',2.99,['글아!','합성했더니','손가락이','여섯 개야!']],
+['L2','g','제미나이한테<br><span class="hl">\'손은 그대로 둬\'</span> 한 줄 붙여.',3.4,['제미나이한테','\'손은 그대로 둬\'','한 줄 붙여.']],
+['L3','h','헐, <span class="hl">됐다!</span>',1.34,['헐,','됐다!']],
+['L4a','g','팔로우하고<br>댓글에 <span class="hl">\'합성\'</span>.',1.96,['팔로우하고','댓글에','\'합성\'.']],
+['L4b','g','안 달면 <span class="hl">삐짐.</span>',1.5,['안 달면','삐짐.']]];
+window.seek=function(t){
+  const cta0=T.L4a, tip0=T.L2+0.7, ok0=T.L3+0.35;
+  // subtitles
+  let cur=null;for(const s of SUBS){const a=T[s[0]];if(t>=a-0.02&&t<a+s[3]+0.12)cur=s}
+  const sub=$('sub');
+  if(!cur){sub.innerHTML='';sub.dataset.k=''}
+  else{const a=T[cur[0]];const k=cur[0];
+    if(TYPE==='t3'){const n=cur[4].length;const shown=Math.min(n,1+Math.floor((t-a)/(cur[3]/n)));const key=k+shown;
+      if(sub.dataset.k!==key){sub.dataset.k=key;sub.innerHTML=cur[4].slice(0,shown).map((w,i)=>`<span class="wchip ${cur[1]==='g'?'g':''}">${w}</span>`).join('')}}
+    else if(TYPE==='t4'){if(sub.dataset.k!==k){sub.dataset.k=k;sub.innerHTML=`<div class="band">${cur[2].replace(/<br>/g,' ').replace(/class="hl"/g,'class="y"')}</div>`}}
+    else{if(sub.dataset.k!==k){sub.dataset.k=k;sub.innerHTML=`<div class="sub1"><span class="who ${cur[1]}">${cur[1]==='h'?'쿠':'글'}</span>${cur[2]}</div>`}
+      const s=back((t-a)/.18);sub.firstChild.style.transform=`scale(${s})`}}
+  // typing
+  const typ=$('typ');if(typ){const n=cl(Math.floor((t-tip0-0.25)/0.11),0,PROMPT.length);typ.textContent=PROMPT.slice(0,n);$('cur').style.opacity=(Math.floor(t*3)%2)?1:0.15}
+  const ct=$('ctyp');if(ct){const w='합성';const n=cl(Math.floor((t-cta0-0.9)/0.28),0,w.length);ct.textContent=w.slice(0,n);$('ccur').style.opacity=(Math.floor(t*3)%2)?1:0.15}
+  const fb=$('fbtn');if(fb){const on=t>=cta0+0.55;fb.textContent=on?'팔로잉 ✓':'팔로우';fb.className='btn'+(on?' on':'')}
+  pop($('r1'),t,cta0,99);pop($('r2'),t,cta0+0.25,99);
+  const wob=Math.sin((t-T.L4b)*18)*4*Math.exp(-(t-T.L4b)*2.5);pop($('sulk'),t,T.L4b,99,-3+wob);
+  if(full){
+    $('title').style.opacity=t<cta0?1:0;$('title').style.transform=`scale(${t<0.3?0.9+0.1*back(t/.3):1})`;
+    pop($('prompt').firstElementChild,t,tip0,cta0,-1.5);pop($('stamp'),t,ok0,cta0,-8);
+  }else{
+    // polaroid: L1 (bad) and after ok0 (good); phone: tip0..ok0
+    const pol=$('pol'),ph=$('phone');const good=t>=ok0;
+    $('pcap').textContent=good?'5개 됐다!':'손가락 6개?!';$('pcap').className='cap '+(good?'good':'bad');$('fx').style.display=good?'none':'';
+    const polA=good?ok0:0.0, polB=good?cta0:tip0;
+    if(TYPE==='t3'){pol.style.position='absolute';ph.style.position='absolute';}
+    else{pol.style.position='absolute';ph.style.position='absolute';}
+    if(t<0.02){pol.style.opacity=1;pol.style.transform='rotate(-4deg)'}else pop(pol,t,polA,polB,good?3:-4);
+    pop(ph,t,tip0,ok0,1);
+    if(TYPE==='t3'){$('chip').style.opacity=t<cta0?1:0;$('dim').style.opacity=cl((t-cta0)/.3)*0.55}
+    if(TYPE==='t4'){}
+  }
+};
+document.fonts.ready.then(()=>{window.seek(0);window.__ready=true});
+</script></body></html>
