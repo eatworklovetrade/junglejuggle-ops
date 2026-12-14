@@ -1,0 +1,169 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "who": "h",
+   "f": "src/S1.mp4",
+   "subs": [
+    "냥아! 사진이 <span class=\"hl\">3천 장</span>이야,<br>살려 줘!"
+   ],
+   "sa": 1.45,
+   "sb": 4.98,
+   "pre": 0.7,
+   "post": 0.02
+  },
+  {
+   "id": "S2",
+   "who": "c",
+   "f": "src/S2.mp4",
+   "subs": [
+    "에이, <span class=\"hl\">클로드</span>한테<br>폴더째 맡기면 된다냥."
+   ],
+   "sa": 1.85,
+   "sb": 5.95,
+   "pre": 0.95,
+   "post": 0.05
+  },
+  {
+   "id": "S3",
+   "who": "h",
+   "f": "src/S3.mp4",
+   "subs": [
+    "데스크톱 앱에<br><span class=\"hl\">사진 폴더</span>만 연결하고!"
+   ],
+   "sa": 2.0,
+   "sb": 4.98,
+   "pre": 1.0,
+   "post": 0.02
+  },
+  {
+   "id": "S4",
+   "who": "h",
+   "f": "src/S4.mp4",
+   "subs": [
+    "'여행, 음식, 서류로<br><span class=\"hl\">나눠 줘!</span>'"
+   ],
+   "sa": 0.3,
+   "sb": 3.7,
+   "pre": 0.25,
+   "ee": 4.95
+  },
+  {
+   "id": "S5",
+   "who": "c",
+   "f": "src/S5.mp4",
+   "subs": [
+    "옮기기 전에 <span class=\"hl\">계획부터</span><br>보여 달라고 하라냥."
+   ],
+   "sa": 2.0,
+   "sb": 5.55,
+   "pre": 0.9,
+   "post": 0.42
+  },
+  {
+   "id": "S6",
+   "who": "h",
+   "f": "src/S6.mp4",
+   "subs": [
+    "우와, <span class=\"hl\">영수증</span>까지<br>따로 모였어!"
+   ],
+   "sa": 2.3,
+   "sb": 4.98,
+   "pre": 1.3,
+   "post": 0.02
+  },
+  {
+   "id": "S7",
+   "who": "c",
+   "f": "src/S7.mp4",
+   "subs": [
+    "<span class=\"hl\">유료 요금제</span>에서 되고,",
+    "지우기 전엔<br><span class=\"hl\">물어본다냥.</span>"
+   ],
+   "sa": 0.8,
+   "sb": 5.9,
+   "pre": 0.55,
+   "post": 0.08,
+   "st": [
+    [
+     0.8,
+     2.8
+    ],
+    [
+     3.35,
+     5.9
+    ]
+   ]
+  },
+  {
+   "id": "S8",
+   "who": "c",
+   "f": "src/S8.mp4",
+   "subs": [
+    "팔로우하고<br>댓글에 <span class=\"hl\">'앨범'</span>.",
+    "안 달면 <span class=\"hl\">냥냥펀치</span>다냥."
+   ],
+   "sa": 0.5,
+   "sb": 6.7,
+   "ss": 0.1,
+   "ee": 6.98,
+   "st": [
+    [
+     0.5,
+     3.2
+    ],
+    [
+     3.85,
+     6.7
+    ]
+   ]
+  }
+ ],
+ "bgm": "src/bgm_animals.m4a",
+ "bgm_start": 0,
+ "cfg": {
+  "title": {
+   "l1": "쌓인 사진 3천 장",
+   "l2": "클로드가<span class=\"box\">싹 정리</span>"
+  },
+  "titleEndShot": "S2",
+  "chips": [
+   {
+    "shot": "S5",
+    "html": "옮기기 전, 계획 먼저",
+    "cls": "yellow",
+    "top": 300,
+    "rot": -3
+   },
+   {
+    "shot": "S6",
+    "html": "주제별로 정리 끝!",
+    "cls": "green",
+    "top": 300,
+    "rot": -3
+   },
+   {
+    "shot": "S7",
+    "html": "유료 요금제에서 돼요",
+    "cls": "white",
+    "top": 300,
+    "rot": 2
+   }
+  ],
+  "prompt": {
+   "shot": "S4",
+   "k": "클로드 앱에 폴더 연결하고 한 줄",
+   "text": "여행, 음식, 서류로 나눠 줘",
+   "top": 300,
+   "cps": 0.085
+  },
+  "cta": {
+   "shot": "S8",
+   "kw": "앨범",
+   "sulk": "안 달면 냥냥펀치",
+   "sulkTop": 1250,
+   "sulkLeft": 56,
+   "sulkDt": 1.2
+  }
+ }
+}
