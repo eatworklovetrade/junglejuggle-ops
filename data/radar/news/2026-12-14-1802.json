@@ -1,0 +1,67 @@
+{
+ "collected_at": "2026-12-14T09:02:02+00:00",
+ "collected_kst": "2026-12-14 18:02",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 283,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1459,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 937,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 3
+  }
+ },
+ "items": [
+  {
+   "source": "GitHub 인기 신규",
+   "title": "Misakago/banana-live2d-studio",
+   "link": "https://github.com/Misakago/banana-live2d-studio",
+   "date": "2026-12-09T12:17:22Z",
+   "summary": "Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation…",
+   "stars": 3177
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "mikutyan4/P-Accept",
+   "link": "https://github.com/mikutyan4/P-Accept",
+   "date": "2026-12-08T08:20:41Z",
+   "summary": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot trans…",
+   "stars": 928
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "ShintoKosei/Opusetta",
+   "link": "https://github.com/ShintoKosei/Opusetta",
+   "date": "2026-12-11T22:53:47Z",
+   "summary": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+   "stars": 853
+  }
+ ]
+}
