@@ -1,3 +1,29 @@
-{"session":"9be3d80e-c6ae-4c71-b48b-9e87be2da83a",
-"S1":"c01a2466-746f-4c8d-9e64-c6c01512a8b0","S2":"086c1845-9742-4901-b7b1-d6dcc0c8b95a","S3":"01e9bbe6-e12c-4b20-969b-75b4c26aab83","S4":"a62f0618-b9fe-41a1-ad11-408ca5c9fe54",
-"S5":"ba87377b-1ab2-46d2-8807-e6e5614051f2","S6":"821daf63-74d4-4cdc-883a-d0c3e8d92812","S7":"f846dae4-494d-411e-a852-9f449186429d","S8_parent":"1ee30766-494a-4e55-86f7-b93bd4dfa31b"}
+{
+ "session": "9be3d80e-c6ae-4c71-b48b-9e87be2da83a",
+ "S1": "c01a2466-746f-4c8d-9e64-c6c01512a8b0",
+ "S2": "086c1845-9742-4901-b7b1-d6dcc0c8b95a",
+ "S3": "01e9bbe6-e12c-4b20-969b-75b4c26aab83",
+ "S4": "a62f0618-b9fe-41a1-ad11-408ca5c9fe54",
+ "S5": "ba87377b-1ab2-46d2-8807-e6e5614051f2",
+ "S6": "821daf63-74d4-4cdc-883a-d0c3e8d92812",
+ "S7": "f846dae4-494d-411e-a852-9f449186429d",
+ "S8_parent": "1ee30766-494a-4e55-86f7-b93bd4dfa31b",
+ "v2": {
+  "S1": "fbb1a071-653c-4ef6-8104-5d9fd8fb173d",
+  "S3": "7ade3035-09e4-4591-94c1-5d9d16f1910a",
+  "S6": "f7717cc3-ceff-4c50-b520-3382c048cd34",
+  "S7": "aeb49692-205b-4fcb-a405-af8655e9a916",
+  "S8_parent": "b67b1463-6471-49e3-879d-e9749bf6184e"
+ },
+ "v3_parents": {
+  "S1": "3fda87c3-af74-4000-b7d8-5ff755c05c88",
+  "S3": "101b9e68-c8dc-4839-9580-f2f3214af7a2",
+  "S6": "af208f39-17d8-4e95-93a3-cedf2a070cb5",
+  "S4": "2ec02408-c9d9-490c-9152-437803572ddc",
+  "S5": "(pending - send after queue frees)"
+ },
+ "v2_kept": {
+  "S7": "aeb49692 ok tail silent",
+  "S8": "89a6655c ok tail silent"
+ }
+}
