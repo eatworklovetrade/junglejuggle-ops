@@ -547,12 +547,15 @@
    "n": 48,
    "slug": "claude-superpowers",
    "title": "클로드가 '다 됐어요' 하고 반만 해 놨다면, 무료 플러그인 슈퍼파워즈",
-   "status": "todo",
+   "status": "doing",
    "plan_date": "2026-12-17T18:00:00+09:00",
    "user_fixed": true,
    "source": "radar",
    "radar": "https://app.notion.com/p/4359808304248193aef7f6cbe6e70599",
-   "note": "2026-12-14 사용자 지정 목요일 주제"
+   "note": "2026-12-14 사용자 지정 목요일 주제 | 2026-12-16 08:5x 자동 준비 시작(사용자 지정 주제 — 후보함 9점 행 채택)",
+   "reel": "2026-12-17-claude-superpowers",
+   "publish_at": "2026-12-17T18:00:00+09:00",
+   "keyword": "슈퍼"
   }
  ]
 }
