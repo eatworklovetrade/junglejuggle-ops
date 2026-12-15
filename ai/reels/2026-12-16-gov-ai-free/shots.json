@@ -1,0 +1,181 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "who": "h",
+   "f": "src/S1.mp4",
+   "subs": [
+    "냥아! 정부 AI가<br>오늘부터 <span class=\"hl\">공짜</span>래!"
+   ],
+   "sa": 1.52,
+   "sb": 4.95,
+   "pre": 0.7,
+   "post": 0.03
+  },
+  {
+   "id": "S2",
+   "who": "c",
+   "f": "src/S2.mp4",
+   "subs": [
+    "앱도 필요 없다냥.",
+    "<span class=\"hl\">전화만</span> 하면 된다냥."
+   ],
+   "sa": 0.71,
+   "sb": 4.98,
+   "pre": 0.4,
+   "post": 0.0,
+   "st": [
+    [
+     0.71,
+     2.53
+    ],
+    [
+     2.99,
+     4.98
+    ]
+   ]
+  },
+  {
+   "id": "S3",
+   "who": "h",
+   "f": "src/S3.mp4",
+   "subs": [
+    "여보세요? 오늘<br><span class=\"hl\">IT 뉴스</span> 세 개만 알려 줘!"
+   ],
+   "sa": 0.05,
+   "sb": 4.95,
+   "ss": 0.0,
+   "post": 0.03
+  },
+  {
+   "id": "S4",
+   "who": "c",
+   "f": "src/S4.mp4",
+   "subs": [
+    "카톡에선 <span class=\"hl\">톡톡박사</span>,<br>TV에선 <span class=\"hl\">이음큐브</span>다냥."
+   ],
+   "sa": 0.59,
+   "sb": 4.98,
+   "pre": 0.4,
+   "post": 0.0
+  },
+  {
+   "id": "S5",
+   "who": "h",
+   "f": "src/S5.mp4",
+   "subs": [
+    "<span class=\"hl\">등본</span>도 떼 준대!<br>본인 인증만 하면 돼!"
+   ],
+   "sa": 1.41,
+   "sb": 4.95,
+   "pre": 0.6,
+   "post": 0.03
+  },
+  {
+   "id": "S6",
+   "who": "c",
+   "f": "src/S6.mp4",
+   "subs": [
+    "첫날이라 느리고<br><span class=\"hl\">오류</span>도 났다냥.",
+    "기대는 <span class=\"hl\">반만</span> 하라냥."
+   ],
+   "sa": 0.8,
+   "sb": 5.95,
+   "pre": 0.4,
+   "post": 0.03,
+   "st": [
+    [
+     0.8,
+     4.3
+    ],
+    [
+     4.77,
+     5.95
+    ]
+   ]
+  },
+  {
+   "id": "S7",
+   "who": "h",
+   "f": "src/S7.mp4",
+   "subs": [
+    "그래도 <span class=\"hl\">공짜</span>니까<br>일단 써 봐야지!"
+   ],
+   "sa": 0.05,
+   "sb": 4.95,
+   "ss": 0.0,
+   "post": 0.03
+  },
+  {
+   "id": "S8",
+   "who": "c",
+   "f": "src/S8.mp4",
+   "subs": [
+    "팔로우하고<br>댓글에 <span class=\"hl\">'모두'</span>.",
+    "안 달면 <span class=\"hl\">냥냥펀치</span>다냥."
+   ],
+   "sa": 0.66,
+   "sb": 6.0,
+   "ss": 0.3,
+   "ee": 6.0,
+   "st": [
+    [
+     0.66,
+     2.78
+    ],
+    [
+     3.55,
+     5.95
+    ]
+   ]
+  }
+ ],
+ "bgm": "src/bgm_animals2.m4a",
+ "bgm_start": 0,
+ "cfg": {
+  "title": {
+   "l1": "정부 AI 오늘부터",
+   "l2": "전 국민<span class=\"box\">공짜</span>"
+  },
+  "titleEndShot": "S2",
+  "chips": [
+   {
+    "shot": "S2",
+    "html": "☎ 1532-1000",
+    "cls": "yellow",
+    "top": 560,
+    "rot": -3,
+    "dt": 1.2
+   },
+   {
+    "shot": "S4",
+    "html": "에이닷올·톡톡박사·이음큐브",
+    "cls": "white",
+    "top": 300,
+    "rot": 2
+   },
+   {
+    "shot": "S6",
+    "html": "출시 첫날 접속 오류",
+    "cls": "red",
+    "top": 300,
+    "rot": -3
+   }
+  ],
+  "prompt": {
+   "shot": "S3",
+   "k": "1532-1000에 전화해서 한 마디",
+   "text": "오늘 IT 뉴스 세 개만 알려 줘",
+   "top": 300,
+   "cps": 0.085
+  },
+  "cta": {
+   "shot": "S8",
+   "kw": "모두",
+   "sulk": "안 달면 냥냥펀치",
+   "sulkTop": 1250,
+   "sulkLeft": 56,
+   "sulkDt": 0.0
+  }
+ }
+}
