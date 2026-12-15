@@ -22,8 +22,8 @@ window.CFG={
     "cls": "white",
     "top": 300,
     "rot": 2,
-    "t0": 14.3,
-    "t1": 19.47
+    "t0": 14.23,
+    "t1": 19.4
    },
    {
     "shot": "S6",
@@ -31,18 +31,18 @@ window.CFG={
     "cls": "red",
     "top": 300,
     "rot": -3,
-    "t0": 25.2,
-    "t1": 30.0
+    "t0": 25.13,
+    "t1": 29.93
    }
   ],
   "prompt": {
    "shot": "S3",
    "k": "1532-1000에 전화해서 한 마디",
-   "text": "오늘 뉴스 세 개만 알려 줘",
+   "text": "오늘 뉴스 좀 알려 줘",
    "top": 300,
    "cps": 0.085,
    "t0": 10.0,
-   "t1": 14.0
+   "t1": 13.93
   },
   "cta": {
    "shot": "S8",
@@ -51,8 +51,8 @@ window.CFG={
    "sulkTop": 1250,
    "sulkLeft": 56,
    "sulkDt": 0.0,
-   "t0": 34.85,
-   "sulkT": 39.14
+   "t0": 34.78,
+   "sulkT": 39.07
   },
   "subs": [
    {
@@ -75,56 +75,56 @@ window.CFG={
    },
    {
     "who": "h",
-    "html": "여보세요? 오늘<br><span class=\"hl\">뉴스</span> 세 개만 알려 줘!",
+    "html": "여보세요? 오늘<br><span class=\"hl\">뉴스</span> 좀 알려 줘!",
     "t0": 10.05,
-    "dur": 3.65
+    "dur": 3.6
    },
    {
     "who": "c",
     "html": "카톡에선 <span class=\"hl\">톡톡박사</span>,<br>TV에선 <span class=\"hl\">이음큐브</span>다냥.",
-    "t0": 14.35,
+    "t0": 14.28,
     "dur": 4.8
    },
    {
     "who": "h",
     "html": "<span class=\"hl\">등본</span>도 떼 준대!",
-    "t0": 19.82,
+    "t0": 19.75,
     "dur": 1.88
    },
    {
     "who": "h",
     "html": "<span class=\"hl\">본인 인증</span>만 하면 돼!",
-    "t0": 22.52,
+    "t0": 22.45,
     "dur": 2.1
    },
    {
     "who": "c",
     "html": "첫날엔 <span class=\"hl\">오류</span>도 났다냥.",
-    "t0": 25.2,
+    "t0": 25.13,
     "dur": 1.93
    },
    {
     "who": "c",
     "html": "기대는 <span class=\"hl\">반만</span> 하라냥.",
-    "t0": 27.75,
+    "t0": 27.68,
     "dur": 1.95
    },
    {
     "who": "h",
     "html": "그래도 <span class=\"hl\">공짜</span>니까,<br>일단 써 봐야지!",
-    "t0": 30.27,
+    "t0": 30.2,
     "dur": 4.14
    },
    {
     "who": "c",
     "html": "댓글에 <span class=\"hl\">'모두'</span> 달면<br>쓰는 법 다 보내 준다냥.",
-    "t0": 34.97,
+    "t0": 34.9,
     "dur": 3.63
    },
    {
     "who": "c",
     "html": "안 달면 <span class=\"hl\">냥냥펀치</span>다냥!",
-    "t0": 39.14,
+    "t0": 39.07,
     "dur": 2.71
    }
   ]
