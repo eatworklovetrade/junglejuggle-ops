@@ -1,0 +1,172 @@
+{
+ "collected_at": "2026-12-15T15:02:08+00:00",
+ "collected_kst": "2026-12-16 00:02",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 284,
+   "new": 1
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1467,
+   "new": 8
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 2
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 3
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 937,
+   "new": 1
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 3
+  }
+ },
+ "items": [
+  {
+   "source": "Anthropic",
+   "title": "physical ai",
+   "link": "https://www.anthropic.com/news/physical-ai",
+   "date": null,
+   "summary": "(제목은 주소에서 만든 것 — 원문 확인 필요)"
+  },
+  {
+   "source": "OpenAI",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "link": "https://openai.com/index/enterprise-ai-in-2027",
+   "date": "2026-12-15T06:00+00:00",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries."
+  },
+  {
+   "source": "OpenAI",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "link": "https://openai.com/index/norad-tracks-santa-2026",
+   "date": "2026-12-14T20:00+00:00",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Meet Skydive",
+   "link": "https://openai.com/index/meet-skydive",
+   "date": "2026-12-14T18:00+00:00",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "link": "https://openai.com/index/preserving-human-understanding",
+   "date": "2026-12-14T12:00+00:00",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-i…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Is insurance the answer?",
+   "link": "https://openai.com/index/is-insurance-the-answer",
+   "date": "2026-12-14T18:00+00:00",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI ag…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How teams across MIXI build software with Codex",
+   "link": "https://openai.com/business/customer-stories/mixi-codex",
+   "date": "2026-12-14T00:00+00:00",
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams."
+  },
+  {
+   "source": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "date": "2026-12-14T00:00+00:00",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the w…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "date": "2026-12-14T00:00+00:00",
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Code…"
+  },
+  {
+   "source": "Google AI",
+   "title": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "date": "2026-12-15T15:00+00:00",
+   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questi…"
+  },
+  {
+   "source": "Google AI",
+   "title": "3 things we learned from 60 million AI interactions",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "date": "2026-12-15T14:00+00:00",
+   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work."
+  },
+  {
+   "source": "Gemini",
+   "title": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "date": "2026-12-15T15:00+00:00",
+   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questi…"
+  },
+  {
+   "source": "Gemini",
+   "title": "Meet the new Gemini agent, built to stay steps ahead",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "date": "2026-12-14T17:00+00:00",
+   "summary": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in sel…"
+  },
+  {
+   "source": "Gemini",
+   "title": "The biggest upgrade to Gemini Live yet",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "date": "2026-12-14T17:00+00:00",
+   "summary": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent."
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "date": "2026-12-14T21:49+00:00",
+   "summary": ""
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "walidboulanouar/freefall",
+   "link": "https://github.com/walidboulanouar/freefall",
+   "date": "2026-12-15T00:03:35Z",
+   "summary": "The #1 open-source alternative to OpenAI Skydive.",
+   "stars": 3120
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "zhenbai123/GPT-code-video-skills",
+   "link": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "date": "2026-12-12T08:03:30Z",
+   "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手…",
+   "stars": 896
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "Jaksenc/icon-design",
+   "link": "https://github.com/Jaksenc/icon-design",
+   "date": "2026-12-09T23:07:50Z",
+   "summary": "One icon skill for Claude Code, Codex, and Cursor.",
+   "stars": 864
+  }
+ ]
+}
