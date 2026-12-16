@@ -57,7 +57,7 @@ def video():
         n=round(x['len']*FPS); ins+=['-i',x['f']]
         fc.append(f"[{k}:v]fps={FPS},trim=start={x['ss']}:duration={x['len']+0.2},setpts=PTS-STARTPTS,trim=end_frame={n},scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,unsharp=5:5:0.5,setsar=1,tpad=stop_mode=clone:stop_duration=1,trim=end_frame={n},format=yuv420p[v{k}]")
         eq="highpass=f=200,equalizer=f=3500:t=q:w=1.2:g=-3,highshelf=f=6500:g=-5,lowpass=f=11000" if x['who']=='h' else "highpass=f=110,highshelf=f=8000:g=-2"
-        fc.append(f"[{k}:a]aresample={SR},aformat=channel_layouts=mono,atrim=start={x['ss']}:duration={x['len']},asetpts=PTS-STARTPTS,{eq},loudnorm=I=-18:TP=-3:LRA=11,aresample={SR},afade=t=in:d=0.04,afade=t=out:st={x['len']-0.06}:d=0.06,apad=whole_dur={x['len']},atrim=0:{x['len']}[a{k}]")
+        fc.append(f"[{k}:a]aresample={SR},aformat=channel_layouts=mono,atrim=start={x['ss']}:duration={x['len']},asetpts=PTS-STARTPTS,{eq},loudnorm=I=-18:TP=-3:LRA=11,aresample={SR},afade=t=in:d=0.04,afade=t=out:st={x['len']-0.25}:d=0.25,apad=whole_dur={x['len']},atrim=0:{x['len']}[a{k}]")
         lv.append(f"[v{k}]"); la.append(f"[a{k}]")
     m=len(TL)
     fc.append(''.join(lv)+f"concat=n={m}:v=1:a=0[bg]"); fc.append(''.join(la)+f"concat=n={m}:v=0:a=1[voice]")

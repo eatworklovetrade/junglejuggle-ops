@@ -4,7 +4,7 @@ window.CFG={
    "l1": "클로드가 \"다 됐어요\"",
    "l2": "열어 보니<span class=\"box\">반만</span>"
   },
-  "titleEnd": 7.433333333333334,
+  "titleEnd": 7.9,
   "chips": [
    {
     "shot": "S2",
@@ -12,8 +12,8 @@ window.CFG={
     "cls": "yellow",
     "top": 560,
     "rot": -3,
-    "t0": 4.8,
-    "t1": 7.43
+    "t0": 5.0,
+    "t1": 7.9
    },
    {
     "shot": "S5",
@@ -21,8 +21,8 @@ window.CFG={
     "cls": "white",
     "top": 300,
     "rot": 2,
-    "t0": 16.8,
-    "t1": 21.57
+    "t0": 17.93,
+    "t1": 22.93
    },
    {
     "shot": "S6",
@@ -30,8 +30,8 @@ window.CFG={
     "cls": "white",
     "top": 300,
     "rot": -2,
-    "t0": 21.87,
-    "t1": 26.43
+    "t0": 23.23,
+    "t1": 28.03
    }
   ],
   "prompt": {
@@ -40,8 +40,8 @@ window.CFG={
    "text": "/plugin install superpowers@claude-plugins-official",
    "top": 300,
    "cps": 0.03,
-   "t0": 26.53,
-   "t1": 30.3
+   "t0": 28.13,
+   "t1": 31.83
   },
   "cta": {
    "shot": "S8",
@@ -50,8 +50,8 @@ window.CFG={
    "sulkTop": 1250,
    "sulkLeft": 56,
    "sulkDt": 0.0,
-   "t0": 30.45,
-   "sulkT": 34.15
+   "t0": 31.98,
+   "sulkT": 35.68
   },
   "subs": [
    {
@@ -63,55 +63,55 @@ window.CFG={
    {
     "who": "c",
     "html": "<span class=\"hl\">슈퍼파워즈</span>를<br>깔면 된다냥.",
-    "t0": 4.5,
-    "dur": 2.7
+    "t0": 4.7,
+    "dur": 2.75
    },
    {
     "who": "h",
     "html": "슈퍼파워즈?<br>그게 뭔데?",
-    "t0": 7.66,
+    "t0": 8.13,
     "dur": 3.52
    },
    {
     "who": "c",
     "html": "클로드한테 <span class=\"hl\">일하는 순서</span>를<br>알려 주는",
-    "t0": 11.53,
+    "t0": 12.2,
     "dur": 3.13
    },
    {
     "who": "c",
     "html": "<span class=\"hl\">무료</span> 도구다냥.",
-    "t0": 14.88,
+    "t0": 15.55,
     "dur": 1.45
    },
    {
     "who": "h",
     "html": "일 시키면 먼저 나한테 물어보고,<br><span class=\"hl\">계획</span>부터 세워!",
-    "t0": 16.73,
+    "t0": 17.86,
     "dur": 4.62
    },
    {
     "who": "c",
     "html": "다 됐다고 하기 전에,<br>직접 돌려 보고 <span class=\"hl\">확인</span>한다냥.",
-    "t0": 21.67,
-    "dur": 4.5
+    "t0": 23.03,
+    "dur": 4.55
    },
    {
     "who": "h",
     "html": "클로드 코드에<br>명령어 <span class=\"hl\">한 줄</span>만 치면 돼!",
-    "t0": 26.58,
-    "dur": 3.5
+    "t0": 28.18,
+    "dur": 3.8
    },
    {
     "who": "c",
     "html": "댓글에 <span class=\"hl\">'슈퍼'</span> 달면<br>설치법 보내 준다냥.",
-    "t0": 30.35,
+    "t0": 31.88,
     "dur": 3.48
    },
    {
     "who": "c",
     "html": "안 달면 <span class=\"hl\">냥냥펀치</span>다냥!",
-    "t0": 34.15,
+    "t0": 35.68,
     "dur": 2.75
    }
   ]
