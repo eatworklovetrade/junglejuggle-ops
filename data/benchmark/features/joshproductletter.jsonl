@@ -38,3 +38,5 @@
 {"id": "18176584180463791", "visual": {"cover_text": "Claude 6", "cover_chars": 7, "visual": "graphic", "top5_share": 0.773, "n_colors": 41, "face": false, "colors": ["#101010", "#70F0F0"]}}
 {"id": "17912803749331402", "visual": {"cover_text": "클로드 코드 사다리 4 점검 2", "cover_chars": 12, "visual": "graphic", "top5_share": 0.84, "n_colors": 33, "face": false, "colors": ["#50F0F0", "#70F0F0"]}}
 {"id": "18664350562012812", "visual": {"cover_text": "Gemini", "cover_chars": 6, "visual": "graphic", "top5_share": 0.749, "n_colors": 44, "face": false, "colors": ["#101010", "#70F0F0"]}}
+{"id": "18148741729719090", "visual": {"cover_text": "3", "cover_chars": 1, "visual": "photo", "top5_share": 0.569, "n_colors": 42, "face": false, "colors": ["#3050F0", "#1050F0"]}}
+{"id": "18104796971434108", "visual": {"cover_text": "Claude 5 총정리", "cover_chars": 10, "visual": "graphic", "top5_share": 0.737, "n_colors": 47, "face": false, "colors": ["#101010", "#70F0F0"]}}
