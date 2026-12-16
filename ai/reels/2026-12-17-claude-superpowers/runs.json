@@ -19,6 +19,17 @@
  "note2": "prep 결과 S1~S6은 1344x756 가로로 나옴(9:16 미적용) → 전부 9:16로 재생성. S7 7e6e8997, S8 f3f8ae04(9:16, 끝 무음). S1~S6 재요청은 대기열 비는 대로.",
  "v2": {
   "S7_parent": "7e6e8997-423c-44a1-a18f-a6a7ae1c5d56",
-  "S8_parent": "f3f8ae04-d171-4979-95c2-63b4af36f985"
- }
+  "S8_parent": "f3f8ae04-d171-4979-95c2-63b4af36f985",
+  "S1_parent": "a073740d-0a40-4add-9dc7-d5c05162de99",
+  "S1_child": "436897c3-ec04-4e21-b406-400876f89b0a",
+  "S7_child": "9fad8616-90a4-4c13-9435-38ae04a3ecf2",
+  "S2_child": "d063f93a-83c6-47f5-995c-5ac3d02f91f0",
+  "S3_parent": "96b7a063-b951-4a69-92c7-027d7f4ef551",
+  "S8_note": "f3f8ae04 prompt_blocked — 펀치 표현 순화해 재요청 필요",
+  "S3_child": "a487338d-dccb-4d2d-aff2-13160fcffd6e",
+  "S4_parent": "bb3e61ae-6c69-4cb1-93af-9e31e4e29129",
+  "S5_parent": "5a2fa44a-bca5-4fb8-8674-475645122ebe",
+  "S6_parent": "b3d21e6d-571b-4cc3-ae03-4a4de4f9f4b3"
+ },
+ "todo": "S8"
 }
