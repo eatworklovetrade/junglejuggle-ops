@@ -1,7 +1,12 @@
 {
  "session": "76d82854-ddb2-4954-932f-6fe61aa06bbc",
  "task_url": "https://ludyte.com/tasks/d1ec471e-2156-5ce0-8284-7c4869f8310e",
- "refs": {"coogle_identity": "22325741-e62d-415a-8014-2e05e772ffba", "nyang_identity": "9176ab5d-1996-47ea-b7da-7efb759a80dd", "coogle_voice": "32beec05-8c42-45b7-90a3-f667ba63e101", "nyang_voice": "b33438b5-3cf6-4a26-a62d-0f62cd5510e0"},
+ "refs": {
+  "coogle_identity": "22325741-e62d-415a-8014-2e05e772ffba",
+  "nyang_identity": "9176ab5d-1996-47ea-b7da-7efb759a80dd",
+  "coogle_voice": "32beec05-8c42-45b7-90a3-f667ba63e101",
+  "nyang_voice": "b33438b5-3cf6-4a26-a62d-0f62cd5510e0"
+ },
  "S1": "ecc168fb-728b-4534-a394-d73c6ba10a24",
  "S2": "44461577-d012-47e5-804d-be1d0dc5e8b4",
  "S3": "7e0f0e44-2939-4531-aa17-a161c391e3a7",
@@ -10,5 +15,10 @@
  "S6": "0e9d5ea1-3417-4277-9e29-36a5d8ab2eba",
  "S7": "e6e28c16-5ab5-4c85-bccb-056f0b98b223",
  "S8": "14a99ca3-6637-4497-aa7f-13e93470a582",
- "note": "2026-12-16 09:1x 전송, native_high, upscale=false, 9:16. 결과 받기·합성(build3.py)·표지는 쿠글 대화방(집 Chrome)에서"
+ "note": "2026-12-16 09:1x 전송, native_high, upscale=false, 9:16. 결과 받기·합성(build3.py)·표지는 쿠글 대화방(집 Chrome)에서",
+ "note2": "prep 결과 S1~S6은 1344x756 가로로 나옴(9:16 미적용) → 전부 9:16로 재생성. S7 7e6e8997, S8 f3f8ae04(9:16, 끝 무음). S1~S6 재요청은 대기열 비는 대로.",
+ "v2": {
+  "S7_parent": "7e6e8997-423c-44a1-a18f-a6a7ae1c5d56",
+  "S8_parent": "f3f8ae04-d171-4979-95c2-63b4af36f985"
+ }
 }
