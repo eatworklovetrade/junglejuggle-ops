@@ -1,0 +1,261 @@
+{
+ "collected_at": "2026-12-16T21:15:25+00:00",
+ "collected_kst": "2026-12-17 06:15",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 287,
+   "new": 1
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1472,
+   "new": 6
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 5
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 6
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 5
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 941,
+   "new": 7
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 1
+  }
+ },
+ "items": [
+  {
+   "source": "Anthropic",
+   "title": "model hardware standard arm",
+   "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "date": "2026-12-16T15:50:13.276Z",
+   "summary": "(제목은 주소에서 만든 것 — 원문 확인 필요)"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "date": "2026-12-16T00:00+00:00",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "date": "2026-12-16T00:00+00:00",
+   "summary": "Brex is testing Daybreak in application security."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Dynamic Weird Machine Programming",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "date": "2026-12-15T18:00+00:00",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability."
+  },
+  {
+   "source": "OpenAI",
+   "title": "The judgement bubble",
+   "link": "https://openai.com/index/the-judgement-bubble",
+   "date": "2026-12-15T18:00+00:00",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with …"
+  },
+  {
+   "source": "OpenAI",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "link": "https://openai.com/index/enterprise-ai-in-2027",
+   "date": "2026-12-15T06:00+00:00",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries."
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "date": "2026-12-15T08:00+00:00",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk chan…"
+  },
+  {
+   "source": "Google AI",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "date": "2026-12-16T16:00+00:00",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+  },
+  {
+   "source": "Google AI",
+   "title": "A more helpful creative agent in Google Flow",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "date": "2026-12-15T18:00+00:00",
+   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one …"
+  },
+  {
+   "source": "Google AI",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "date": "2026-12-15T17:30+00:00",
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scienti…"
+  },
+  {
+   "source": "Google AI",
+   "title": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "date": "2026-12-15T15:00+00:00",
+   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questi…"
+  },
+  {
+   "source": "Google AI",
+   "title": "3 things we learned from 60 million AI interactions",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "date": "2026-12-15T14:00+00:00",
+   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work."
+  },
+  {
+   "source": "Gemini",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "date": "2026-12-16T20:00+00:00",
+   "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and vi…"
+  },
+  {
+   "source": "Gemini",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "date": "2026-12-16T16:00+00:00",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+  },
+  {
+   "source": "Gemini",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "date": "2026-12-15T21:00+00:00",
+   "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tas…"
+  },
+  {
+   "source": "Gemini",
+   "title": "A more helpful creative agent in Google Flow",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "date": "2026-12-15T18:00+00:00",
+   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one …"
+  },
+  {
+   "source": "Gemini",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "date": "2026-12-15T17:30+00:00",
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scienti…"
+  },
+  {
+   "source": "Gemini",
+   "title": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "date": "2026-12-15T15:00+00:00",
+   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questi…"
+  },
+  {
+   "source": "Google DeepMind",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "date": "2026-12-16T20:03+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "date": "2026-12-16T16:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "date": "2026-12-15T18:01+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "date": "2026-12-15T17:53+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "date": "2026-12-15T09:55+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Hugging Face Memo Series",
+   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "date": "2026-12-16T12:20+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "link": "https://huggingface.co/blog/tokenizers-v1-release",
+   "date": "2026-12-16T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "date": "2026-12-15T18:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "date": "2026-12-15T15:47+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "date": "2026-12-15T15:13+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "link": "https://huggingface.co/blog/diffusersjs",
+   "date": "2026-12-15T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "link": "https://huggingface.co/blog/phonon-small",
+   "date": "2026-12-15T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "lymvista/DeskDive",
+   "link": "https://github.com/lymvista/DeskDive",
+   "date": "2026-12-15T09:45:49Z",
+   "summary": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS.",
+   "stars": 985
+  }
+ ]
+}
