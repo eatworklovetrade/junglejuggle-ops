@@ -4,7 +4,7 @@
 #       python3 build3.py mix    → reel.mp4
 import json, subprocess, sys, re, os, wave
 import numpy as np
-FPS=30; SR=48000
+FPS=30; SR=48000; XF=9  # 컷 전환 디졸브 0.3초
 SH=json.load(open('shots.json')); SH['shots']=[x for x in SH['shots'] if os.path.exists(x['f'])]
 def run(a,**k): return subprocess.run(a,check=True,capture_output=True,text=True,**k)
 def dur(f): return float(run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]).stdout)
@@ -27,7 +27,7 @@ def plan():
         if 'ss' in s: ss=s['ss']
         if 'ee' in s: ee=s['ee']
         n=round((ee-ss)*FPS); L=n/FPS
-        TL.append({'id':s['id'],'f':f,'ss':round(ss,3),'len':L,'t0':round(t,3),'sp0':round(t+a-ss,2),'sp1':round(t+b-ss,2),'who':s['who'],'sil':sil,'d':d})
+        TL.append({'id':s['id'],'f':f,'ss':round(ss,3),'vend':s.get('vend'),'len':L,'t0':round(t,3),'sp0':round(t+a-ss,2),'sp1':round(t+b-ss,2),'who':s['who'],'sil':sil,'d':d})
         t+=L
     D=round(t,3)
     by={x['id']:x for x in TL}
@@ -51,20 +51,36 @@ def plan():
     for x in TL: print(x['id'],x['who'],'src',x['ss'],'len',round(x['len'],2),'t0',x['t0'],'speech',x['sp0'],x['sp1'],'sil',x['sil'])
     print('D',D)
 def video():
-    T=json.load(open('timeline.json')); TL=T['tl']; D=T['D']
-    ins=[]; fc=[]; lv=[]; la=[]
+    # 메모리 절약: 컷별로 먼저 렌더 → 경계마다 0.3초 디졸브 조각 → 이어 붙이기 → 오버레이
+    T=json.load(open('timeline.json')); TL=T['tl']; D=T['D']; m=len(TL); os.makedirs('seg',exist_ok=True)
+    enc=['-c:v','libx264','-preset','veryfast','-crf','14','-pix_fmt','yuv420p','-r',str(FPS)]
+    la=[]; ains=[]; afc=[]; N=[]
     for k,x in enumerate(TL):
-        n=round(x['len']*FPS); ins+=['-i',x['f']]
-        fc.append(f"[{k}:v]fps={FPS},trim=start={x['ss']}:duration={x['len']+0.2},setpts=PTS-STARTPTS,trim=end_frame={n},scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,unsharp=5:5:0.5,setsar=1,tpad=stop_mode=clone:stop_duration=1,trim=end_frame={n},format=yuv420p[v{k}]")
+        n=round(x['len']*FPS); N.append(n); nx=n+(XF if k<m-1 else 0)
+        vd=(x['vend']-x['ss']) if x.get('vend') else x['len']+1
+        vf=f"fps={FPS},trim=start={x['ss']}:duration={vd},setpts=PTS-STARTPTS,scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,unsharp=5:5:0.5,setsar=1,tpad=stop_mode=clone:stop_duration=2,trim=end_frame={nx},format=yuv420p"
+        run(['ffmpeg','-nostdin','-y','-loglevel','error','-i',x['f'],'-vf',vf,'-an']+enc+[f'seg/s{k}.mp4'])
+        ad=(x['vend']-x['ss']) if x.get('vend') else x['len']
         eq="highpass=f=200,equalizer=f=3500:t=q:w=1.2:g=-3,highshelf=f=6500:g=-5,lowpass=f=11000" if x['who']=='h' else "highpass=f=110,highshelf=f=8000:g=-2"
-        fc.append(f"[{k}:a]aresample={SR},aformat=channel_layouts=mono,atrim=start={x['ss']}:duration={x['len']},asetpts=PTS-STARTPTS,{eq},loudnorm=I=-18:TP=-3:LRA=11,aresample={SR},afade=t=in:d=0.04,afade=t=out:st={x['len']-0.25}:d=0.25,apad=whole_dur={x['len']},atrim=0:{x['len']}[a{k}]")
-        lv.append(f"[v{k}]"); la.append(f"[a{k}]")
-    m=len(TL)
-    fc.append(''.join(lv)+f"concat=n={m}:v=1:a=0[bg]"); fc.append(''.join(la)+f"concat=n={m}:v=0:a=1[voice]")
-    ins+=['-framerate',str(FPS),'-i','fr/f%05d.png']
-    fc.append(f"[{m}:v]format=rgba[ov];[bg][ov]overlay=0:0:shortest=1:format=auto,format=yuv420p[v]")
-    run(['ffmpeg','-nostdin','-y','-loglevel','error']+ins+['-filter_complex',';'.join(fc),'-map','[v]','-c:v','libx264','-preset','medium','-crf','19','-maxrate','8M','-bufsize','16M','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-t',str(D),'vtmp.mp4','-map','[voice]','-ar',str(SR),'-t',str(D),'voice.wav'])
-    print('video ok',D)
+        ains+=['-i',x['f']]
+        afc.append(f"[{k}:a]aresample={SR},aformat=channel_layouts=mono,atrim=start={x['ss']}:duration={min(ad,x['len'])},asetpts=PTS-STARTPTS,{eq},loudnorm=I=-18:TP=-3:LRA=11,aresample={SR},afade=t=in:d=0.04,afade=t=out:st={min(ad,x['len'])-0.25}:d=0.25,apad=whole_dur={x['len']},atrim=0:{x['len']}[a{k}]")
+        la.append(f"[a{k}]")
+    afc.append(''.join(la)+f"concat=n={m}:v=0:a=1[voice]")
+    run(['ffmpeg','-nostdin','-y','-loglevel','error']+ains+['-filter_complex',';'.join(afc),'-map','[voice]','-ar',str(SR),'-t',str(D),'voice.wav'])
+    parts=[]
+    for k in range(m):
+        st=XF if k>0 else 0
+        if k>0:
+            run(['ffmpeg','-nostdin','-y','-loglevel','error','-i',f'seg/s{k-1}.mp4','-i',f'seg/s{k}.mp4','-filter_complex',
+                 f"[0:v]trim=start_frame={N[k-1]}:end_frame={N[k-1]+XF},setpts=PTS-STARTPTS[p];[1:v]trim=end_frame={XF},setpts=PTS-STARTPTS[q];[p][q]xfade=transition=fade:duration={XF/FPS:.4f}:offset=0,trim=end_frame={XF}"]+enc+[f'seg/t{k}.mp4'])
+            parts.append(f'seg/t{k}.mp4')
+        run(['ffmpeg','-nostdin','-y','-loglevel','error','-i',f'seg/s{k}.mp4','-vf',f"trim=start_frame={st}:end_frame={N[k]},setpts=PTS-STARTPTS"]+enc+[f'seg/b{k}.mp4'])
+        parts.append(f'seg/b{k}.mp4')
+    open('seg/list.txt','w').write(''.join(f"file '{os.path.basename(p)}'\n" for p in parts))
+    run(['ffmpeg','-nostdin','-y','-loglevel','error','-f','concat','-safe','0','-i','seg/list.txt','-c','copy','seg/bg.mp4'])
+    run(['ffmpeg','-nostdin','-y','-loglevel','error','-i','seg/bg.mp4','-framerate',str(FPS),'-i','fr/f%05d.png','-filter_complex',
+         "[1:v]format=rgba[ov];[0:v][ov]overlay=0:0:shortest=1:format=auto,format=yuv420p[v]",'-map','[v]','-c:v','libx264','-preset','medium','-crf','19','-maxrate','8M','-bufsize','16M','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-t',str(D),'vtmp.mp4'])
+    print('video ok',D,sum(N))
 def sfx():
     T=json.load(open('timeline.json')); TL=T['tl']; D=T['D']; rng=np.random.default_rng(3); y=np.zeros(int(SR*(D+1)))
     def add(t,s,g):
