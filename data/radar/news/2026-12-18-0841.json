@@ -1,0 +1,191 @@
+{
+ "collected_at": "2026-12-17T23:41:32+00:00",
+ "collected_kst": "2026-12-18 08:41",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 286,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1474,
+   "new": 4
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 4
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 4
+  },
+  "Google DeepMind": {
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 944,
+   "new": 7
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 2
+  }
+ },
+ "items": [
+  {
+   "source": "OpenAI",
+   "title": "Global post-election report",
+   "link": "https://openai.com/index/global-post-election-report",
+   "date": "2026-12-17T17:00+00:00",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026."
+  },
+  {
+   "source": "OpenAI",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "link": "https://openai.com/business/customer-stories/perfectted",
+   "date": "2026-12-17T00:00+00:00",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "date": "2026-12-16T00:00+00:00",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "date": "2026-12-16T00:00+00:00",
+   "summary": "Brex is testing Daybreak in application security."
+  },
+  {
+   "source": "Google AI",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "date": "2026-12-17T17:00+00:00",
+   "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for b…"
+  },
+  {
+   "source": "Google AI",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "date": "2026-12-17T17:00+00:00",
+   "summary": "The new Google Finance app is now on iOS."
+  },
+  {
+   "source": "Google AI",
+   "title": "What artists taught us about creative tools in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "date": "2026-12-17T14:00+00:00",
+   "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools."
+  },
+  {
+   "source": "Google AI",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "date": "2026-12-16T16:00+00:00",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+  },
+  {
+   "source": "Gemini",
+   "title": "A new fund to help scientists validate AI-generated ideas",
+   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+   "date": "2026-12-17T17:00+00:00",
+   "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing bre…"
+  },
+  {
+   "source": "Gemini",
+   "title": "What artists taught us about creative tools in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "date": "2026-12-17T14:00+00:00",
+   "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools."
+  },
+  {
+   "source": "Gemini",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "date": "2026-12-16T20:00+00:00",
+   "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and vi…"
+  },
+  {
+   "source": "Gemini",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "date": "2026-12-16T16:00+00:00",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "date": "2026-12-17T22:51+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "date": "2026-12-17T19:24+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "date": "2026-12-17T17:52+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "date": "2026-12-17T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "link": "https://huggingface.co/blog/smolswarm",
+   "date": "2026-12-17T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Hugging Face Memo Series",
+   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "date": "2026-12-16T12:20+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "link": "https://huggingface.co/blog/tokenizers-v1-release",
+   "date": "2026-12-16T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "SirilLM/siri-llm",
+   "link": "https://github.com/SirilLM/siri-llm",
+   "date": "2026-12-16T14:01:50Z",
+   "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "stars": 1493
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "nexu-io/opentv",
+   "link": "https://github.com/nexu-io/opentv",
+   "date": "2026-12-14T16:35:31Z",
+   "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable w…",
+   "stars": 1017
+  }
+ ]
+}
