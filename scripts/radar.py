@@ -364,6 +364,53 @@ def run_news(now=None, fetch=None):
     return 0 if any(s.get("ok") for s in out["sources"].values()) else 1
 
 
+# ---------------------------------------------------------------- one-off deep benchmark (2026-12-17)
+LANG_RX = {"ko": r"[\uac00-\ud7a3]", "ja": r"[\u3040-\u30ff]", "zh": r"[\u4e00-\u9fff]",
+           "es": r"\b(el|la|los|las|que|con|para|una|muy|gato|pollito)\b|[ñ¿¡]",
+           "pt": r"\b(você|não|muito|gatinho|pintinho|com|uma|isso)\b|[ãõç]",
+           "en": r"\b(the|and|you|is|this|my|so|cute|cat|when)\b"}
+
+
+def caption_shape(c):
+    """Derived numbers only — the caption text itself is never stored."""
+    c = c or ""
+    lines = [l for l in c.split("\n") if l.strip()]
+    tags = re.findall(r"#\w+", c)
+    langs = [k for k, rx in LANG_RX.items() if re.search(rx, c, re.I)]
+    emoji = len(re.findall(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", c))
+    return {"chars": len(c), "lines": len(lines), "first_line_chars": len(lines[0]) if lines else 0,
+            "hashtags": len(tags), "mentions": len(re.findall(r"@\w", c)), "emoji": emoji, "langs": langs}
+
+
+def run_animalbench(accounts):
+    import ig_api
+    api = ig_api.facebook_backend()
+    if api is None:
+        print("animalbench: no Facebook Login backend"); return 1
+    now = datetime.now(timezone.utc)
+    out = {"mode": "animalbench", "collected_kst": now.astimezone(KST).strftime("%Y-%m-%d %H:%M"),
+           "note": "derived numbers only; captions/media not stored", "accounts": {}}
+    for name in accounts:
+        try:
+            info, posts = fetch_account(api, name)
+        except Exception as exc:  # noqa: BLE001
+            out["accounts"][name] = {"error": str(exc)[:200]}; continue
+        rows = []
+        for p in posts:
+            t = ts(p["timestamp"])
+            rows.append({"permalink": p.get("permalink"), "posted_kst": t.astimezone(KST).strftime("%Y-%m-%d %H:%M"),
+                         "weekday": t.astimezone(KST).strftime("%a"), "hour_kst": t.astimezone(KST).hour,
+                         "format": post_format(p), "likes": p.get("like_count"), "comments": p.get("comments_count"),
+                         "age_h": round((now - t).total_seconds() / 3600, 1), **caption_shape(p.get("caption"))})
+        out["accounts"][name] = {**info, "posts": rows}
+        print(f"{name}: {len(rows)} posts")
+    path = OUT / "animalbench" / f"{now.astimezone(KST):%Y-%m-%d-%H%M}.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"saved -> {path}")
+    return 0
+
+
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
     if mode == "coogle":
@@ -372,4 +419,6 @@ if __name__ == "__main__":
         sys.exit(run_instagram("payday", PAYDAY_ACCOUNTS))
     if mode == "news":
         sys.exit(run_news())
+    if mode == "animalbench":
+        sys.exit(run_animalbench(PAYDAY_ACCOUNTS))
     sys.exit("usage: radar.py coogle|payday|news")
