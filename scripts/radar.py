@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Competitor new-post radar + AI news radar (runs in GitHub Actions; scoring/Notion is done by Claude scheduled tasks).
 
-  python scripts/radar.py coogle   -> data/radar/coogle/<KST YYYY-MM-DD-HHMM>.json  (AI tips accounts, 05:13 + 14:13 KST)
+  python scripts/radar.py coogle   -> data/radar/coogle/<KST YYYY-MM-DD-HHMM>.json  (animal beauty benchmark accounts, 05:13 + 14:13 KST)
   python scripts/radar.py payday   -> data/radar/payday/<KST YYYY-MM-DD-HHMM>.json  (economy accounts, once a day)
   python scripts/radar.py news     -> data/radar/news/<KST YYYY-MM-DD-HHMM>.json    (AI news candidates, every morning)
 
@@ -42,11 +42,9 @@ sys.path.insert(0, str(ROOT / "scripts"))
 OUT = ROOT / "data" / "radar"
 KST = timezone(timedelta(hours=9))
 
-# 15 AI tips accounts (same list as the weekly AI benchmark, research/ai-tools-2026-11 bench_content.py).
-# oaiwan.kr removed 2026-12-08: HTTP 400 for 4 weeks (handle probably changed) and no new handle could be confirmed.
-COOGLE_ACCOUNTS = ["gpt_haterz", "adu.aihub", "lazy_owen", "sebia.ai", "trenddalkak.ai", "grappt_", "ai_newpd",
-                   "ai.trend.kr", "pickit_.official", "joshproductletter", "prompt_what", "roy.branding", "mart_eting",
-                   "theaigeekk"]
+# 2026-12-18: @coogle.ai -> @coogle.nyang (쿠글·냥 동물 뷰티 살롱). AI tips list retired;
+# benchmark = the 5 accounts the user named (first two are the main ones).
+COOGLE_ACCOUNTS = ["daeng.secretary", "ggooiikim", "queenduckhee", "peppergirl911", "picassong.art"]
 # 2026-12-17: payday.lab -> 꼬꼬와 냥냥(@kkokko.nyangnyang, cute chick & cat reels). Economy list retired;
 # benchmark = the 9 cute-animal accounts the user named (hi.tosiggy.tosoonie first).
 PAYDAY_ACCOUNTS = ["hi.tosiggy.tosoonie", "miiru.kim", "eeepydog", "ttokhee_talkee", "dalbong_otter",
