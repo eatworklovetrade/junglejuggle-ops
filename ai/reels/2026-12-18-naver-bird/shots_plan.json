@@ -1,0 +1,128 @@
+{
+ "session": "7ec5fdc9-0fdc-4281-a69f-660f68c4ca2d",
+ "shots": [
+  {
+   "id": "S1",
+   "who": "h",
+   "line": "네이버가 예약까지 챙겨 주는 비서를 냈어!",
+   "scene": "미용실 의자, 털이 사방으로 폭발한 쿠글 옆 폰이 진동하며 미끄러짐 → 펄쩍 뛰어 폰 붙잡음",
+   "duration": 7,
+   "prompt": "Photoreal cute video, 9:16 vertical. In a tiny cozy hair salon, the chubby fluffy hamster 'Coogle' (attached identity) sits on a small salon chair with his fur ALREADY wildly puffed out in every direction like a messy explosion; from the very first frame a smartphone with a blank glowing screen buzzes and slides across the counter toward him, and he jumps up in surprise and grabs it with both tiny paws, eyes wide, then looks at the camera. At 0.5 seconds Coogle says EXACTLY these Korean words and nothing else, nothing before and nothing after, at a normal quick pace, clearly, mouth in sync: \"네이버가 예약까지 챙겨 주는 비서를 냈어!\" The sentence is finished by 4 seconds. From 5 seconds until the end there is NO speech at all (Coogle hugs the phone excitedly in silence); NO more speaking. Only Coogle speaks. Use the same voice as the attached Coogle voice reference audio. Plain walls, no posters or frames. No text, numbers, logos, posters or signs anywhere.",
+   "refs": [
+    "e2f0dad8-e96b-489c-9b0f-432eb3a4d04d",
+    "ce0a3835-7d56-4c1c-8ac9-918142f826c8"
+   ],
+   "f": "src/S1.mp4"
+  },
+  {
+   "id": "S2",
+   "who": "c",
+   "line": "이름은 버드다냥. 쇼핑이랑 지도도 같이 본다냥.",
+   "scene": "새 둥지 모양 쿠션에서 파랑새 인형을 머리에 얹고 으쓱",
+   "duration": 7,
+   "prompt": "Photoreal cute video, 9:16 vertical. On a round nest-shaped cushion, the fat baby kitten 'Nyang' (attached identity) sits with a small plain blue bird plush toy balanced on its head; from the first frame the kitten is wiggling its round belly and proudly shrugging its shoulders, then tilts its head so the bird plush wobbles. At 0.5 seconds Nyang says EXACTLY these Korean words and nothing else, nothing before and nothing after, at a normal quick pace, clearly, mouth in sync, playful five-year-old boy voice: \"이름은 버드다냥. 쇼핑이랑 지도도 같이 본다냥.\" The sentence is finished by 4 seconds. From 5 seconds until the end there is NO speech at all (Nyang wiggles silently while the bird plush wobbles); NO more speaking. Only Nyang speaks. Use the same voice as the attached Nyang voice reference audio. Plain walls, no posters or frames. No text, numbers, logos, posters or signs anywhere.",
+   "refs": [
+    "a5f9853b-c4c6-4bc5-a0e6-65a15eccdde1",
+    "6fc4b8ce-b345-4e9e-9015-95e617e68bb8"
+   ],
+   "f": "src/S2.mp4"
+  },
+  {
+   "id": "S3",
+   "who": "h",
+   "line": "미용실 갈 때가 되면, 먼저 예약하자고 한대!",
+   "scene": "욕실 거울 앞, 부스스한 털을 앞발로 꾹꾹 누르다 거울 보고 깜짝",
+   "duration": 7,
+   "prompt": "Photoreal cute video, 9:16 vertical. In front of a small bathroom mirror, the chubby fluffy hamster 'Coogle' (attached identity) is busily patting down his messy sticking-out fur with both tiny paws, but it keeps springing back up; he gives up and turns to the camera with a hopeful face. At 0.5 seconds Coogle says EXACTLY these Korean words and nothing else, nothing before and nothing after, at a normal quick pace, clearly, mouth in sync: \"미용실 갈 때가 되면, 먼저 예약하자고 한대!\" The sentence is finished by 4 seconds. From 5 seconds until the end there is NO speech at all (Coogle keeps patting his fur silently); NO more speaking. Only Coogle speaks. Use the same voice as the attached Coogle voice reference audio. Plain walls, no posters or frames. No text, numbers, logos, posters or signs anywhere.",
+   "refs": [
+    "e2f0dad8-e96b-489c-9b0f-432eb3a4d04d",
+    "ce0a3835-7d56-4c1c-8ac9-918142f826c8"
+   ],
+   "f": "src/S3.mp4"
+  },
+  {
+   "id": "S4",
+   "who": "c",
+   "line": "빈 시간 찾아서 달력에 넣고, 길도 알려 준다냥.",
+   "scene": "장난감 자동차에 올라타 출발, 앞발로 방향 가리킴",
+   "duration": 7,
+   "prompt": "Photoreal cute video, 9:16 vertical. In a bright living room, the fat baby kitten 'Nyang' (attached identity) is ALREADY riding a small plain toy car slowly across a wooden floor, one paw on the little steering wheel and the other paw pointing ahead like a tour guide, belly bouncing. At 0.5 seconds Nyang says EXACTLY these Korean words and nothing else, nothing before and nothing after, at a normal quick pace, clearly, mouth in sync, playful five-year-old boy voice: \"빈 시간 찾아서 달력에 넣고, 길도 알려 준다냥.\" The sentence is finished by 4 seconds. From 5 seconds until the end there is NO speech at all (Nyang keeps driving the toy car silently); NO more speaking. Only Nyang speaks. Use the same voice as the attached Nyang voice reference audio. Plain walls, no posters or frames. No text, numbers, logos, posters or signs anywhere.",
+   "refs": [
+    "a5f9853b-c4c6-4bc5-a0e6-65a15eccdde1",
+    "6fc4b8ce-b345-4e9e-9015-95e617e68bb8"
+   ],
+   "f": "src/S4.mp4"
+  },
+  {
+   "id": "S5",
+   "who": "h",
+   "line": "쇼핑할 땐 쿠폰 넣은 제일 싼 값을 찾아 줘!",
+   "scene": "장난감 쇼핑 카트에 해바라기씨 가득 싣고 질주",
+   "duration": 7,
+   "prompt": "Photoreal cute video, 9:16 vertical. In a toy supermarket aisle with plain unlabeled shelves, the chubby fluffy hamster 'Coogle' (attached identity) is ALREADY pushing a tiny toy shopping cart piled high with sunflower seeds at full speed toward the camera, then skids to a stop, cheeks puffed, very pleased. At 0.5 seconds Coogle says EXACTLY these Korean words and nothing else, nothing before and nothing after, at a normal quick pace, clearly, mouth in sync: \"쇼핑할 땐 쿠폰 넣은 제일 싼 값을 찾아 줘!\" The sentence is finished by 3.5 seconds. From 4.5 seconds until the end there is NO speech at all (Coogle munches a seed silently); NO more speaking. Only Coogle speaks. Use the same voice as the attached Coogle voice reference audio. Plain walls, no posters or frames. No text, numbers, logos, posters or signs anywhere.",
+   "refs": [
+    "e2f0dad8-e96b-489c-9b0f-432eb3a4d04d",
+    "ce0a3835-7d56-4c1c-8ac9-918142f826c8"
+   ],
+   "f": "src/S5.mp4"
+  },
+  {
+   "id": "S6",
+   "who": "c",
+   "line": "결제랑 예약 확정은 꼭 내가 눌러야 한다냥.",
+   "scene": "큰 빨간 버튼 앞, 앞발로 꾹 누르고 뿌듯",
+   "duration": 7,
+   "prompt": "Photoreal cute video, 9:16 vertical. On a wooden desk, the fat baby kitten 'Nyang' (attached identity) stands in front of a big round plain red button (no markings); from the first frame Nyang is raising one fluffy paw high, then presses the button firmly with a satisfying squish and puffs out its chest proudly. At 0.5 seconds Nyang says EXACTLY these Korean words and nothing else, nothing before and nothing after, at a normal quick pace, clearly, mouth in sync, playful five-year-old boy voice: \"결제랑 예약 확정은 꼭 내가 눌러야 한다냥.\" The sentence is finished by 4 seconds. From 5 seconds until the end there is NO speech at all (Nyang nods proudly in silence); NO more speaking. Only Nyang speaks. Use the same voice as the attached Nyang voice reference audio. Plain walls, no posters or frames. No text, numbers, logos, posters or signs anywhere.",
+   "refs": [
+    "a5f9853b-c4c6-4bc5-a0e6-65a15eccdde1",
+    "6fc4b8ce-b345-4e9e-9015-95e617e68bb8"
+   ],
+   "f": "src/S6.mp4"
+  },
+  {
+   "id": "S7",
+   "who": "h",
+   "line": "지금은 대기 신청이랑 친구 초대로 차례로 열린대!",
+   "scene": "현관문 앞 줄 선 작은 인형들 사이에서 글자 없는 초대장 흔들며 폴짝",
+   "duration": 7,
+   "prompt": "Photoreal cute video, 9:16 vertical. At a front door, a short neat line of small plain plush toys waits in a queue; the chubby fluffy hamster 'Coogle' (attached identity) is in the line ALREADY hopping up and down and waving a small blank white card (no writing) high above his head, then the door opens just a little crack and he squeaks happily. At 0.5 seconds Coogle says EXACTLY these Korean words and nothing else, nothing before and nothing after, at a normal quick pace, clearly, mouth in sync: \"지금은 대기 신청이랑 친구 초대로 차례로 열린대!\" The sentence is finished by 4 seconds. From 5 seconds until the end there is NO speech at all (Coogle keeps hopping silently); NO more speaking. Only Coogle speaks. Use the same voice as the attached Coogle voice reference audio. Plain walls, no posters or frames. No text, numbers, logos, posters or signs anywhere.",
+   "refs": [
+    "e2f0dad8-e96b-489c-9b0f-432eb3a4d04d",
+    "ce0a3835-7d56-4c1c-8ac9-918142f826c8"
+   ],
+   "f": "src/S7.mp4"
+  },
+  {
+   "id": "S8",
+   "who": "c",
+   "line": "팔로우하고 댓글에 버드! 시작하는 법 보내 준다냥. 안 달면 냥냥펀치다냥.",
+   "scene": "창가 러그, 카메라로 다가와 솜방망이 앞발로 렌즈 콩",
+   "duration": 8,
+   "prompt": "Photoreal cute video, 9:16 vertical. On a soft rug by a sunny window, the fat baby kitten 'Nyang' (attached identity) waddles toward the camera, belly swaying, wiggles happily and near the end gently boops the lens with a soft fluffy paw, smiling. At 0.5 seconds Nyang says EXACTLY these Korean words and nothing else, nothing before and nothing after, at a normal quick pace, clearly, mouth in sync, playful five-year-old boy voice: \"팔로우하고 댓글에 버드! 시작하는 법 보내 준다냥. 안 달면 냥냥펀치다냥.\" The sentence is finished by 5.5 seconds. From 6.5 seconds until the end there is NO speech at all (Nyang just smiles at the lens); NO more speaking. Only Nyang speaks. Use the same voice as the attached Nyang voice reference audio. Plain walls, no posters or frames. No text, numbers, logos, posters or signs anywhere.",
+   "refs": [
+    "a5f9853b-c4c6-4bc5-a0e6-65a15eccdde1",
+    "6fc4b8ce-b345-4e9e-9015-95e617e68bb8"
+   ],
+   "f": "src/S8.mp4"
+  }
+ ],
+ "overlay_plan": {
+  "title": {
+   "l1": "네이버가 낸 비서",
+   "l2": "예약까지 <span class=\"box\">버드</span>"
+  },
+  "chips": {
+   "S2": "네이버 '버드' · 12/16 출시",
+   "S4": "빈 시간 → 캘린더 → 길안내",
+   "S5": "쿠폰 넣은 할인가 비교",
+   "S6": "결제·확정은 내가 직접",
+   "S7": "만 19세 이상 · 초대 순차 오픈",
+   "S8": "댓글에 '버드'"
+  },
+  "cover": {
+   "l1": "네이버 새 비서 '버드'",
+   "l2": "예약까지 <span class=\"box\">챙겨 줘요</span>",
+   "note": "둘이 함께 나온 러다이트 그림(부스스 털 쿠글 + 파랑새 인형 얹은 냥) 위에"
+  }
+ }
+}

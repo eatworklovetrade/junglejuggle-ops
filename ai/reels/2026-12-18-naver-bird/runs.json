@@ -1,0 +1,21 @@
+{
+ "session": "7ec5fdc9-0fdc-4281-a69f-660f68c4ca2d",
+ "task_url": "https://ludyte.com/tasks/d2aee0b5-76d3-5c2b-853c-9b0ee2d8f473",
+ "refs": {
+  "coogle_identity": "e2f0dad8-e96b-489c-9b0f-432eb3a4d04d",
+  "nyang_identity": "a5f9853b-c4c6-4bc5-a0e6-65a15eccdde1",
+  "coogle_voice": "ce0a3835-7d56-4c1c-8ac9-918142f826c8",
+  "nyang_voice": "6fc4b8ce-b345-4e9e-9015-95e617e68bb8"
+ },
+ "S1": "be13acf4-39f1-4239-80af-7c89b3ccbf26",
+ "S2": "d8d8d328-65b4-480c-8c16-ddf772c801f0",
+ "S3": "a4fd6a79-1cc6-426c-ab84-a1c9addfddf4",
+ "S4": "79e4e616-9dc3-4f06-ac44-3c77d1abbaa9",
+ "note": "2026-12-17 09:0x 전송. 메시지마다 aspect_ratio 9:16, duration_seconds 7(S8 8), native_high, upscale=false. 결과 받기·받아쓰기 검수·합성(build3.py)·표지는 쿠글 대화방에서",
+ "children": {
+  "S1": "a97ee42c-0723-48c3-9a5a-510c43aecdae",
+  "S2": "16194ae7-86fc-4f21-a47e-b434c04dc1a7",
+  "S3": "05013ab1-b3ba-4e7c-8300-e4424d15e9a1",
+  "S4": "9552a224-d009-47e9-95dd-0c2cd8e96e1b"
+ }
+}
