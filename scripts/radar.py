@@ -47,9 +47,10 @@ KST = timezone(timedelta(hours=9))
 COOGLE_ACCOUNTS = ["gpt_haterz", "adu.aihub", "lazy_owen", "sebia.ai", "trenddalkak.ai", "grappt_", "ai_newpd",
                    "ai.trend.kr", "pickit_.official", "joshproductletter", "prompt_what", "roy.branding", "mart_eting",
                    "theaigeekk"]
-# 7 economy/trend accounts of the daily benchmark (collect.py BENCHMARKS) + 4 economy accounts added 2026-12-08.
-PAYDAY_ACCOUNTS = ["ekke.now", "newneek.official", "byte._.bites", "careet.official", "eyesmag", "longblack.co",
-                   "3protv.official", "oneline.money", "moneygraphyworld", "economy.notes", "ianpark.vc"]
+# 2026-12-17: payday.lab -> 꼬꼬와 냥냥(@kkokko.nyangnyang, cute chick & cat reels). Economy list retired;
+# benchmark = the 9 cute-animal accounts the user named (hi.tosiggy.tosoonie first).
+PAYDAY_ACCOUNTS = ["hi.tosiggy.tosoonie", "miiru.kim", "eeepydog", "ttokhee_talkee", "dalbong_otter",
+                   "cat_vlog365", "deans.and.beans", "funny_and_danny", "hamster.family__room"]
 
 NEW_HOURS = 48
 HOT_X = 3.0
