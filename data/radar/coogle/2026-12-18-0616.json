@@ -1,0 +1,371 @@
+{
+ "mode": "coogle",
+ "collected_at": "2026-12-17T21:16:25+00:00",
+ "collected_kst": "2026-12-18 06:16",
+ "method": "x_early = (likes+3*comments) / (median age-adjusted E of posts >= 24h) / f(age); hot = x_early >= 3",
+ "accounts": {
+  "daeng.secretary": {
+   "followers": 137498,
+   "media_count": 106,
+   "baseline_E": 4583.0,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "ggooiikim": {
+   "followers": 88766,
+   "media_count": 27,
+   "baseline_E": 13830.0,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 1,
+   "n_hot": 0
+  },
+  "queenduckhee": {
+   "followers": 981,
+   "media_count": 29,
+   "baseline_E": 993.0,
+   "baseline_n": 30,
+   "n_posts": 30,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "peppergirl911": {
+   "followers": 87725,
+   "media_count": 159,
+   "baseline_E": 23295.5,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 1,
+   "n_hot": 0
+  },
+  "picassong.art": {
+   "followers": 184320,
+   "media_count": 602,
+   "baseline_E": 779.8,
+   "baseline_n": 47,
+   "n_posts": 50,
+   "n_new": 4,
+   "n_hot": 1
+  }
+ },
+ "skipped": {},
+ "posts": [
+  {
+   "id": "17962711197316649",
+   "permalink": "https://www.instagram.com/reel/DhDVGz0Jgf5/",
+   "posted_kst": "2026-12-17 22:54",
+   "age_h": 7.4,
+   "format": "릴스",
+   "slides": null,
+   "likes": 3200,
+   "comments": 28,
+   "E": 3284,
+   "x_early": 7.63,
+   "hot": true,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "Moka Eyelash Series 🎢🤣 This time, it’s about what happened a",
+    "last_question": "",
+    "structure": "문장×4>해시태그",
+    "numbers": [],
+    "hashtags": [
+     "#HiggsfieldCreators",
+     "#Higgsfield",
+     "#picamoka",
+     "#picassong"
+    ],
+    "keywords": [
+     "Moka",
+     "Eyelash",
+     "Series",
+     "This",
+     "time",
+     "it",
+     "about",
+     "what",
+     "happened",
+     "at",
+     "an",
+     "amusement"
+    ],
+    "series": "",
+    "chars": 268,
+    "lines": 5,
+    "emoji_per_100": 1.87,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "2",
+   "cover_keywords": [
+    "2"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18142324103507736",
+   "permalink": "https://www.instagram.com/reel/DhAVtj5hLRm/",
+   "posted_kst": "2026-12-16 19:00",
+   "age_h": 35.3,
+   "format": "릴스",
+   "slides": null,
+   "likes": 15875,
+   "comments": 31,
+   "E": 15968,
+   "x_early": 1.36,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "잠시 갸루 패밀리에 맡겨진 나... 샤워지옥이라니",
+    "last_question": "",
+    "structure": "문장>항목>문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "잠시",
+     "갸루",
+     "패밀리에",
+     "맡겨진",
+     "샤워지옥이라니",
+     "Made",
+     "higgsfield",
+     "ai"
+    ],
+    "series": "",
+    "chars": 53,
+    "lines": 3,
+    "emoji_per_100": 0.0,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "세요. 만두",
+   "cover_keywords": [
+    "세요",
+    "만두"
+   ],
+   "visual": "graphic",
+   "face": false,
+   "account": "ggooiikim"
+  },
+  {
+   "id": "18084049136416156",
+   "permalink": "https://www.instagram.com/reel/DhAVoH-JZbs/",
+   "posted_kst": "2026-12-16 19:01",
+   "age_h": 35.2,
+   "format": "릴스",
+   "slides": null,
+   "likes": 26540,
+   "comments": 26,
+   "E": 26618,
+   "x_early": 1.35,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "너 나보다 태닝 자신있어?",
+    "last_question": "너 나보다 태닝 자신있어?",
+    "structure": "질문>문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "나보다",
+     "태닝",
+     "자신있어",
+     "Made",
+     "higgsfield",
+     "ai"
+    ],
+    "series": "",
+    "chars": 39,
+    "lines": 2,
+    "emoji_per_100": 0.0,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "peppergirl911"
+  },
+  {
+   "id": "18129441319933068",
+   "permalink": "https://www.instagram.com/reel/DhD1Z5CB44I/",
+   "posted_kst": "2026-12-18 03:36",
+   "age_h": 2.7,
+   "format": "릴스",
+   "slides": null,
+   "likes": 219,
+   "comments": 7,
+   "E": 240,
+   "x_early": 0.89,
+   "hot": false,
+   "low_confidence": true,
+   "skeleton": {
+    "first_line": "One red button. One sweet disaster. 🍓🎄",
+    "last_question": "",
+    "structure": "문장×3>해시태그",
+    "numbers": [
+     "2",
+     "2"
+    ],
+    "hashtags": [
+     "#HiggsfieldCreator",
+     "#MuseVideo2",
+     "#MokaChu"
+    ],
+    "keywords": [
+     "One",
+     "red",
+     "button",
+     "sweet",
+     "disaster",
+     "Nothing",
+     "beats",
+     "strawberry",
+     "shortcake",
+     "at",
+     "Christmas",
+     "Made"
+    ],
+    "series": "",
+    "chars": 170,
+    "lines": 4,
+    "emoji_per_100": 1.18,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "muse 4",
+   "cover_keywords": [
+    "muse",
+    "4"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "17923517388538463",
+   "permalink": "https://www.instagram.com/reel/DhAsmzVvz3H/",
+   "posted_kst": "2026-12-16 22:22",
+   "age_h": 31.9,
+   "format": "릴스",
+   "slides": null,
+   "likes": 337,
+   "comments": 16,
+   "E": 385,
+   "x_early": 0.59,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "Secret Santa gave me trash all week… or did they? 🎁 60s one ",
+    "last_question": "마니또한테 쓰레기만 받았는데… 알고 보니? 🎁",
+    "structure": "문장×4>해시태그>문장",
+    "numbers": [
+     "60",
+     "7",
+     "7",
+     "7",
+     "60",
+     "7"
+    ],
+    "hashtags": [
+     "#PixVerse",
+     "#PixVerseV7",
+     "#AIvideo",
+     "#MokaChu",
+     "#SecretSanta"
+    ],
+    "keywords": [
+     "Secret",
+     "Santa",
+     "gave",
+     "me",
+     "trash",
+     "all",
+     "week",
+     "or",
+     "did",
+     "they",
+     "one",
+     "take"
+    ],
+    "series": "",
+    "chars": 258,
+    "lines": 6,
+    "emoji_per_100": 1.16,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "Pixverse one take 60 2000 omni Reference",
+   "cover_keywords": [
+    "Pixverse",
+    "one",
+    "take",
+    "60",
+    "2000",
+    "omni",
+    "Reference"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18101127290406255",
+   "permalink": "https://www.instagram.com/reel/DhDCwKihFtR/",
+   "posted_kst": "2026-12-17 20:14",
+   "age_h": 10.0,
+   "format": "릴스",
+   "slides": null,
+   "likes": 161,
+   "comments": 10,
+   "E": 191,
+   "x_early": 0.4,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "The pitter-patter of excitement for Christmas🩷💙",
+    "last_question": "",
+    "structure": "문장×2>해시태그",
+    "numbers": [],
+    "hashtags": [
+     "#higgsfieldcreators",
+     "#higgsfieldcpp",
+     "#picassong",
+     "#picapinky"
+    ],
+    "keywords": [
+     "The",
+     "pitter",
+     "patter",
+     "of",
+     "excitement",
+     "Christmas",
+     "Made",
+     "higgsfield",
+     "ai"
+    ],
+    "series": "",
+    "chars": 130,
+    "lines": 3,
+    "emoji_per_100": 1.54,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  }
+ ]
+}
