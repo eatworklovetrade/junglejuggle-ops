@@ -1,0 +1,67 @@
+{
+ "bgm": "src/bgm_animals2.m4a",
+ "bgm_start": 0,
+ "cfg": {
+  "title": {
+   "l1": "정전기로 털 폭발",
+   "l2": "냥 원장 <span class=\"box\">응급처치</span>"
+  },
+  "titleEndShot": "S2",
+  "chips": [
+   {
+    "shot": "S2",
+    "html": "① 보습 미스트 칙칙",
+    "cls": "white",
+    "top": 300,
+    "rot": -2
+   },
+   {
+    "shot": "S3",
+    "html": "② 마른 털엔 보습이 먼저",
+    "cls": "yellow",
+    "top": 300,
+    "rot": 2
+   }
+  ],
+  "cta": {
+   "shot": "S4",
+   "kw": "",
+   "sulk": "",
+   "sulkTop": 1250
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "who": "h",
+   "f": "src/V1.mp4",
+   "subs": [
+    "으악, <span class=\"hl\">정전기</span> 때문에<br>털이 터졌어쿠!"
+   ]
+  },
+  {
+   "id": "S2",
+   "who": "c",
+   "f": "src/V2.mp4",
+   "subs": [
+    "<span class=\"hl\">보습 미스트</span>부터<br>칙칙 하라냥."
+   ]
+  },
+  {
+   "id": "S3",
+   "who": "h",
+   "f": "src/V3.mp4",
+   "subs": [
+    "와, 진짜<br>가라앉는다쿠!"
+   ]
+  },
+  {
+   "id": "S4",
+   "who": "c",
+   "f": "src/V4.mp4",
+   "subs": [
+    "팔로우하면<br>다음 손님도 보여 준다냥."
+   ]
+  }
+ ]
+}
