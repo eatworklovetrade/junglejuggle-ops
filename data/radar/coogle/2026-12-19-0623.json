@@ -1,0 +1,325 @@
+{
+ "mode": "coogle",
+ "collected_at": "2026-12-18T21:23:14+00:00",
+ "collected_kst": "2026-12-19 06:23",
+ "method": "x_early = (likes+3*comments) / (median age-adjusted E of posts >= 24h) / f(age); hot = x_early >= 3",
+ "accounts": {
+  "daeng.secretary": {
+   "followers": 137435,
+   "media_count": 106,
+   "baseline_E": 4583.0,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "ggooiikim": {
+   "followers": 88959,
+   "media_count": 28,
+   "baseline_E": 13884.5,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "queenduckhee": {
+   "followers": 987,
+   "media_count": 29,
+   "baseline_E": 992.0,
+   "baseline_n": 30,
+   "n_posts": 30,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "peppergirl911": {
+   "followers": 87984,
+   "media_count": 160,
+   "baseline_E": 23800.0,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "picassong.art": {
+   "followers": 184244,
+   "media_count": 604,
+   "baseline_E": 774.3,
+   "baseline_n": 48,
+   "n_posts": 50,
+   "n_new": 5,
+   "n_hot": 1
+  }
+ },
+ "skipped": {},
+ "posts": [
+  {
+   "id": "17962711197316649",
+   "permalink": "https://www.instagram.com/reel/DhDVGz0Jgf5/",
+   "posted_kst": "2026-12-17 22:54",
+   "age_h": 31.5,
+   "format": "릴스",
+   "slides": null,
+   "likes": 5421,
+   "comments": 36,
+   "E": 5529,
+   "x_early": 8.59,
+   "hot": true,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "Moka Eyelash Series 🎢🤣 This time, it’s about what happened a",
+    "last_question": "",
+    "structure": "문장×4>해시태그",
+    "numbers": [],
+    "hashtags": [
+     "#HiggsfieldCreators",
+     "#Higgsfield",
+     "#picamoka",
+     "#picassong"
+    ],
+    "keywords": [
+     "Moka",
+     "Eyelash",
+     "Series",
+     "This",
+     "time",
+     "it",
+     "about",
+     "what",
+     "happened",
+     "at",
+     "an",
+     "amusement"
+    ],
+    "series": "",
+    "chars": 268,
+    "lines": 5,
+    "emoji_per_100": 1.87,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "2",
+   "cover_keywords": [
+    "2"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18129441319933068",
+   "permalink": "https://www.instagram.com/reel/DhD1Z5CB44I/",
+   "posted_kst": "2026-12-18 03:36",
+   "age_h": 26.8,
+   "format": "릴스",
+   "slides": null,
+   "likes": 563,
+   "comments": 17,
+   "E": 614,
+   "x_early": 0.98,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "One red button. One sweet disaster. 🍓🎄",
+    "last_question": "",
+    "structure": "문장×3>해시태그",
+    "numbers": [
+     "2",
+     "2"
+    ],
+    "hashtags": [
+     "#HiggsfieldCreator",
+     "#MuseVideo2",
+     "#MokaChu"
+    ],
+    "keywords": [
+     "One",
+     "red",
+     "button",
+     "sweet",
+     "disaster",
+     "Nothing",
+     "beats",
+     "strawberry",
+     "shortcake",
+     "at",
+     "Christmas",
+     "Made"
+    ],
+    "series": "",
+    "chars": 170,
+    "lines": 4,
+    "emoji_per_100": 1.18,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "muse 4",
+   "cover_keywords": [
+    "muse",
+    "4"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "17989719332895703",
+   "permalink": "https://www.instagram.com/reel/DhFchDOhNra/",
+   "posted_kst": "2026-12-18 18:37",
+   "age_h": 11.8,
+   "format": "릴스",
+   "slides": null,
+   "likes": 297,
+   "comments": 17,
+   "E": 348,
+   "x_early": 0.69,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "[광고] 나도 이 춤 따라 추고 싶은데… 몸이 안 따라줘🥹",
+    "last_question": "",
+    "structure": "문장×3>이모지소제목>문장>해시태그",
+    "numbers": [
+     "2.6"
+    ],
+    "hashtags": [
+     "#드리미나",
+     "#드리미나파트너",
+     "#Dreamina",
+     "#DreaminaCanvas",
+     "#DreaminaPartner"
+    ],
+    "keywords": [
+     "광고",
+     "나도",
+     "따라",
+     "추고",
+     "싶은데",
+     "몸이",
+     "따라줘",
+     "드리미나",
+     "캔버스에서",
+     "모션",
+     "추출부터",
+     "영상"
+    ],
+    "series": "광고",
+    "chars": 212,
+    "lines": 6,
+    "emoji_per_100": 1.42,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "cover_text": "26",
+   "cover_keywords": [
+    "26"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18101127290406255",
+   "permalink": "https://www.instagram.com/reel/DhDCwKihFtR/",
+   "posted_kst": "2026-12-17 20:14",
+   "age_h": 34.2,
+   "format": "릴스",
+   "slides": null,
+   "likes": 206,
+   "comments": 11,
+   "E": 239,
+   "x_early": 0.37,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "The pitter-patter of excitement for Christmas🩷💙",
+    "last_question": "",
+    "structure": "문장×2>해시태그",
+    "numbers": [],
+    "hashtags": [
+     "#higgsfieldcreators",
+     "#higgsfieldcpp",
+     "#picassong",
+     "#picapinky"
+    ],
+    "keywords": [
+     "The",
+     "pitter",
+     "patter",
+     "of",
+     "excitement",
+     "Christmas",
+     "Made",
+     "higgsfield",
+     "ai"
+    ],
+    "series": "",
+    "chars": 130,
+    "lines": 3,
+    "emoji_per_100": 1.54,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18118224032464173",
+   "permalink": "https://www.instagram.com/reel/DhFpzLHJr_p/",
+   "posted_kst": "2026-12-18 20:32",
+   "age_h": 9.8,
+   "format": "릴스",
+   "slides": null,
+   "likes": 0,
+   "comments": 0,
+   "E": 0,
+   "x_early": 0.0,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "Moka Eyelash Series 🎢🤣 This time, it’s about what happened a",
+    "last_question": "",
+    "structure": "문장×3>해시태그",
+    "numbers": [],
+    "hashtags": [
+     "#HiggsfieldCreators",
+     "#Higgsfield",
+     "#picamoka",
+     "#picassong"
+    ],
+    "keywords": [
+     "Moka",
+     "Eyelash",
+     "Series",
+     "This",
+     "time",
+     "it",
+     "about",
+     "what",
+     "happened",
+     "at",
+     "an",
+     "amusement"
+    ],
+    "series": "",
+    "chars": 205,
+    "lines": 4,
+    "emoji_per_100": 1.95,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  }
+ ]
+}
