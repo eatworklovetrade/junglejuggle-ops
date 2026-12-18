@@ -1,0 +1,18 @@
+{
+ "bgm": "src/bgm_animals2.m4a",
+ "bgm_start": 0,
+ "voice_lufs": -25,
+ "bgm_lufs": -22,
+ "cfg": {
+  "title": {"l1": "전날 밤 셀프 네일", "l2": "<span class=\"box\">대참사</span>"},
+  "titleEndShot": "S1",
+  "titleEnd": 3.0,
+  "chips": [],
+  "cta": {"shot": "S3", "kw": "", "sulk": "", "off": true}
+ },
+ "shots": [
+  {"id": "S1", "who": "h", "f": "src/V1.mp4", "subs": [], "ss": 0.0, "ee": 9.6},
+  {"id": "S2", "who": "c", "f": "src/V2.mp4", "subs": [], "ss": 0.0, "ee": 9.6},
+  {"id": "S3", "who": "c", "f": "src/V3.mp4", "subs": [], "ss": 0.0, "ee": 9.8}
+ ]
+}
