@@ -1,0 +1,207 @@
+{
+ "collected_at": "2026-12-18T23:45:41+00:00",
+ "collected_kst": "2026-12-19 08:45",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 286,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1479,
+   "new": 7
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 4
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 3
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 6
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 3
+  }
+ },
+ "items": [
+  {
+   "source": "OpenAI",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "date": "2026-12-18T11:30+00:00",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how o…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "date": "2026-12-18T08:00+00:00",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "date": "2026-12-18T08:00+00:00",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API."
+  },
+  {
+   "source": "OpenAI",
+   "title": "From better models to faster inference with Etched",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18T00:00+00:00",
+   "summary": "OpenAI models sped up inference on Etched chips."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Market beyond your means",
+   "link": "https://openai.com/index/market-beyond-your-means",
+   "date": "2026-12-18T00:00+00:00",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Global post-election report",
+   "link": "https://openai.com/index/global-post-election-report",
+   "date": "2026-12-17T17:00+00:00",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026."
+  },
+  {
+   "source": "OpenAI",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "link": "https://openai.com/business/customer-stories/perfectted",
+   "date": "2026-12-17T00:00+00:00",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its…"
+  },
+  {
+   "source": "Google AI",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "date": "2026-12-18T16:00+00:00",
+   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+  },
+  {
+   "source": "Google AI",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "date": "2026-12-17T17:00+00:00",
+   "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for b…"
+  },
+  {
+   "source": "Google AI",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "date": "2026-12-17T17:00+00:00",
+   "summary": "The new Google Finance app is now on iOS."
+  },
+  {
+   "source": "Google AI",
+   "title": "What artists taught us about creative tools in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "date": "2026-12-17T14:00+00:00",
+   "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools."
+  },
+  {
+   "source": "Gemini",
+   "title": "Introducing Gemini Helium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18T16:00+00:00",
+   "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and …"
+  },
+  {
+   "source": "Gemini",
+   "title": "A new fund to help scientists validate AI-generated ideas",
+   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+   "date": "2026-12-17T17:00+00:00",
+   "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing bre…"
+  },
+  {
+   "source": "Gemini",
+   "title": "What artists taught us about creative tools in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "date": "2026-12-17T14:00+00:00",
+   "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools."
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "date": "2026-12-18T05:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "date": "2026-12-18T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "date": "2026-12-17T19:24+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "date": "2026-12-17T17:52+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "date": "2026-12-17T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "link": "https://huggingface.co/blog/smolswarm",
+   "date": "2026-12-17T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "51bodila/101-percent-of-astra-6.3",
+   "link": "https://github.com/51bodila/101-percent-of-astra-6.3",
+   "date": "2026-12-17T17:43:09Z",
+   "summary": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend.",
+   "stars": 988
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+   "link": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+   "date": "2026-12-18T16:12:00Z",
+   "summary": "Best AI For Generating Images And Videos For Free.",
+   "stars": 958
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "TiElixir/blender-anything",
+   "link": "https://github.com/TiElixir/blender-anything",
+   "date": "2026-12-16T12:56:18Z",
+   "summary": "Film a place on your phone, get it back in Blender at real size.",
+   "stars": 879
+  }
+ ]
+}
