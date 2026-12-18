@@ -1,0 +1,8 @@
+{"shots":[
+ {"f":"src/P1.mp4","ss":0.3,"ee":4.8},
+ {"f":"src/P2.mp4","ss":0.6,"ee":6.0},
+ {"f":"src/P3b.mp4","ss":0.0,"ee":1.3},
+ {"f":"src/P3.mp4","ss":1.1,"ee":4.6,"crop":"500:889:256:330"},
+ {"f":"src/P4.mp4","ss":0.3,"ee":5.4},
+ {"f":"src/P5.mp4","ss":0.5,"ee":6.0}
+],"bgm":"../src/bgm_animals2.m4a","title_end":3.0,"fx_vol":0.85}
