@@ -5,12 +5,12 @@ CC BY/BY-SA 곡은 캡션에 크레딧(곡명 - 아티스트, 라이선스)을 �
 
 | 파일 | 곡 | 아티스트 | 라이선스 | 원본 | 추가일 |
 | --- | --- | --- | --- | --- | --- |
+| music/library/upbeat/urtzi-azkue-tell-me-feat-khaoula-bouchkhi-43db0f.mp3 | Tell Me (feat Khaoula Bouchkhi) | Urtzi Azkue | CC BY-SA 3.0 | https://www.jamendo.com/track/508903 | 2026-12-19 |
 | music/library/upbeat/caroline-the-game-6910f8.mp3 | The Game | Caroline | CC BY-SA 3.0 | https://www.jamendo.com/track/1504822 | 2026-12-12 |
 | music/library/upbeat/caroline-so-high-dc500b.mp3 | So High | Caroline | CC BY 3.0 | https://www.jamendo.com/track/1533251 | 2026-11-21 |
 | music/library/upbeat/tryad-alone-648616.mp3 | Alone | Tryad | CC BY-SA 2.5 | https://www.jamendo.com/track/26738 | 2026-11-14 |
 | music/library/upbeat/devon-elizabeth-nothing-new-bf7d0f.mp3 | Nothing New | Devon Elizabeth | CC BY 3.0 | https://www.jamendo.com/track/1227192 | 2026-11-14 |
 | music/library/upbeat/david-amber-i-luv-it-feat-ashley-jana-421431.mp3 | i LuV iT (feat. Ashley Jana) | David Amber | CC BY 3.0 | https://www.jamendo.com/track/1243461 | 2026-11-14 |
-| music/library/upbeat/lawrence-beamen-looking-for-me-08fbf0.mp3 | Looking For Me | LAWRENCE BEAMEN | CC BY-SA 3.0 | https://www.jamendo.com/track/1439531 | 2026-11-14 |
 | music/library/upbeat/felixjd-make-believe-aa349a.mp3 | Make Believe | Felixjd | CC BY 3.0 | https://www.jamendo.com/track/366748 | 2026-11-09 |
 | music/library/upbeat/manhat10-dreams-822c17.mp3 | Dreams | Manhat10 | CC BY 3.0 | https://www.jamendo.com/track/1215808 | 2026-11-09 |
 | music/library/upbeat/neon-niteclub-i-want-you-d485c8.mp3 | I Want You | Neon NiteClub | CC BY-SA 3.0 | https://www.jamendo.com/track/1187780 | 2026-11-09 |
@@ -32,20 +32,20 @@ CC BY/BY-SA 곡은 캡션에 크레딧(곡명 - 아티스트, 라이선스)을 �
 | music/library/upbeat/hasenchat-all-my-life-male-pop-mix-d42ba7.mp3 | All my Life ( Male Pop Mix ) | Hasenchat | CC BY-SA 3.0 | https://www.jamendo.com/track/1270845 | 2026-11-08 |
 | music/library/upbeat/seth-power-only-life-68e7d5.mp3 | Only Life | Seth Power | CC BY 3.0 | https://www.jamendo.com/track/1483589 | 2026-11-08 |
 | music/library/upbeat/lilly-wolf-nightmare-277a3b.mp3 | Nightmare | Lilly Wolf | CC BY 3.0 | https://www.jamendo.com/track/1093610 | 2026-11-08 |
+| music/library/tense/jonathan-dimmel-you-ve-got-it-900c00.mp3 | You've Got It | Jonathan Dimmel | CC BY-SA 3.0 | https://www.jamendo.com/track/938329 | 2026-12-19 |
+| music/library/tense/the-monster-brothers-i-had-it-all-6756d2.mp3 | I Had it All | The Monster Brothers | CC BY-SA 3.0 | https://www.jamendo.com/track/856136 | 2026-12-19 |
+| music/library/tense/shezzy-k-turn-up-216600.mp3 | Turn Up | Shezzy.K | CC BY-SA 3.0 | https://www.jamendo.com/track/1160475 | 2026-12-19 |
 | music/library/tense/jonathan-dimmel-my-thoughts-5bd294.mp3 | My Thoughts | Jonathan Dimmel | CC BY-SA 3.0 | https://www.jamendo.com/track/938330 | 2026-12-12 |
 | music/library/tense/non-camera-to-be-alive-9ce1f1.mp3 | To Be Alive | Non Camera | CC BY 3.0 | https://www.jamendo.com/track/1111315 | 2026-12-12 |
 | music/library/tense/josh-woodward-insomnia-e0dbc1.mp3 | Insomnia | Josh Woodward | CC BY 3.0 | https://www.jamendo.com/track/78306 | 2026-11-21 |
 | music/library/tense/devon-elizabeth-like-a-sigh-5fd0b5.mp3 | Like A Sigh | Devon Elizabeth | CC BY 3.0 | https://www.jamendo.com/track/1227194 | 2026-11-21 |
 | music/library/tense/tryad-i-see-7a9ce3.mp3 | I see | Tryad | CC BY-SA 2.0 | https://www.jamendo.com/track/774 | 2026-11-21 |
-| music/library/tense/portrayal-departures-cef661.mp3 | Departures | Portrayal | CC BY 3.0 | https://www.jamendo.com/track/1317772 | 2026-11-21 |
-| music/library/tense/rxbyn-breathe-e1dff8.mp3 | Breathe | Rxbyn | CC BY 3.0 | https://www.jamendo.com/track/1593007 | 2026-11-21 |
 | music/library/tense/a-virtual-friend-paris-la-nuit-f82a5e.mp3 | Paris La Nuit | A Virtual Friend | CC BY 3.0 | https://www.jamendo.com/track/1217479 | 2026-11-14 |
 | music/library/tense/wordsmith-fill-the-space-95c7c1.mp3 | Fill the Space | Wordsmith | CC BY 3.0 | https://www.jamendo.com/track/1490068 | 2026-11-14 |
 | music/library/tense/wordsmith-on-the-come-up-b172b5.mp3 | On the Come Up | Wordsmith | CC BY 3.0 | https://www.jamendo.com/track/1564155 | 2026-11-14 |
 | music/library/tense/a-virtual-friend-clair-obscur-3f9911.mp3 | Clair Obscur | A Virtual Friend | CC BY 3.0 | https://www.jamendo.com/track/2043553 | 2026-11-14 |
 | music/library/tense/kidd-young-paradise-featuring-scolla-cbb641.mp3 | Paradise (Featuring Scolla) | Kidd Young | CC BY-SA 3.0 | https://www.jamendo.com/track/1157594 | 2026-11-14 |
 | music/library/tense/zero-project-pass-me-by-feat-konnie-689ae5.mp3 | Pass me by (feat. Konnie) | zero-project | CC BY 3.0 | https://www.jamendo.com/track/2250638 | 2026-11-14 |
-| music/library/tense/jason-silver-bye-bye-love-b31628.mp3 | Bye Bye Love | Jason Silver | CC BY-SA 3.0 | https://www.jamendo.com/track/398186 | 2026-11-14 |
 | music/library/tense/melanie-ungar-what-is-love-7872ad.mp3 | What Is Love | Melanie Ungar | CC BY 3.0 | https://www.jamendo.com/track/1204669 | 2026-11-09 |
 | music/library/tense/chaz-robinson-love-will-come-back-again-f6eb10.mp3 | Love Will Come Back Again | Chaz Robinson | CC BY-SA 3.0 | https://www.jamendo.com/track/1141572 | 2026-11-09 |
 | music/library/tense/modern-pitch-boys-girls-toys-words-fb1ecf.mp3 | Boys, Girls, Toys & Words | Modern Pitch | CC BY-SA 3.0 | https://www.jamendo.com/track/1165005 | 2026-11-09 |
@@ -58,9 +58,10 @@ CC BY/BY-SA 곡은 캡션에 크레딧(곡명 - 아티스트, 라이선스)을 �
 | music/library/tense/lollita-lollita-on-flawless-de559e.mp3 | Lollita On Flawless | Lollita | CC BY-SA 3.0 | https://www.jamendo.com/track/1255497 | 2026-11-09 |
 | music/library/tense/pal-zoltan-illes-a-drama-of-hope-romantic-dramatic-d1fd34.mp3 | A Drama Of Hope (Romantic, Dramatic) | Pal Zoltan Illes | CC BY-SA 3.0 | https://www.jamendo.com/track/875313 | 2026-11-08 |
 | music/library/tense/pal-zoltan-illes-tainted-vision-dramatic-1f1120.mp3 | Tainted Vision (Dramatic) | Pal Zoltan Illes | CC BY-SA 3.0 | https://www.jamendo.com/track/875314 | 2026-11-08 |
+| music/library/chill/secret-babies-shines-in-blue-da3f69.mp3 | Shines in Blue | Secret Babies | CC BY-SA 3.0 | https://www.jamendo.com/track/736472 | 2026-12-19 |
+| music/library/chill/elephant-funeral-the-mountains-fe1ea5.mp3 | The Mountains | Elephant Funeral | CC BY 3.0 | https://www.jamendo.com/track/1781860 | 2026-12-19 |
+| music/library/chill/devilhorns-in-mind-murderer-s-anthem-devilhorns-pr-1a7aab.mp3 | murderer's anthem! - devilhorns! (prod. devilhorns!) | devilhorns in mind | CC BY 3.0 | https://www.jamendo.com/track/1639292 | 2026-12-19 |
 | music/library/chill/madelyn-munsell-adventure-7407fa.mp3 | Adventure | madelyn munsell | CC BY 3.0 | https://www.jamendo.com/track/1174821 | 2026-12-05 |
-| music/library/chill/backspace-backspace-remix-bb9a07.mp3 | ЛСП - Маленький принц (BackSpace Remix) | BackSpace | CC BY 3.0 | https://www.jamendo.com/track/1505035 | 2026-12-05 |
-| music/library/chill/sleepless-lost-number-9eebde.mp3 | Lost Number | Sleepless | CC BY-SA 3.0 | https://www.jamendo.com/track/719754 | 2026-12-05 |
 | music/library/chill/quietly-concerned-finding-our-way-in-the-dark-075dc6.mp3 | Finding Our Way in the Dark | Quietly Concerned | CC BY-SA 3.0 | https://www.jamendo.com/track/1033372 | 2026-11-28 |
 | music/library/chill/madelyn-munsell-street-signs-and-white-lies-1d0033.mp3 | Street Signs and White Lies | madelyn munsell | CC BY 3.0 | https://www.jamendo.com/track/1174820 | 2026-11-14 |
 | music/library/chill/law-les-files-d-attente-cd889d.mp3 | Les files d'attente | Law' | CC BY-SA 3.0 | https://www.jamendo.com/track/964535 | 2026-11-14 |
@@ -68,7 +69,6 @@ CC BY/BY-SA 곡은 캡션에 크레딧(곡명 - 아티스트, 라이선스)을 �
 | music/library/chill/pierce-murphy-athens-f82aa5.mp3 | Athens | Pierce Murphy | CC BY 3.0 | https://www.jamendo.com/track/1860165 | 2026-11-14 |
 | music/library/chill/josh-woodward-the-parade-6a8ee0.mp3 | The Parade | Josh Woodward | CC BY 3.0 | https://www.jamendo.com/track/162027 | 2026-11-14 |
 | music/library/chill/bayard-russell-i-know-cc46e3.mp3 | I Know | Bayard Russell | CC BY-SA 3.0 | https://www.jamendo.com/track/1033252 | 2026-11-14 |
-| music/library/chill/sevennotes-lights-lounge-piano-ab3c2c.mp3 | Lights Lounge Piano | Sevennotes | CC BY 3.0 | https://www.jamendo.com/track/2011896 | 2026-11-14 |
 | music/library/chill/pokki-dj-energy-d3f628.mp3 | Energy | Pokki DJ | CC BY 3.0 | https://www.jamendo.com/track/1129271 | 2026-11-14 |
 | music/library/chill/tryad-struttin-196415.mp3 | Struttin' | Tryad | CC BY-SA 2.5 | https://www.jamendo.com/track/26736 | 2026-11-09 |
 | music/library/chill/lollita-lollita-don-t-let-me-go-feat-youngbirdy-eb8415.mp3 | Lollita Don't Let Me Go feat. Youngbirdy | Lollita | CC BY-SA 2.0 | https://www.jamendo.com/track/1103000 | 2026-11-09 |
