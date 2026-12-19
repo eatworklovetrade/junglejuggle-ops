@@ -19,6 +19,9 @@
 - D4 run c9f80920-20c5-463b-bcee-708003bd5283 → child 236188e4-3b9a-4d8a-ae92-6c3ae73afb88
 - D5 run 6cb149ff-18ed-4b3d-8021-69de1fdecc0e → child 750a0f48-e3a8-4db0-bc11-57f66e994a53 (첫 요청 8ca90e6d는 queue_full)
 
+## 상태 (2026-12-19 09:20 KST)
+- 5샷 모두 생성 완료: 756x1344 세로, 6초, 소리 있음. 원본 주소 만료 12/20 08:58~09:18 KST.
+
 ## 다음 할 일 (쿠글 대화방, Chrome 'Browser 1' 필요)
 클라우드 예약 실행이라 Chrome이 없어 원본을 못 받음(R2 주소는 샌드박스에서 403). 원본 주소는 get_run(child id)로 다시 받기(24시간 유효).
 받기(src/D1~D5.mp4) → 검수(세로, stt_check + vad_filter=True로 사람 말 없음, 프레임으로 시작 상태·인과·캐릭터, 틀린 샷만 다시) → 2026-12-18-static-fur/v3/build5.py·cut.json 방식으로 하드 컷 25~30초, 0~3초 제목 '드라이어 켰더니 / 털 회오리' → 오디오 틈·길이·받아쓰기 → 표지(쿠글 콘 머리 얼굴 클로즈업 + '털 회오리') → caption.txt → out/.
