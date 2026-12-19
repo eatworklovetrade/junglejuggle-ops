@@ -1,0 +1,167 @@
+{
+ "collected_at": "2026-12-19T23:05:34+00:00",
+ "collected_kst": "2026-12-20 08:05",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 287,
+   "new": 1
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1481,
+   "new": 7
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 1
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 1
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 2
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 5
+  }
+ },
+ "items": [
+  {
+   "source": "Anthropic",
+   "title": "expanding safeguards ai research",
+   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "date": "2026-12-19T16:01:24.149Z",
+   "summary": "(제목은 주소에서 만든 것 — 원문 확인 필요)"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "date": "2026-12-18T11:30+00:00",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how o…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "date": "2026-12-18T08:00+00:00",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "date": "2026-12-18T08:00+00:00",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API."
+  },
+  {
+   "source": "OpenAI",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "date": "2026-12-18T00:00+00:00",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "link": "https://openai.com/business/customer-stories/qodo",
+   "date": "2026-12-18T00:00+00:00",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users …"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Market beyond your means",
+   "link": "https://openai.com/index/market-beyond-your-means",
+   "date": "2026-12-18T00:00+00:00",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "From better models to faster inference with Etched",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18T00:00+00:00",
+   "summary": "OpenAI models sped up inference on Etched chips."
+  },
+  {
+   "source": "Google AI",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "date": "2026-12-18T16:00+00:00",
+   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+  },
+  {
+   "source": "Gemini",
+   "title": "Introducing Gemini Helium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18T16:00+00:00",
+   "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and …"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "date": "2026-12-18T05:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "date": "2026-12-18T00:00+00:00",
+   "summary": ""
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "the-shop/mitnc",
+   "link": "https://github.com/the-shop/mitnc",
+   "date": "2026-12-19T13:24:49Z",
+   "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "stars": 1423
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "Bndrwe/bob",
+   "link": "https://github.com/Bndrwe/bob",
+   "date": "2026-12-18T20:56:48Z",
+   "summary": "3D modeling, lighting and path tracing for AI agents.",
+   "stars": 1147
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "web-casa/divemakeup",
+   "link": "https://github.com/web-casa/divemakeup",
+   "date": "2026-12-17T04:27:51Z",
+   "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through scr…",
+   "stars": 1024
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "IA-pour-adultes/ai-best-video-tool",
+   "link": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+   "date": "2026-12-14T07:54:36Z",
+   "summary": "Create hot AI photos and videos without all the annoying limits.",
+   "stars": 997
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "xzx34/PaperDraw",
+   "link": "https://github.com/xzx34/PaperDraw",
+   "date": "2026-12-16T21:50:17Z",
+   "summary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code an…",
+   "stars": 954
+  }
+ ]
+}

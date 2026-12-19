@@ -1,0 +1,268 @@
+{
+ "mode": "coogle",
+ "collected_at": "2026-12-19T23:05:29+00:00",
+ "collected_kst": "2026-12-20 08:05",
+ "method": "x_early = (likes+3*comments) / (median age-adjusted E of posts >= 24h) / f(age); hot = x_early >= 3",
+ "accounts": {
+  "daeng.secretary": {
+   "followers": 137362,
+   "media_count": 106,
+   "baseline_E": 4584.0,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "ggooiikim": {
+   "followers": 89067,
+   "media_count": 26,
+   "baseline_E": 13937.0,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "queenduckhee": {
+   "followers": 1018,
+   "media_count": 29,
+   "baseline_E": 996.0,
+   "baseline_n": 30,
+   "n_posts": 30,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "peppergirl911": {
+   "followers": 88260,
+   "media_count": 161,
+   "baseline_E": 21473.0,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 1,
+   "n_hot": 0
+  },
+  "picassong.art": {
+   "followers": 184070,
+   "media_count": 605,
+   "baseline_E": 761.0,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 3,
+   "n_hot": 0
+  }
+ },
+ "skipped": {},
+ "posts": [
+  {
+   "id": "18216410356364221",
+   "permalink": "https://www.instagram.com/reel/DhHScbnhd11/",
+   "posted_kst": "2026-12-19 11:47",
+   "age_h": 20.3,
+   "format": "릴스",
+   "slides": null,
+   "likes": 542,
+   "comments": 20,
+   "E": 602,
+   "x_early": 1.03,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "You’ve sent me so many hearts.",
+    "last_question": "",
+    "structure": "문장×6>해시태그",
+    "numbers": [
+     "2",
+     "2"
+    ],
+    "hashtags": [
+     "#HiggsfieldCreators",
+     "#MuseVideo2",
+     "#MokaChu",
+     "#Picassong",
+     "#ChristmasGift"
+    ],
+    "keywords": [
+     "it",
+     "to",
+     "Moka",
+     "You",
+     "ve",
+     "sent",
+     "me",
+     "so",
+     "many",
+     "hearts",
+     "Now",
+     "my"
+    ],
+    "series": "",
+    "chars": 281,
+    "lines": 7,
+    "emoji_per_100": 1.42,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "17989719332895703",
+   "permalink": "https://www.instagram.com/reel/DhFchDOhNra/",
+   "posted_kst": "2026-12-18 18:37",
+   "age_h": 37.5,
+   "format": "릴스",
+   "slides": null,
+   "likes": 385,
+   "comments": 17,
+   "E": 436,
+   "x_early": 0.67,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "[광고] 나도 이 춤 따라 추고 싶은데… 몸이 안 따라줘🥹",
+    "last_question": "",
+    "structure": "문장×3>이모지소제목>문장>해시태그",
+    "numbers": [
+     "2.6"
+    ],
+    "hashtags": [
+     "#드리미나",
+     "#드리미나파트너",
+     "#Dreamina",
+     "#DreaminaCanvas",
+     "#DreaminaPartner"
+    ],
+    "keywords": [
+     "광고",
+     "나도",
+     "따라",
+     "추고",
+     "싶은데",
+     "몸이",
+     "따라줘",
+     "드리미나",
+     "캔버스에서",
+     "모션",
+     "추출부터",
+     "영상"
+    ],
+    "series": "광고",
+    "chars": 212,
+    "lines": 6,
+    "emoji_per_100": 1.42,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "cover_text": "26",
+   "cover_keywords": [
+    "26"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18158489008543293",
+   "permalink": "https://www.instagram.com/reel/DhH8BQap3CM/",
+   "posted_kst": "2026-12-19 17:53",
+   "age_h": 14.2,
+   "format": "릴스",
+   "slides": null,
+   "likes": 5117,
+   "comments": 53,
+   "E": 5276,
+   "x_early": 0.35,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "콩갸루의 뽀송한 아기 냄새가 탐났던 갸루들 주목ㅋ 🍼💜",
+    "last_question": "",
+    "structure": "문장×10",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "콩갸루",
+     "냄새",
+     "로우바이브",
+     "콩갸루의",
+     "뽀송한",
+     "아기",
+     "냄새가",
+     "탐났던",
+     "갸루들",
+     "주목",
+     "우리도",
+     "장착"
+    ],
+    "series": "",
+    "chars": 265,
+    "lines": 10,
+    "emoji_per_100": 1.51,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "peppergirl911"
+  },
+  {
+   "id": "18118224032464173",
+   "permalink": "https://www.instagram.com/reel/DhFpzLHJr_p/",
+   "posted_kst": "2026-12-18 20:32",
+   "age_h": 35.5,
+   "format": "릴스",
+   "slides": null,
+   "likes": 1,
+   "comments": 0,
+   "E": 1,
+   "x_early": 0.0,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "Moka Eyelash Series 🎢🤣 This time, it’s about what happened a",
+    "last_question": "",
+    "structure": "문장×3>해시태그",
+    "numbers": [],
+    "hashtags": [
+     "#HiggsfieldCreators",
+     "#Higgsfield",
+     "#picamoka",
+     "#picassong"
+    ],
+    "keywords": [
+     "Moka",
+     "Eyelash",
+     "Series",
+     "This",
+     "time",
+     "it",
+     "about",
+     "what",
+     "happened",
+     "at",
+     "an",
+     "amusement"
+    ],
+    "series": "",
+    "chars": 205,
+    "lines": 4,
+    "emoji_per_100": 1.95,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  }
+ ]
+}
