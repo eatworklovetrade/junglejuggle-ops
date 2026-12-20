@@ -1,0 +1,51 @@
+{
+ "collected_at": "2026-12-20T23:37:11+00:00",
+ "collected_kst": "2026-12-21 08:37",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 287,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1481,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 1
+  }
+ },
+ "items": [
+  {
+   "source": "GitHub 인기 신규",
+   "title": "RitOnchain/opentick",
+   "link": "https://github.com/RitOnchain/opentick",
+   "date": "2026-12-19T18:23:00Z",
+   "summary": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.",
+   "stars": 996
+  }
+ ]
+}
