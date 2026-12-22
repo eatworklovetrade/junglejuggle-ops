@@ -1,0 +1,167 @@
+{
+ "collected_at": "2026-12-22T02:12:44+00:00",
+ "collected_kst": "2026-12-22 11:12",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 289,
+   "new": 2
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1487,
+   "new": 5
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 1
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 1
+  },
+  "Google DeepMind": {
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 2
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 6
+  }
+ },
+ "items": [
+  {
+   "source": "Anthropic",
+   "title": "piloting a speed limit",
+   "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "date": "2026-12-22T00:51:34.562Z",
+   "summary": "(제목은 주소에서 만든 것 — 원문 확인 필요)"
+  },
+  {
+   "source": "Anthropic",
+   "title": "updating claudes constitution",
+   "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "date": "2026-12-21T18:40:56.003Z",
+   "summary": "(제목은 주소에서 만든 것 — 원문 확인 필요)"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Introducing OpenAI Voyager",
+   "link": "https://openai.com/index/voyager",
+   "date": "2026-12-21T14:00+00:00",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to s…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "date": "2026-12-21T06:00+00:00",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulat…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "The next generation of game development",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "date": "2026-12-21T05:44+00:00",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "date": "2026-12-21T00:00+00:00",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "date": "2026-12-21T00:00+00:00",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they m…"
+  },
+  {
+   "source": "Google AI",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "date": "2026-12-21T16:00+00:00",
+   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Goog…"
+  },
+  {
+   "source": "Gemini",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "date": "2026-12-21T16:00+00:00",
+   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Goog…"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "date": "2026-12-21T18:12+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "date": "2026-12-21T17:08+00:00",
+   "summary": ""
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
+   "link": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+   "date": "2026-12-17T18:51:24Z",
+   "summary": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the bro…",
+   "stars": 2228
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+   "link": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+   "date": "2026-12-15T16:38:48Z",
+   "summary": "Uncensored AI image & video generator for adults (18+).",
+   "stars": 1783
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+   "link": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+   "date": "2026-12-15T16:19:47Z",
+   "summary": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and …",
+   "stars": 1743
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "Sudhendra/pretrain-index",
+   "link": "https://github.com/Sudhendra/pretrain-index",
+   "date": "2026-12-19T21:14:14Z",
+   "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-ver…",
+   "stars": 1657
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "erlansandi76/AI-Futa-Manhwa-Generator",
+   "link": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+   "date": "2026-12-17T18:20:29Z",
+   "summary": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with …",
+   "stars": 1304
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "arkanapatrick/AI-Waifu-Generator",
+   "link": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+   "date": "2026-12-17T18:14:39Z",
+   "summary": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures.",
+   "stars": 1299
+  }
+ ]
+}
