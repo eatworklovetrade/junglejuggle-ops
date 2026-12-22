@@ -1,0 +1,398 @@
+{
+ "mode": "coogle",
+ "collected_at": "2026-12-22T05:56:04+00:00",
+ "collected_kst": "2026-12-22 14:56",
+ "method": "x_early = (likes+3*comments) / (median age-adjusted E of posts >= 24h) / f(age); hot = x_early >= 3",
+ "accounts": {
+  "daeng.secretary": {
+   "followers": 137215,
+   "media_count": 106,
+   "baseline_E": 4582.5,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "ggooiikim": {
+   "followers": 89263,
+   "media_count": 27,
+   "baseline_E": 11772.0,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 2,
+   "n_hot": 0
+  },
+  "queenduckhee": {
+   "followers": 1036,
+   "media_count": 30,
+   "baseline_E": 964.0,
+   "baseline_n": 31,
+   "n_posts": 31,
+   "n_new": 1,
+   "n_hot": 0
+  },
+  "peppergirl911": {
+   "followers": 88793,
+   "media_count": 162,
+   "baseline_E": 21333.0,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 1,
+   "n_hot": 0
+  },
+  "picassong.art": {
+   "followers": 183768,
+   "media_count": 608,
+   "baseline_E": 745.0,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 3,
+   "n_hot": 1
+  }
+ },
+ "skipped": {},
+ "posts": [
+  {
+   "id": "17920470015484050",
+   "permalink": "https://www.instagram.com/reel/DhLLEJ7BkBv/",
+   "posted_kst": "2026-12-21 00:01",
+   "age_h": 38.9,
+   "format": "릴스",
+   "slides": null,
+   "likes": 7320,
+   "comments": 18,
+   "E": 7374,
+   "x_early": 11.55,
+   "hot": true,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "When a J and a P Travel Together",
+    "last_question": "",
+    "structure": "문장×5>해시태그",
+    "numbers": [],
+    "hashtags": [
+     "#flovaai",
+     "#happywan",
+     "#MBTI",
+     "#trable",
+     "#mokahina"
+    ],
+    "keywords": [
+     "When",
+     "Travel",
+     "Together",
+     "J와",
+     "P가",
+     "함께",
+     "여행을",
+     "가면",
+     "short",
+     "film",
+     "by",
+     "picassong"
+    ],
+    "series": "",
+    "chars": 168,
+    "lines": 6,
+    "emoji_per_100": 0.0,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18002899781830164",
+   "permalink": "https://www.instagram.com/reel/DhNX7fTh0YP/",
+   "posted_kst": "2026-12-21 20:31",
+   "age_h": 18.4,
+   "format": "릴스",
+   "slides": null,
+   "likes": 964,
+   "comments": 18,
+   "E": 1018,
+   "x_early": 1.81,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "All Moka wants for Christmas is to clock out. 🎄🩰",
+    "last_question": "Can someone please hide the key? 🥹",
+    "structure": "문장×6>해시태그",
+    "numbers": [
+     "2.6",
+     "26"
+    ],
+    "hashtags": [
+     "#picsartpartner",
+     "#Seedance26",
+     "#Picsart",
+     "#MokaChu",
+     "#Christmas"
+    ],
+    "keywords": [
+     "광고",
+     "All",
+     "Moka",
+     "wants",
+     "Christmas",
+     "is",
+     "to",
+     "clock",
+     "out",
+     "Can",
+     "someone",
+     "please"
+    ],
+    "series": "",
+    "chars": 249,
+    "lines": 7,
+    "emoji_per_100": 2.01,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "cover_text": "MICS",
+   "cover_keywords": [
+    "MICS"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18151265014590774",
+   "permalink": "https://www.instagram.com/p/DhM6cvflK0i/",
+   "posted_kst": "2026-12-21 16:12",
+   "age_h": 22.7,
+   "format": "캐러셀 4장",
+   "slides": 4,
+   "likes": 12095,
+   "comments": 18,
+   "E": 12149,
+   "x_early": 1.31,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "친구에게 보내기 좋은 짤 모음",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "친구에게",
+     "보내기",
+     "좋은",
+     "모음"
+    ],
+    "series": "",
+    "chars": 16,
+    "lines": 1,
+    "emoji_per_100": 0.0,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "5 AEG 오늘도",
+   "cover_keywords": [
+    "5",
+    "AEG",
+    "오늘도"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "ggooiikim"
+  },
+  {
+   "id": "18404915398202744",
+   "permalink": "https://www.instagram.com/reel/DhK3GQdJzZn/",
+   "posted_kst": "2026-12-20 21:07",
+   "age_h": 41.8,
+   "format": "릴스",
+   "slides": null,
+   "likes": 18667,
+   "comments": 23,
+   "E": 18736,
+   "x_early": 1.02,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "#협찬 갸루가 격투기를 한다면? ㅋㅋ",
+    "last_question": "#협찬 갸루가 격투기를 한다면? ㅋㅋ",
+    "structure": "해시태그>항목>문장",
+    "numbers": [],
+    "hashtags": [
+     "#협찬"
+    ],
+    "keywords": [
+     "갸루가",
+     "격투기를",
+     "한다면",
+     "Made",
+     "higgsfield",
+     "ai"
+    ],
+    "series": "",
+    "chars": 46,
+    "lines": 3,
+    "emoji_per_100": 0.0,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "cover_text": "한다면? 1",
+   "cover_keywords": [
+    "한다면",
+    "1"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "peppergirl911"
+  },
+  {
+   "id": "18382348537213534",
+   "permalink": "https://www.instagram.com/reel/DhKmiMURh5m/",
+   "posted_kst": "2026-12-20 18:42",
+   "age_h": 44.2,
+   "format": "릴스",
+   "slides": null,
+   "likes": 468,
+   "comments": 2,
+   "E": 474,
+   "x_early": 0.56,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "인생 손해보지말자",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "인생",
+     "손해보지말자"
+    ],
+    "series": "",
+    "chars": 9,
+    "lines": 1,
+    "emoji_per_100": 0.0,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "남친 특징 5 타깃",
+   "cover_keywords": [
+    "남친",
+    "특징",
+    "5",
+    "타깃"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "queenduckhee"
+  },
+  {
+   "id": "18146628787621607",
+   "permalink": "https://www.instagram.com/reel/DhK4wtOh2kS/",
+   "posted_kst": "2026-12-20 21:20",
+   "age_h": 41.6,
+   "format": "릴스",
+   "slides": null,
+   "likes": 4152,
+   "comments": 36,
+   "E": 4260,
+   "x_early": 0.42,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "군고구마 팔다가 뒤질뻔 했꾸이 🥹",
+    "last_question": "",
+    "structure": "문장>항목>문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "군고구마",
+     "팔다가",
+     "뒤질뻔",
+     "했꾸이",
+     "Made",
+     "higgsfield",
+     "ai"
+    ],
+    "series": "",
+    "chars": 44,
+    "lines": 3,
+    "emoji_per_100": 2.27,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "ggooiikim"
+  },
+  {
+   "id": "17966550474000013",
+   "permalink": "https://www.instagram.com/reel/DhKcwKHPh3W/",
+   "posted_kst": "2026-12-20 17:17",
+   "age_h": 45.6,
+   "format": "릴스",
+   "slides": null,
+   "likes": 121,
+   "comments": 1,
+   "E": 124,
+   "x_early": 0.19,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "47 messages. One little ❤️.",
+    "last_question": "Who’s the J and who‘s the P? 👀",
+    "structure": "문장×7>해시태그",
+    "numbers": [
+     "47"
+    ],
+    "hashtags": [
+     "#flovaai",
+     "#happywan",
+     "#MBTI",
+     "#MokaHina",
+     "#Picassong"
+    ],
+    "keywords": [
+     "messages",
+     "One",
+     "little",
+     "month",
+     "of",
+     "planning",
+     "suitcase",
+     "packed",
+     "at",
+     "very",
+     "last",
+     "minute"
+    ],
+    "series": "",
+    "chars": 277,
+    "lines": 8,
+    "emoji_per_100": 1.44,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "4 4",
+   "cover_keywords": [
+    "4",
+    "4"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  }
+ ]
+}
