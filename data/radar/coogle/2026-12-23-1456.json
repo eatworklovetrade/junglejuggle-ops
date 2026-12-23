@@ -1,0 +1,312 @@
+{
+ "mode": "coogle",
+ "collected_at": "2026-12-23T05:56:00+00:00",
+ "collected_kst": "2026-12-23 14:56",
+ "method": "x_early = (likes+3*comments) / (median age-adjusted E of posts >= 24h) / f(age); hot = x_early >= 3",
+ "accounts": {
+  "daeng.secretary": {
+   "followers": 137274,
+   "media_count": 107,
+   "baseline_E": 4521.0,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 1,
+   "n_hot": 0
+  },
+  "ggooiikim": {
+   "followers": 89532,
+   "media_count": 28,
+   "baseline_E": 11828.0,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 2,
+   "n_hot": 1
+  },
+  "queenduckhee": {
+   "followers": 1049,
+   "media_count": 30,
+   "baseline_E": 964.0,
+   "baseline_n": 31,
+   "n_posts": 31,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "peppergirl911": {
+   "followers": 88918,
+   "media_count": 163,
+   "baseline_E": 21468.0,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "picassong.art": {
+   "followers": 183643,
+   "media_count": 609,
+   "baseline_E": 745.0,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 2,
+   "n_hot": 0
+  }
+ },
+ "skipped": {},
+ "posts": [
+  {
+   "id": "17947272447392592",
+   "permalink": "https://www.instagram.com/reel/DhPxumxBmw0/",
+   "posted_kst": "2026-12-22 19:00",
+   "age_h": 19.9,
+   "format": "릴스",
+   "slides": null,
+   "likes": 53996,
+   "comments": 88,
+   "E": 54260,
+   "x_early": 5.99,
+   "hot": true,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "꾸이 또리 연애의 조건",
+    "last_question": "",
+    "structure": "문장>항목>문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "꾸이",
+     "또리",
+     "연애의",
+     "조건",
+     "Made",
+     "higgsfield",
+     "ai"
+    ],
+    "series": "",
+    "chars": 39,
+    "lines": 3,
+    "emoji_per_100": 0.0,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "ggooiikim"
+  },
+  {
+   "id": "17970364800251596",
+   "permalink": "https://www.instagram.com/reel/DhPro0Eh6lc/",
+   "posted_kst": "2026-12-22 18:00",
+   "age_h": 20.9,
+   "format": "릴스",
+   "slides": null,
+   "likes": 9248,
+   "comments": 326,
+   "E": 10226,
+   "x_early": 2.92,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "펀치야, 우리도 여기서 손 흔들고 있다멍 🐾",
+    "last_question": "",
+    "structure": "문장×6",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "We",
+     "펀치야",
+     "우리도",
+     "여기서",
+     "흔들고",
+     "있다멍",
+     "오래오래",
+     "기억할게",
+     "re",
+     "waving",
+     "back",
+     "Punch"
+    ],
+    "series": "",
+    "chars": 127,
+    "lines": 6,
+    "emoji_per_100": 4.72,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "daeng.secretary"
+  },
+  {
+   "id": "18002899781830164",
+   "permalink": "https://www.instagram.com/reel/DhNX7fTh0YP/",
+   "posted_kst": "2026-12-21 20:31",
+   "age_h": 42.4,
+   "format": "릴스",
+   "slides": null,
+   "likes": 1164,
+   "comments": 18,
+   "E": 1218,
+   "x_early": 1.89,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "All Moka wants for Christmas is to clock out. 🎄🩰",
+    "last_question": "Can someone please hide the key? 🥹",
+    "structure": "문장×6>해시태그",
+    "numbers": [
+     "2.6",
+     "26"
+    ],
+    "hashtags": [
+     "#picsartpartner",
+     "#Seedance26",
+     "#Picsart",
+     "#MokaChu",
+     "#Christmas"
+    ],
+    "keywords": [
+     "광고",
+     "All",
+     "Moka",
+     "wants",
+     "Christmas",
+     "is",
+     "to",
+     "clock",
+     "out",
+     "Can",
+     "someone",
+     "please"
+    ],
+    "series": "",
+    "chars": 249,
+    "lines": 7,
+    "emoji_per_100": 2.01,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "cover_text": "MICS",
+   "cover_keywords": [
+    "MICS"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18151265014590774",
+   "permalink": "https://www.instagram.com/p/DhM6cvflK0i/",
+   "posted_kst": "2026-12-21 16:12",
+   "age_h": 46.7,
+   "format": "캐러셀 4장",
+   "slides": 4,
+   "likes": 14718,
+   "comments": 19,
+   "E": 14775,
+   "x_early": 1.42,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "친구에게 보내기 좋은 짤 모음",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "친구에게",
+     "보내기",
+     "좋은",
+     "모음"
+    ],
+    "series": "",
+    "chars": 16,
+    "lines": 1,
+    "emoji_per_100": 0.0,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "5 AEG 오늘도",
+   "cover_keywords": [
+    "5",
+    "AEG",
+    "오늘도"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "ggooiikim"
+  },
+  {
+   "id": "17920067277499146",
+   "permalink": "https://www.instagram.com/reel/DhQHN-EOJfV/",
+   "posted_kst": "2026-12-22 22:03",
+   "age_h": 16.9,
+   "format": "릴스",
+   "slides": null,
+   "likes": 274,
+   "comments": 16,
+   "E": 322,
+   "x_early": 0.59,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "Comment ”Gift“ and I’ll send you the 1,000 free credits link",
+    "last_question": "🔗 1,000 free credits: https://manus.im/redeem?c=P32M2V26",
+    "structure": "문장×5>해시태그×2",
+    "numbers": [
+     "1,000",
+     "1,000",
+     "32",
+     "2",
+     "26"
+    ],
+    "hashtags": [
+     "#ManusPartner",
+     "#ManusAI",
+     "#ManusVideoEditor",
+     "#AlchemyMode",
+     "#ad"
+    ],
+    "keywords": [
+     "you",
+     "free",
+     "credits",
+     "like",
+     "Christmas",
+     "Comment",
+     "Gift",
+     "ll",
+     "send",
+     "link",
+     "plus",
+     "how"
+    ],
+    "series": "",
+    "chars": 356,
+    "lines": 7,
+    "emoji_per_100": 0.84,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "cover_text": "MY GIFT IS SUSPICIOUSLY HEAVY 보낸 이상하게 무겁",
+   "cover_keywords": [
+    "GIFT",
+    "SUSPICIOUSLY",
+    "HEAVY",
+    "보낸",
+    "이상하게",
+    "무겁"
+   ],
+   "visual": "graphic",
+   "face": false,
+   "account": "picassong.art"
+  }
+ ]
+}
