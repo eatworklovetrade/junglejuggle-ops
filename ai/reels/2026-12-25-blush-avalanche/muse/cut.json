@@ -1,0 +1,7 @@
+{"shots":[
+ {"f":"../src/B1b.mp4","ss":0.0,"ee":6.0},
+ {"f":"../src/B2.mp4","ss":0.3,"ee":5.8},
+ {"f":"../src/B3.mp4","ss":2.0,"ee":6.0},
+ {"f":"../src/B4.mp4","ss":0.3,"ee":5.0},
+ {"f":"../src/B5c.mp4","ss":0.0,"ee":6.0}],
+ "bgm":"../../2026-12-19-self-nail/src/bgm_animals2.m4a","title_end":3.0,"fx_vol":0.85}
