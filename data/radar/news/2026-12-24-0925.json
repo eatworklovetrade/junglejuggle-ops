@@ -1,0 +1,126 @@
+{
+ "collected_at": "2026-12-24T00:25:24+00:00",
+ "collected_kst": "2026-12-24 09:25",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 289,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1491,
+   "new": 3
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 1
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 1
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 6
+  }
+ },
+ "items": [
+  {
+   "source": "OpenAI",
+   "title": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "date": "2026-12-23T00:00+00:00",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+  },
+  {
+   "source": "OpenAI",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "date": "2026-12-22T19:00+00:00",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial sea…"
+  },
+  {
+   "source": "OpenAI",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "date": "2026-12-22T12:00+00:00",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run."
+  },
+  {
+   "source": "Gemini",
+   "title": "How we got Gemini back to the frontier",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "date": "2026-12-22T19:20+00:00",
+   "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Googl…"
+  },
+  {
+   "source": "Google DeepMind",
+   "title": "Bringing real-time security oversight to AI agents",
+   "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "date": "2026-12-22T14:02+00:00",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "PycKamil/skyfall",
+   "link": "https://github.com/PycKamil/skyfall",
+   "date": "2026-12-19T22:45:06Z",
+   "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI.",
+   "stars": 1870
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "qybaihe/skyphone",
+   "link": "https://github.com/qybaihe/skyphone",
+   "date": "2026-12-20T16:38:28Z",
+   "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime compu…",
+   "stars": 977
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "LEXUGE/robotic",
+   "link": "https://github.com/LEXUGE/robotic",
+   "date": "2026-12-20T11:23:33Z",
+   "summary": "Block known Anthropic source networks",
+   "stars": 875
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "JoasASantos/artex-arsenal-kit",
+   "link": "https://github.com/JoasASantos/artex-arsenal-kit",
+   "date": "2026-12-18T00:46:49Z",
+   "summary": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platfo…",
+   "stars": 698
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "link": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "date": "2026-12-18T09:07:51Z",
+   "summary": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 ·…",
+   "stars": 632
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "jd-opensource/AnyDive",
+   "link": "https://github.com/jd-opensource/AnyDive",
+   "date": "2026-12-17T05:47:05Z",
+   "summary": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of comput…",
+   "stars": 629
+  }
+ ]
+}
