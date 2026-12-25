@@ -1,0 +1,99 @@
+{
+ "collected_at": "2026-12-25T00:18:31+00:00",
+ "collected_kst": "2026-12-25 09:18",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 289,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1492,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 7
+  }
+ },
+ "items": [
+  {
+   "source": "GitHub 인기 신규",
+   "title": "cvhris144/uncensored-ai-photo-video-generators",
+   "link": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+   "date": "2026-12-24T08:25:57Z",
+   "summary": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text.",
+   "stars": 2030
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "vunokfertoas/codex-jailbreak",
+   "link": "https://github.com/vunokfertoas/codex-jailbreak",
+   "date": "2026-12-21T22:18:06Z",
+   "summary": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex…",
+   "stars": 1555
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "khang99kl/ai-pentest",
+   "link": "https://github.com/khang99kl/ai-pentest",
+   "date": "2026-12-22T00:14:01Z",
+   "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/…",
+   "stars": 1172
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "adaptyteam/paywall-expert",
+   "link": "https://github.com/adaptyteam/paywall-expert",
+   "date": "2026-12-24T01:17:11Z",
+   "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "stars": 1079
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "yetone/alma",
+   "link": "https://github.com/yetone/alma",
+   "date": "2026-12-24T12:09:19Z",
+   "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "stars": 989
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "thom-heinrich/piratecontextprotocol",
+   "link": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "date": "2026-12-20T12:23:43Z",
+   "summary": "A link is all you need to connect your LLM to anything you control.",
+   "stars": 778
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+   "link": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+   "date": "2026-12-22T09:24:35Z",
+   "summary": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework.",
+   "stars": 772
+  }
+ ]
+}
