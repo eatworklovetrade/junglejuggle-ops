@@ -1,0 +1,67 @@
+{
+ "collected_at": "2026-12-26T00:03:40+00:00",
+ "collected_kst": "2026-12-26 09:03",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 289,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1492,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 3
+  }
+ },
+ "items": [
+  {
+   "source": "GitHub 인기 신규",
+   "title": "binkljinokef/dsh-purge",
+   "link": "https://github.com/binkljinokef/dsh-purge",
+   "date": "2026-12-21T22:17:21Z",
+   "summary": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_pr…",
+   "stars": 819
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "erfanzar/inferrax",
+   "link": "https://github.com/erfanzar/inferrax",
+   "date": "2026-12-22T23:17:36Z",
+   "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+   "stars": 796
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "ConnorAILaurent/PawMuse",
+   "link": "https://github.com/ConnorAILaurent/PawMuse",
+   "date": "2026-12-22T08:07:57Z",
+   "summary": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS…",
+   "stars": 710
+  }
+ ]
+}
