@@ -1,0 +1,67 @@
+{
+ "collected_at": "2026-12-26T23:43:56+00:00",
+ "collected_kst": "2026-12-27 08:43",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 289,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1492,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 3
+  }
+ },
+ "items": [
+  {
+   "source": "GitHub 인기 신규",
+   "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "link": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "date": "2026-12-24T08:52:02Z",
+   "summary": "Compare AI image and video generators by quality, consistency and cost per result.",
+   "stars": 2051
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "context-dot-dev/blood-browser",
+   "link": "https://github.com/context-dot-dev/blood-browser",
+   "date": "2026-12-25T22:36:33Z",
+   "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP …",
+   "stars": 2043
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "pingdotgg/t3os",
+   "link": "https://github.com/pingdotgg/t3os",
+   "date": "2026-12-21T09:14:37Z",
+   "summary": "An OS for your agents.",
+   "stars": 1324
+  }
+ ]
+}
