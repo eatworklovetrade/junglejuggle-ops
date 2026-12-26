@@ -32,6 +32,7 @@ CC BY/BY-SA 곡은 캡션에 크레딧(곡명 - 아티스트, 라이선스)을 �
 | music/library/upbeat/hasenchat-all-my-life-male-pop-mix-d42ba7.mp3 | All my Life ( Male Pop Mix ) | Hasenchat | CC BY-SA 3.0 | https://www.jamendo.com/track/1270845 | 2026-11-08 |
 | music/library/upbeat/seth-power-only-life-68e7d5.mp3 | Only Life | Seth Power | CC BY 3.0 | https://www.jamendo.com/track/1483589 | 2026-11-08 |
 | music/library/upbeat/lilly-wolf-nightmare-277a3b.mp3 | Nightmare | Lilly Wolf | CC BY 3.0 | https://www.jamendo.com/track/1093610 | 2026-11-08 |
+| music/library/tense/sunwill-star-fall-ceba15.mp3 | Star Fall | Sunwill | CC BY-SA 3.0 | https://www.jamendo.com/track/1086545 | 2026-12-26 |
 | music/library/tense/jonathan-dimmel-you-ve-got-it-900c00.mp3 | You've Got It | Jonathan Dimmel | CC BY-SA 3.0 | https://www.jamendo.com/track/938329 | 2026-12-19 |
 | music/library/tense/the-monster-brothers-i-had-it-all-6756d2.mp3 | I Had it All | The Monster Brothers | CC BY-SA 3.0 | https://www.jamendo.com/track/856136 | 2026-12-19 |
 | music/library/tense/shezzy-k-turn-up-216600.mp3 | Turn Up | Shezzy.K | CC BY-SA 3.0 | https://www.jamendo.com/track/1160475 | 2026-12-19 |
@@ -39,7 +40,6 @@ CC BY/BY-SA 곡은 캡션에 크레딧(곡명 - 아티스트, 라이선스)을 �
 | music/library/tense/non-camera-to-be-alive-9ce1f1.mp3 | To Be Alive | Non Camera | CC BY 3.0 | https://www.jamendo.com/track/1111315 | 2026-12-12 |
 | music/library/tense/josh-woodward-insomnia-e0dbc1.mp3 | Insomnia | Josh Woodward | CC BY 3.0 | https://www.jamendo.com/track/78306 | 2026-11-21 |
 | music/library/tense/devon-elizabeth-like-a-sigh-5fd0b5.mp3 | Like A Sigh | Devon Elizabeth | CC BY 3.0 | https://www.jamendo.com/track/1227194 | 2026-11-21 |
-| music/library/tense/tryad-i-see-7a9ce3.mp3 | I see | Tryad | CC BY-SA 2.0 | https://www.jamendo.com/track/774 | 2026-11-21 |
 | music/library/tense/a-virtual-friend-paris-la-nuit-f82a5e.mp3 | Paris La Nuit | A Virtual Friend | CC BY 3.0 | https://www.jamendo.com/track/1217479 | 2026-11-14 |
 | music/library/tense/wordsmith-fill-the-space-95c7c1.mp3 | Fill the Space | Wordsmith | CC BY 3.0 | https://www.jamendo.com/track/1490068 | 2026-11-14 |
 | music/library/tense/wordsmith-on-the-come-up-b172b5.mp3 | On the Come Up | Wordsmith | CC BY 3.0 | https://www.jamendo.com/track/1564155 | 2026-11-14 |
