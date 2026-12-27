@@ -1,0 +1,5411 @@
+{
+ "account": "eyesmag",
+ "collected_at": "2026-12-27T18:38:40+00:00",
+ "followers_count": 1456174,
+ "media_count": 73121,
+ "posts": [
+  {
+   "id": "18134289829872937",
+   "comments_count": 50,
+   "like_count": 3266,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhdNyHCoDHK/",
+   "timestamp": "2026-12-27T15:09:07+0000",
+   "slides": 4,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "SM 신인 남돌 익스틴스 인사 올립니다.🫪 SM엔터테인먼트의 새로운 남자 아이돌 ‘익스틴스’의 틱톡 계정이 ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "9",
+     "25"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "익스틴스",
+     "틱톡",
+     "SM",
+     "신인",
+     "남돌",
+     "인사",
+     "올립니다",
+     "SM엔터테인먼트의",
+     "새로운",
+     "남자",
+     "아이돌",
+     "계정이"
+    ],
+    "series": "",
+    "chars": 149,
+    "lines": 1,
+    "emoji_per_100": 2.01,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "인사 올립니다",
+    "cover_chars": 6,
+    "visual": "graphic",
+    "top5_share": 0.851,
+    "n_colors": 33,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#70F0F0"
+    ]
+   }
+  },
+  {
+   "id": "17878578513601685",
+   "comments_count": 4,
+   "like_count": 382,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dhc9thjC3CR/",
+   "timestamp": "2026-12-27T12:49:26+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "2026년 마지막 일요일을 행복하게 마무리한 이유.🎧 파주 헤이리 예술마을 카메라타(camerata_offi",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "2026년",
+     "90"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "마지막",
+     "일요일을",
+     "행복하게",
+     "마무리한",
+     "이유",
+     "파주",
+     "헤이리",
+     "예술마을",
+     "카메라타",
+     "camerata",
+     "official",
+     "에서"
+    ],
+    "series": "",
+    "chars": 284,
+    "lines": 1,
+    "emoji_per_100": 1.76,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "슬림 2026 날레",
+    "cover_chars": 8,
+    "visual": "graphic",
+    "top5_share": 0.856,
+    "n_colors": 26,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#503030"
+    ]
+   }
+  },
+  {
+   "id": "18365992534216792",
+   "comments_count": 2,
+   "like_count": 514,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhcxgAnigue/",
+   "timestamp": "2026-12-27T11:03:24+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 헤네시와 함께 한층 뜨거워진 성수의 연말.🔥 ‘헤네시 아티스트리 x 나카스하이볼클럽 라이브’ 현장에 ",
+    "last_question": "",
+    "structure": "해시태그>문장×3",
+    "numbers": [
+     "19"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "헤네시",
+     "나카스하이볼클럽",
+     "음주는",
+     "헤네시와",
+     "함께",
+     "한층",
+     "뜨거워진",
+     "성수의",
+     "연말",
+     "아티스트리",
+     "라이브",
+     "현장에"
+    ],
+    "series": "",
+    "chars": 428,
+    "lines": 4,
+    "emoji_per_100": 0.7,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "마지막 이런 IS 버려",
+    "cover_chars": 9,
+    "visual": "graphic",
+    "top5_share": 0.615,
+    "n_colors": 49,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "17957323410050016",
+   "comments_count": 214,
+   "like_count": 40098,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dhcrhe0i8zJ/",
+   "timestamp": "2026-12-27T10:10:34+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "드디어 떴다 프랭크 오션 크리스마스 신곡.🎄 소문만 무성했던 프랭크 오션의 신곡이 인스타그램에 6분 가량의 ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "6"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "프랭크",
+     "오션",
+     "드디어",
+     "떴다",
+     "크리스마스",
+     "신곡",
+     "소문만",
+     "무성했던",
+     "오션의",
+     "신곡이",
+     "인스타그램에",
+     "가량의"
+    ],
+    "series": "",
+    "chars": 145,
+    "lines": 1,
+    "emoji_per_100": 1.38,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "드디어 신곡",
+    "cover_chars": 5,
+    "visual": "graphic",
+    "top5_share": 0.652,
+    "n_colors": 28,
+    "face": false,
+    "colors": [
+     "#101030",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "18120471038022775",
+   "comments_count": 37,
+   "like_count": 1611,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhcqgVDiMWm/",
+   "timestamp": "2026-12-27T10:02:43+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 성수동에 등장한 브롤스타즈? 그런데 고수는 다 뺐읍니다.💚바로 오늘, 성수동에서는 브롤스타즈(braw",
+    "last_question": "#광고 성수동에 등장한 브롤스타즈? 그런데 고수는 다 뺐읍니다.💚바로 오늘, 성수동에서는 브롤스타즈(braw",
+    "structure": "해시태그",
+    "numbers": [
+     "2만"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "브롤스타즈",
+     "고수",
+     "고수가",
+     "성수동에",
+     "등장한",
+     "그런데",
+     "고수는",
+     "뺐읍니다",
+     "성수동에서는",
+     "brawlstars",
+     "korea",
+     "사절단"
+    ],
+    "series": "",
+    "chars": 324,
+    "lines": 1,
+    "emoji_per_100": 1.23,
+    "ends_with_question": true,
+    "giveaway": true,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "",
+    "cover_chars": 0,
+    "visual": "photo",
+    "top5_share": 0.449,
+    "n_colors": 87,
+    "face": false,
+    "colors": [
+     "#303030",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "18510864355103405",
+   "comments_count": 6,
+   "like_count": 532,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhcouFHCNV-/",
+   "timestamp": "2026-12-27T09:46:11+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "덕분에 올해 연말도 행복하게.💖 연말이 제철인 뮤지션 크러쉬(crush9244). 콘서트 마지막 날 하이라이",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "9244"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "덕분에",
+     "올해",
+     "연말도",
+     "행복하게",
+     "연말이",
+     "제철인",
+     "뮤지션",
+     "크러쉬",
+     "crush",
+     "콘서트",
+     "마지막",
+     "하이라이트"
+    ],
+    "series": "",
+    "chars": 78,
+    "lines": 1,
+    "emoji_per_100": 2.56,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "러쉬 콘서트 주세",
+    "cover_chars": 7,
+    "visual": "graphic",
+    "top5_share": 0.668,
+    "n_colors": 38,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303050"
+    ]
+   }
+  },
+  {
+   "id": "18673007965018696",
+   "comments_count": 2,
+   "like_count": 3217,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dhcm6u-oBoL/",
+   "timestamp": "2026-12-27T09:29:30+0000",
+   "slides": 9,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "타블로가 대변해 주는 인생 짤 모음.🗂️ 팟캐스트와 유튜브 등 다양한 활동을 이어가고 있는 에픽하이 타블로(",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "인생",
+     "blobyblo",
+     "짤들이",
+     "타블로가",
+     "대변해",
+     "주는",
+     "모음",
+     "팟캐스트와",
+     "유튜브",
+     "다양한",
+     "활동을",
+     "이어가고"
+    ],
+    "series": "",
+    "chars": 245,
+    "lines": 1,
+    "emoji_per_100": 1.22,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "인생",
+    "cover_chars": 2,
+    "visual": "photo",
+    "top5_share": 0.55,
+    "n_colors": 32,
+    "face": false,
+    "colors": [
+     "#705030",
+     "#703010"
+    ]
+   }
+  },
+  {
+   "id": "18348303136277799",
+   "comments_count": 74,
+   "like_count": 3681,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhclhrgiEy-/",
+   "timestamp": "2026-12-27T09:18:43+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "게스트로 아이유 등장.😍 크러쉬(crush9244)의 연말 콘서트 ‘CRUSH HOUR’ 마지막 날에는 아이",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "9244"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "아이유",
+     "게스트로",
+     "등장",
+     "크러쉬",
+     "crush",
+     "연말",
+     "콘서트",
+     "CRUSH",
+     "HOUR",
+     "마지막",
+     "날에는",
+     "dlwlrma"
+    ],
+    "series": "",
+    "chars": 113,
+    "lines": 1,
+    "emoji_per_100": 1.77,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "아이 고막 살살",
+    "cover_chars": 6,
+    "visual": "photo",
+    "top5_share": 0.472,
+    "n_colors": 59,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#101030"
+    ]
+   }
+  },
+  {
+   "id": "18126205456738828",
+   "comments_count": 19,
+   "like_count": 420,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhckkCAChrZ/",
+   "timestamp": "2026-12-27T09:10:34+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 소수빈과 크리스마스 선물 고르러 왔습니다.🎁 29CM(29cm.official)의 연말 캠페인 ‘이구",
+    "last_question": "",
+    "structure": "해시태그>이모지소제목",
+    "numbers": [
+     "29",
+     "29",
+     "29",
+     "6천",
+     "12월",
+     "30일",
+     "57"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "소수빈과",
+     "cm",
+     "연말",
+     "크리스마스",
+     "선물",
+     "고르러",
+     "왔습니다",
+     "CM",
+     "official",
+     "캠페인",
+     "이구홀리데이",
+     "맞아"
+    ],
+    "series": "",
+    "chars": 293,
+    "lines": 2,
+    "emoji_per_100": 1.37,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "선물",
+    "cover_chars": 2,
+    "visual": "photo",
+    "top5_share": 0.464,
+    "n_colors": 49,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#30B090"
+    ]
+   }
+  },
+  {
+   "id": "17919054546483366",
+   "comments_count": 5,
+   "like_count": 1710,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhcgXKfIE_g/",
+   "timestamp": "2026-12-27T08:32:13+0000",
+   "slides": 8,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "새해 마음가짐 제출합니다.✍🏻 매년 어떤 걸 더 채울지 고민했지만, 지금 에디터에게 필요한 건 더하기가 아닌",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "2027년"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "새해",
+     "마음가짐",
+     "제출합니다",
+     "매년",
+     "어떤",
+     "채울지",
+     "고민했지만",
+     "에디터에게",
+     "필요한",
+     "더하기가",
+     "아닌",
+     "빼기"
+    ],
+    "series": "",
+    "chars": 224,
+    "lines": 1,
+    "emoji_per_100": 1.79,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "027 에는 리고 싶은 7",
+    "cover_chars": 10,
+    "visual": "graphic",
+    "top5_share": 0.86,
+    "n_colors": 37,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#707070"
+    ]
+   }
+  },
+  {
+   "id": "18100364768174256",
+   "comments_count": 2,
+   "like_count": 60,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhcctfmJc5w/",
+   "timestamp": "2026-12-27T08:00:02+0000",
+   "slides": 6,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 잔망루피 굿즈, 연말 홀케이크, 2027 다이어리가 290원?👀 매달 29일마다 선착순 290원 딜이",
+    "last_question": "#광고 잔망루피 굿즈, 연말 홀케이크, 2027 다이어리가 290원?👀 매달 29일마다 선착순 290원 딜이",
+    "structure": "해시태그>문장",
+    "numbers": [
+     "2027",
+     "290원",
+     "29일",
+     "290원",
+     "29",
+     "29일",
+     "31일",
+     "3일",
+     "29",
+     "5",
+     "3",
+     "2027년",
+     "2",
+     "29일",
+     "5"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "잔망루피",
+     "굿즈",
+     "홀케이크",
+     "연말",
+     "마지막",
+     "날은",
+     "다이어리",
+     "오픈됩니다",
+     "일에는",
+     "다이어리가",
+     "매달",
+     "일마다"
+    ],
+    "series": "",
+    "chars": 497,
+    "lines": 2,
+    "emoji_per_100": 0.8,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "7 올해 마지막 행운 3 간의 볼게",
+    "cover_chars": 13,
+    "visual": "photo",
+    "top5_share": 0.547,
+    "n_colors": 74,
+    "face": false,
+    "colors": [
+     "#3090F0",
+     "#303050"
+    ]
+   }
+  },
+  {
+   "id": "18138037165804571",
+   "comments_count": 3,
+   "like_count": 603,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dhcb2yLiKod/",
+   "timestamp": "2026-12-27T07:56:07+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "연말을 크러쉬로 마무리하다니, 이보다 완벽할 수가.💝 크러쉬(crush9244) 연말 콘서트 ‘CRUSH H",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "9244"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "연말을",
+     "크러쉬로",
+     "마무리하다니",
+     "이보다",
+     "완벽할",
+     "수가",
+     "크러쉬",
+     "crush",
+     "연말",
+     "콘서트",
+     "CRUSH",
+     "HOUR"
+    ],
+    "series": "",
+    "chars": 120,
+    "lines": 1,
+    "emoji_per_100": 1.67,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "027 에도 러쉬 하게 해주 세요",
+    "cover_chars": 13,
+    "visual": "photo",
+    "top5_share": 0.527,
+    "n_colors": 44,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#307070"
+    ]
+   }
+  },
+  {
+   "id": "18130404370906505",
+   "comments_count": 7,
+   "like_count": 617,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhcUwo4CqY3/",
+   "timestamp": "2026-12-27T06:52:21+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "‘네이버 x 현대카드 THE SIX’의 최종 우승은 바로 미라 안드레예바.🎾 최종 우승자는 우승 상금 7억 ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "7억",
+     "5천",
+     "3일"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "최종",
+     "미라",
+     "우승",
+     "네이버",
+     "현대카드",
+     "THE",
+     "SIX",
+     "우승은",
+     "안드레예바",
+     "우승자는",
+     "상금",
+     "천만"
+    ],
+    "series": "",
+    "chars": 128,
+    "lines": 1,
+    "emoji_per_100": 2.34,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "네이버 카드 51% ofc",
+    "cover_chars": 11,
+    "visual": "photo",
+    "top5_share": 0.68,
+    "n_colors": 63,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "18154210894562263",
+   "comments_count": 5,
+   "like_count": 1643,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhcPa1PoN9f/",
+   "timestamp": "2026-12-27T06:04:10+0000",
+   "slides": 16,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "서도호 전시는 다시 못 봐도 이거 보러 국립현대미술관 온 사람.👀 현재 국립현대미술관 서울관 서울박스에서 전",
+    "last_question": "",
+    "structure": "문장>이모지소제목",
+    "numbers": [
+     "2012년",
+     "22",
+     "348",
+     "10011",
+     "14",
+     "30",
+     "40",
+     "10",
+     "12",
+     "14",
+     "16",
+     "30"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "서도호",
+     "국립현대미술관",
+     "복도와",
+     "계단",
+     "작품은",
+     "시부터",
+     "전시는",
+     "다시",
+     "봐도",
+     "이거",
+     "보러",
+     "사람"
+    ],
+    "series": "",
+    "chars": 364,
+    "lines": 2,
+    "emoji_per_100": 1.1,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "SS BS 30",
+    "cover_chars": 6,
+    "visual": "photo",
+    "top5_share": 0.494,
+    "n_colors": 50,
+    "face": false,
+    "colors": [
+     "#303030",
+     "#503030"
+    ]
+   }
+  },
+  {
+   "id": "18124060409055933",
+   "comments_count": 15,
+   "like_count": 7563,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhcNkkHIPVO/",
+   "timestamp": "2026-12-27T05:48:01+0000",
+   "slides": 9,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "문상훈의 <취준생 브이로그> 마지막 편이 공개되었습니다. 마치 <트루먼 쇼>의 마지막 씬 같은 기분.😭 이제",
+    "last_question": "문상훈의 <취준생 브이로그> 마지막 편이 공개되었습니다. 마치 <트루먼 쇼>의 마지막 씬 같은 기분.😭 이제",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "마지막",
+     "다시",
+     "문상훈의",
+     "취준생",
+     "브이로그",
+     "편이",
+     "공개되었습니다",
+     "마치",
+     "트루먼",
+     "같은",
+     "기분",
+     "취준"
+    ],
+    "series": "취준생 브이로그",
+    "chars": 182,
+    "lines": 1,
+    "emoji_per_100": 1.1,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "00",
+    "cover_chars": 2,
+    "visual": "photo",
+    "top5_share": 0.423,
+    "n_colors": 41,
+    "face": false,
+    "colors": [
+     "#70D0D0",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "18174268786469839",
+   "comments_count": 2,
+   "like_count": 356,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhcLCRsCIFs/",
+   "timestamp": "2026-12-27T05:26:48+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "미라 안드레예바 x 아리나 사발렌카 세기의 테니스 매치 시작.🎾 ‘네이버 x 현대카드 THE SIX’의 결승",
+    "last_question": "미라 안드레예바 x 아리나 사발렌카 세기의 테니스 매치 시작.🎾 ‘네이버 x 현대카드 THE SIX’의 결승",
+    "structure": "문장",
+    "numbers": [
+     "7억"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "미라",
+     "안드레예바",
+     "아리나",
+     "사발렌카",
+     "세기의",
+     "테니스",
+     "매치",
+     "시작",
+     "네이버",
+     "현대카드",
+     "THE",
+     "SIX"
+    ],
+    "series": "",
+    "chars": 135,
+    "lines": 1,
+    "emoji_per_100": 1.48,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "ite 결승전 드디어",
+    "cover_chars": 9,
+    "visual": "photo",
+    "top5_share": 0.488,
+    "n_colors": 58,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#703030"
+    ]
+   }
+  },
+  {
+   "id": "18159889252552387",
+   "comments_count": 3,
+   "like_count": 849,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DhcH004it0U/",
+   "timestamp": "2026-12-27T05:02:36+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "김민수가 공식전 3경기 연속골을 터뜨렸습니다.⚽ 레인저스에서 활약 중인 김민수(minsu_kim_06)는 킬",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "3",
+     "06",
+     "4",
+     "-1",
+     "25",
+     "19",
+     "5",
+     "4",
+     "1",
+     "06"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "공식전",
+     "minsu",
+     "kim",
+     "김민수가",
+     "경기",
+     "연속골을",
+     "터뜨렸습니다",
+     "레인저스에서",
+     "활약",
+     "중인",
+     "김민수",
+     "킬마녹과의"
+    ],
+    "series": "",
+    "chars": 265,
+    "lines": 1,
+    "emoji_per_100": 1.89,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "4% Nie 넣는 김민수",
+    "cover_chars": 10,
+    "visual": "photo",
+    "top5_share": 0.438,
+    "n_colors": 67,
+    "face": false,
+    "colors": [
+     "#105090",
+     "#70F0F0"
+    ]
+   }
+  },
+  {
+   "id": "18100622600154128",
+   "comments_count": 7,
+   "like_count": 2166,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhcDbdmJRxQ/",
+   "timestamp": "2026-12-27T04:19:24+0000",
+   "slides": 4,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "제3회 디 어워즈 시상식이 오는 1월 16일 인천 남동체육관에서 개최됩니다.🖤 지효, 신예은, 이종원이 MC",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "3",
+     "1월",
+     "16일",
+     "2"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "어워즈",
+     "시상식이",
+     "오는",
+     "인천",
+     "남동체육관에서",
+     "개최됩니다",
+     "지효",
+     "신예은",
+     "이종원이",
+     "MC로",
+     "호흡을",
+     "맞추는데요"
+    ],
+    "series": "",
+    "chars": 212,
+    "lines": 1,
+    "emoji_per_100": 1.42,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "어워즈 시상식 계속 계속 계속",
+    "cover_chars": 12,
+    "visual": "graphic",
+    "top5_share": 0.637,
+    "n_colors": 41,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#301010"
+    ]
+   }
+  },
+  {
+   "id": "18134002246892329",
+   "comments_count": 1,
+   "like_count": 1144,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/Dhb9Nm0C3qA/",
+   "timestamp": "2026-12-27T03:25:50+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "주말 동안 서해안에 많은 눈이 내린 데 이어, 오늘 오후부터 내일 아침까지 수도권을 비롯한 중부지방에 눈이 ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "2",
+     "7",
+     "1",
+     "3"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "눈이",
+     "내일",
+     "cm의",
+     "주말",
+     "동안",
+     "서해안에",
+     "많은",
+     "내린",
+     "이어",
+     "오후부터",
+     "아침까지",
+     "수도권을"
+    ],
+    "series": "",
+    "chars": 263,
+    "lines": 1,
+    "emoji_per_100": 1.14,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "4 2000",
+    "cover_chars": 5,
+    "visual": "graphic",
+    "top5_share": 0.718,
+    "n_colors": 22,
+    "face": false,
+    "colors": [
+     "#50D0D0",
+     "#50D0F0"
+    ]
+   }
+  },
+  {
+   "id": "18145133488544787",
+   "comments_count": 2,
+   "like_count": 58,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dhb6WwiBRmi/",
+   "timestamp": "2026-12-27T03:00:05+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 입생로랑 뷰티가 새로운 ‘워터스테인 틴트’를 선보입니다.💋 아이코닉 리퀴드 립이 새롭게 돌아온 이번 ",
+    "last_question": "",
+    "structure": "해시태그",
+    "numbers": [
+     "9",
+     "95%"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "새로운",
+     "워터스테인",
+     "틴트",
+     "투명한",
+     "워터",
+     "입술에",
+     "입생로랑",
+     "뷰티가",
+     "선보입니다",
+     "아이코닉",
+     "리퀴드",
+     "립이"
+    ],
+    "series": "",
+    "chars": 329,
+    "lines": 1,
+    "emoji_per_100": 0.91,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "NEW LIP LAUNCH JANUARY 2027 MISSING LEGE",
+    "cover_chars": 38,
+    "visual": "graphic",
+    "top5_share": 0.801,
+    "n_colors": 32,
+    "face": false,
+    "colors": [
+     "#70F0F0",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "18115014179204817",
+   "comments_count": 11,
+   "like_count": 2039,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhajSEiieYx/",
+   "timestamp": "2026-12-26T14:20:32+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "청량 미감 좋다.🩵 오브더블루(oftheblue_official)의 데뷔 앨범 [out of the blue",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "oftheblue",
+     "official",
+     "청량",
+     "미감",
+     "좋다",
+     "오브더블루",
+     "데뷔",
+     "앨범",
+     "out",
+     "of",
+     "blue",
+     "Don"
+    ],
+    "series": "",
+    "chars": 152,
+    "lines": 1,
+    "emoji_per_100": 1.97,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "",
+    "cover_chars": 0,
+    "visual": "graphic",
+    "top5_share": 0.643,
+    "n_colors": 35,
+    "face": false,
+    "colors": [
+     "#303030",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "18073467329796264",
+   "comments_count": 192,
+   "like_count": 9744,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhaR0dKIMvf/",
+   "timestamp": "2026-12-26T11:46:40+0000",
+   "slides": 9,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "저 정말 바라는 거 없어요.🥹 엠넷플러스(mnetplus_official) 11월 트렌드 픽 1위에 오른 스",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "11월",
+     "1위"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "realstraykids",
+     "아이즈매거진",
+     "바라는",
+     "없어요",
+     "엠넷플러스",
+     "mnetplus",
+     "official",
+     "트렌드",
+     "위에",
+     "오른",
+     "스트레이",
+     "키즈"
+    ],
+    "series": "",
+    "chars": 176,
+    "lines": 1,
+    "emoji_per_100": 1.7,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "NY 트레이 바라는 없어요",
+    "cover_chars": 11,
+    "visual": "photo",
+    "top5_share": 0.364,
+    "n_colors": 44,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#70F0F0"
+    ]
+   }
+  },
+  {
+   "id": "17919894006281523",
+   "comments_count": 3,
+   "like_count": 475,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhaJoW_iRBc/",
+   "timestamp": "2026-12-26T10:36:49+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "‘네이버 x 현대카드 THE SIX’에 세르지오 타키니가 함께했습니다.🎾 세계적인 테니스 스타들이 모인 연말",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "60년",
+     "12월",
+     "31일"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "세르지오",
+     "테니스",
+     "공식",
+     "네이버",
+     "현대카드",
+     "THE",
+     "SIX",
+     "타키니가",
+     "함께했습니다",
+     "세계적인",
+     "스타들이",
+     "모인"
+    ],
+    "series": "",
+    "chars": 264,
+    "lines": 1,
+    "emoji_per_100": 1.89,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "Wie 니와",
+    "cover_chars": 5,
+    "visual": "photo",
+    "top5_share": 0.58,
+    "n_colors": 60,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "18023763176963773",
+   "comments_count": 24,
+   "like_count": 1814,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhaJfb6ilqO/",
+   "timestamp": "2026-12-26T10:35:03+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "‘WET’ 마을에는 박진영이 이장님임.🎅🏻 피디님을 응원하러 온 오브더블루(oftheblue_official",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "WET",
+     "마을에는",
+     "박진영이",
+     "이장님임",
+     "피디님을",
+     "응원하러",
+     "오브더블루",
+     "oftheblue",
+     "official",
+     "부터",
+     "트와이스",
+     "원더걸스"
+    ],
+    "series": "",
+    "chars": 157,
+    "lines": 1,
+    "emoji_per_100": 2.55,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "이장님",
+    "cover_chars": 3,
+    "visual": "photo",
+    "top5_share": 0.468,
+    "n_colors": 53,
+    "face": false,
+    "colors": [
+     "#303030",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "17893227960487010",
+   "comments_count": 45,
+   "like_count": 10862,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhaIHj8IDdy/",
+   "timestamp": "2026-12-26T10:21:54+0000",
+   "slides": 10,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "스피드가 방한에 만난 셀럽들 라인업이 무슨 이래요.👀 세계적으로 핫한 스트리머 스피드(ishowspeed)가",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "방한에",
+     "만난",
+     "스피드가",
+     "셀럽들",
+     "라인업이",
+     "무슨",
+     "이래요",
+     "세계적으로",
+     "핫한",
+     "스트리머",
+     "스피드",
+     "ishowspeed"
+    ],
+    "series": "",
+    "chars": 182,
+    "lines": 1,
+    "emoji_per_100": 1.65,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "19 보기",
+    "cover_chars": 4,
+    "visual": "graphic",
+    "top5_share": 0.64,
+    "n_colors": 52,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#505050"
+    ]
+   }
+  },
+  {
+   "id": "18122824837823331",
+   "comments_count": 10,
+   "like_count": 1128,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhaDCfjCnoB/",
+   "timestamp": "2026-12-26T09:39:07+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "아이딧 팬 파티 ‘PUSH BACK X-MAS’ 드디어 시작.💙 아이딧(idid.did.idid)의 연말 팬",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "아이딧",
+     "PUSH",
+     "BACK",
+     "드디어",
+     "idid",
+     "파티",
+     "MAS",
+     "시작",
+     "did",
+     "연말",
+     "팬파티",
+     "STEP"
+    ],
+    "series": "",
+    "chars": 135,
+    "lines": 1,
+    "emoji_per_100": 1.48,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "연말 이에요",
+    "cover_chars": 5,
+    "visual": "photo",
+    "top5_share": 0.402,
+    "n_colors": 93,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#305050"
+    ]
+   }
+  },
+  {
+   "id": "17925886392463595",
+   "comments_count": 66,
+   "like_count": 1771,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhaAeCLCC9C/",
+   "timestamp": "2026-12-26T09:17:44+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "박진영 말고 JYP의 ‘하지하지마’ 왔습니다.🫨 피디님(asiansoul_jyp)과 같이 추는 오브더블루(o",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "하지하지마",
+     "박진영",
+     "말고",
+     "JYP의",
+     "왔습니다",
+     "피디님",
+     "asiansoul",
+     "jyp",
+     "같이",
+     "추는",
+     "오브더블루",
+     "oftheblue"
+    ],
+    "series": "",
+    "chars": 112,
+    "lines": 1,
+    "emoji_per_100": 2.68,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "",
+    "cover_chars": 0,
+    "visual": "photo",
+    "top5_share": 0.424,
+    "n_colors": 55,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#301030"
+    ]
+   }
+  },
+  {
+   "id": "18218139016366081",
+   "comments_count": 378,
+   "like_count": 7603,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhZ_aOLC0zO/",
+   "timestamp": "2026-12-26T09:08:54+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "자기야 왜 칭얼거려.💦 박진영(asiansoul_jyp) 단독 콘서트 ‘WET’에서 관객과 펼쳐진 퍼포먼스 ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "자기야",
+     "칭얼거려",
+     "박진영",
+     "asiansoul",
+     "jyp",
+     "단독",
+     "콘서트",
+     "WET",
+     "에서",
+     "관객과",
+     "펼쳐진",
+     "퍼포먼스"
+    ],
+    "series": "",
+    "chars": 82,
+    "lines": 1,
+    "emoji_per_100": 3.66,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "",
+    "cover_chars": 0,
+    "visual": "photo",
+    "top5_share": 0.494,
+    "n_colors": 50,
+    "face": false,
+    "colors": [
+     "#301010",
+     "#503030"
+    ]
+   }
+  },
+  {
+   "id": "18122770904600728",
+   "comments_count": 23,
+   "like_count": 2331,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhZ4SRWiQFY/",
+   "timestamp": "2026-12-26T08:04:23+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "JYP 막둥이들 왔어요.💙 오는 1월 11일 정식 데뷔를 앞둔 오브더블루(oftheblue_official)",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "1월",
+     "11일"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "JYP",
+     "막둥이들",
+     "왔어요",
+     "오는",
+     "정식",
+     "데뷔를",
+     "앞둔",
+     "오브더블루",
+     "oftheblue",
+     "official",
+     "박진영",
+     "asiansoul"
+    ],
+    "series": "",
+    "chars": 127,
+    "lines": 1,
+    "emoji_per_100": 2.36,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "JYP 0 오블",
+    "cover_chars": 6,
+    "visual": "photo",
+    "top5_share": 0.503,
+    "n_colors": 49,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "17969462019268557",
+   "comments_count": 13,
+   "like_count": 449,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhZ1yaaINDb/",
+   "timestamp": "2026-12-26T07:41:43+0000",
+   "slides": 20,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "공주들은 지금 당장 무신사 엠프티로 모이세요. 소녀적인 상상력과 키치한 디테일을 바탕으로 독자적인 세계관을 ",
+    "last_question": "",
+    "structure": "문장>이모지소제목×2",
+    "numbers": [
+     "12월",
+     "30일",
+     "2026.12",
+     "24",
+     "2026.12",
+     "30",
+     "97"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "무신사",
+     "엠프티",
+     "세계관을",
+     "성수에서",
+     "홀리데이",
+     "컬렉션은",
+     "만나볼",
+     "있습니다",
+     "공주들은",
+     "당장",
+     "엠프티로",
+     "모이세요"
+    ],
+    "series": "",
+    "chars": 397,
+    "lines": 3,
+    "emoji_per_100": 0.76,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "되기 OF 가지 하우스 입기",
+    "cover_chars": 11,
+    "visual": "photo",
+    "top5_share": 0.359,
+    "n_colors": 62,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "17892916899485859",
+   "comments_count": 8,
+   "like_count": 5827,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhZnng7pX9t/",
+   "timestamp": "2026-12-26T05:37:54+0000",
+   "slides": 3,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "이무생의 최근 셀피에 ‘제4회 핑계고 시상식’ 대상 소식을 전한 윤경호. 팬들의 크리스마스 댓글 속 돋보이는",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "4"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "댓글",
+     "이무생의",
+     "최근",
+     "셀피에",
+     "핑계고",
+     "시상식",
+     "대상",
+     "소식을",
+     "전한",
+     "윤경호",
+     "팬들의",
+     "크리스마스"
+    ],
+    "series": "",
+    "chars": 90,
+    "lines": 1,
+    "emoji_per_100": 2.22,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "0 이런게 커테",
+    "cover_chars": 6,
+    "visual": "photo",
+    "top5_share": 0.364,
+    "n_colors": 65,
+    "face": false,
+    "colors": [
+     "#301010",
+     "#705030"
+    ]
+   }
+  },
+  {
+   "id": "18317487823305063",
+   "comments_count": 36,
+   "like_count": 17904,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhZmdZKpbMc/",
+   "timestamp": "2026-12-26T05:27:47+0000",
+   "slides": 2,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "엠마 왓슨이 새로운 근황을 전했습니다.🎓 영화 <작은 아씨들>이후 연기 활동에 공백기를 갖고 있는 엠마 왓슨",
+    "last_question": "엠마 왓슨이 새로운 근황을 전했습니다.🎓 영화 <작은 아씨들>이후 연기 활동에 공백기를 갖고 있는 엠마 왓슨",
+    "structure": "문장",
+    "numbers": [
+     "2014년"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "엠마",
+     "왓슨이",
+     "대학교에서",
+     "학위를",
+     "새로운",
+     "근황을",
+     "전했습니다",
+     "영화",
+     "작은",
+     "아씨들",
+     "이후",
+     "연기"
+    ],
+    "series": "",
+    "chars": 255,
+    "lines": 1,
+    "emoji_per_100": 0.78,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "고배 옥스포드 버려",
+    "cover_chars": 8,
+    "visual": "photo",
+    "top5_share": 0.337,
+    "n_colors": 49,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#30B090"
+    ]
+   }
+  },
+  {
+   "id": "18142248580640200",
+   "comments_count": 4,
+   "like_count": 436,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhZekxVJUJr/",
+   "timestamp": "2026-12-26T04:18:53+0000",
+   "slides": 10,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "뉴발란스 x &Kin 협업 슈즈 예쁘다 예뻐.👟 키스(kith)의 프리미엄 라인 &Kin과 뉴발란스(newb",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "990",
+     "3,",
+     "992,",
+     "993",
+     "99",
+     "990",
+     "3",
+     "992,",
+     "993"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "뉴발란스",
+     "키스",
+     "프리미엄",
+     "컬러의",
+     "더한",
+     "Kin",
+     "협업",
+     "슈즈",
+     "예쁘다",
+     "예뻐",
+     "kith",
+     "라인"
+    ],
+    "series": "",
+    "chars": 352,
+    "lines": 1,
+    "emoji_per_100": 0.85,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "",
+    "cover_chars": 0,
+    "visual": "photo",
+    "top5_share": 0.366,
+    "n_colors": 67,
+    "face": false,
+    "colors": [
+     "#103030",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "18160283827531100",
+   "comments_count": 174,
+   "like_count": 44852,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhZSq4kigIz/",
+   "timestamp": "2026-12-26T02:35:43+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "중이의 202 67 크리스마스.🎄 피더린(pyderin) 성수 팝업에서 만난 에이티즈(ateez_offici",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "202",
+     "67",
+     "2026",
+     "67"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "중이의",
+     "크리스마스",
+     "피더린",
+     "pyderin",
+     "성수",
+     "팝업에서",
+     "만난",
+     "에이티즈",
+     "ateez",
+     "official",
+     "홍중이",
+     "말아주는"
+    ],
+    "series": "",
+    "chars": 106,
+    "lines": 1,
+    "emoji_per_100": 2.83,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "",
+    "cover_chars": 0,
+    "visual": "photo",
+    "top5_share": 0.206,
+    "n_colors": 107,
+    "face": false,
+    "colors": [
+     "#70F090",
+     "#101050"
+    ]
+   }
+  },
+  {
+   "id": "18081621479477996",
+   "comments_count": 121,
+   "like_count": 17230,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhZNfRfihbF/",
+   "timestamp": "2026-12-26T01:50:02+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "홍중이한테 에이티니 = 🫶🏻. 피더린(pyderin)의 성수 팝업에서 에이티즈(ateez_official_)",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "홍중이한테",
+     "에이티니",
+     "피더린",
+     "pyderin",
+     "성수",
+     "팝업에서",
+     "에이티즈",
+     "ateez",
+     "official",
+     "홍중을",
+     "만나고",
+     "왔습니다"
+    ],
+    "series": "",
+    "chars": 104,
+    "lines": 1,
+    "emoji_per_100": 3.85,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "1 중이 영어 클래스",
+    "cover_chars": 8,
+    "visual": "photo",
+    "top5_share": 0.468,
+    "n_colors": 67,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#101070"
+    ]
+   }
+  },
+  {
+   "id": "18511562077129434",
+   "comments_count": 77,
+   "like_count": 16665,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhZLpeeCi-O/",
+   "timestamp": "2026-12-26T01:34:24+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "에이티니 에디터 홍중이 보러 성수동 바로 달려왔잖아요.🤍 피더린(pyderin)의 성수 팝업에 등장한 홍중 ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "에이티니",
+     "에디터",
+     "홍중이",
+     "보러",
+     "성수동",
+     "달려왔잖아요",
+     "피더린",
+     "pyderin",
+     "성수",
+     "팝업에",
+     "등장한",
+     "홍중"
+    ],
+    "series": "",
+    "chars": 79,
+    "lines": 1,
+    "emoji_per_100": 2.53,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "",
+    "cover_chars": 0,
+    "visual": "photo",
+    "top5_share": 0.484,
+    "n_colors": 67,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "17902319490616216",
+   "comments_count": 48,
+   "like_count": 6667,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhZLrbWpR2e/",
+   "timestamp": "2026-12-26T01:33:46+0000",
+   "slides": 6,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "바로 어제 열린 SBS <2026 가요대전 30TH>에서 완전체로 무대에 오른 샤이니!🎄 ‘셜록’부터 ‘Lu",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "2026",
+     "30",
+     "6",
+     "1209"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "어제",
+     "열린",
+     "SBS",
+     "가요대전",
+     "TH",
+     "에서",
+     "완전체로",
+     "무대에",
+     "오른",
+     "샤이니",
+     "셜록",
+     "부터"
+    ],
+    "series": "",
+    "chars": 261,
+    "lines": 1,
+    "emoji_per_100": 1.15,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "FAN",
+    "cover_chars": 3,
+    "visual": "graphic",
+    "top5_share": 0.667,
+    "n_colors": 42,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#101030"
+    ]
+   }
+  },
+  {
+   "id": "18151756570582172",
+   "comments_count": 10,
+   "like_count": 1764,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhXcAnFIMnE/",
+   "timestamp": "2026-12-25T09:17:59+0000",
+   "slides": 12,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "Ready, Korea?🇰🇷 호카가 한국 공식 인스타그램 채널을 열고 첫 번째 콘텐츠를 공개했습니다. 시작을",
+    "last_question": "Ready, Korea?🇰🇷 호카가 한국 공식 인스타그램 채널을 열고 첫 번째 콘텐츠를 공개했습니다. 시작을",
+    "structure": "문장×2",
+    "numbers": [
+     "2027년",
+     "1월",
+     "1일",
+     "1월",
+     "14일",
+     "10",
+     "3월"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "공식",
+     "호카",
+     "서울",
+     "Ready",
+     "Korea",
+     "호카가",
+     "한국",
+     "인스타그램",
+     "채널을",
+     "열고",
+     "번째",
+     "콘텐츠를"
+    ],
+    "series": "",
+    "chars": 345,
+    "lines": 2,
+    "emoji_per_100": 0.58,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "고시 로치",
+    "cover_chars": 4,
+    "visual": "graphic",
+    "top5_share": 0.686,
+    "n_colors": 34,
+    "face": false,
+    "colors": [
+     "#303010",
+     "#505010"
+    ]
+   }
+  },
+  {
+   "id": "18118418180166355",
+   "comments_count": 8,
+   "like_count": 737,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhXbOjfIE37/",
+   "timestamp": "2026-12-25T09:11:09+0000",
+   "slides": 10,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "불이 켜진 크리스마스 저녁엔 이렇게 찍어 보세요.❤️ 요즘 유행하는 하트 사진을 아시나요? 하트 모양의 작은",
+    "last_question": "불이 켜진 크리스마스 저녁엔 이렇게 찍어 보세요.❤️ 요즘 유행하는 하트 사진을 아시나요? 하트 모양의 작은",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "보세요",
+     "하트",
+     "하트로",
+     "불이",
+     "켜진",
+     "크리스마스",
+     "저녁엔",
+     "이렇게",
+     "찍어",
+     "요즘",
+     "유행하는",
+     "사진을"
+    ],
+    "series": "",
+    "chars": 171,
+    "lines": 1,
+    "emoji_per_100": 2.34,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "4 빠진",
+    "cover_chars": 3,
+    "visual": "graphic",
+    "top5_share": 0.91,
+    "n_colors": 22,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#301010"
+    ]
+   }
+  },
+  {
+   "id": "17921020323592870",
+   "comments_count": 2,
+   "like_count": 548,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhXWFOXCDzv/",
+   "timestamp": "2026-12-25T08:29:47+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "눈 떠보니 <스마일 클리닉> 환자가 된 건에 대하여…🫦 상담만 받으러 왔다가 어느새 시술대에 누워버린 <아이",
+    "last_question": "눈 떠보니 <스마일 클리닉> 환자가 된 건에 대하여…🫦 상담만 받으러 왔다가 어느새 시술대에 누워버린 <아이",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "아이즈매거진",
+     "떠보니",
+     "스마일",
+     "클리닉",
+     "환자가",
+     "건에",
+     "대하여",
+     "상담만",
+     "받으러",
+     "왔다가",
+     "어느새",
+     "시술대에"
+    ],
+    "series": "스마일 클리닉",
+    "chars": 173,
+    "lines": 1,
+    "emoji_per_100": 2.31,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "한테만 마일 클리닉 특별",
+    "cover_chars": 10,
+    "visual": "photo",
+    "top5_share": 0.567,
+    "n_colors": 48,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#70D0D0"
+    ]
+   }
+  },
+  {
+   "id": "18120436139611314",
+   "comments_count": 284,
+   "like_count": 61893,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhXTeRQCtFR/",
+   "timestamp": "2026-12-25T08:07:05+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "마크와 아이돌 지망생 4명이 함께한 챌린지가 내 크리스마스 선물이다…🎅❤️ 바로 어제 공개한 영상에 이어 이",
+    "last_question": "",
+    "structure": "문장×2",
+    "numbers": [
+     "4명"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "이어",
+     "챌린지",
+     "마크와",
+     "아이돌",
+     "지망생",
+     "명이",
+     "함께한",
+     "챌린지가",
+     "크리스마스",
+     "선물이다",
+     "어제",
+     "공개한"
+    ],
+    "series": "",
+    "chars": 248,
+    "lines": 2,
+    "emoji_per_100": 1.61,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "모두 didas Happiest",
+    "cover_chars": 15,
+    "visual": "photo",
+    "top5_share": 0.473,
+    "n_colors": 58,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#30B0B0"
+    ]
+   }
+  },
+  {
+   "id": "18038086391677495",
+   "comments_count": 12,
+   "like_count": 827,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DhXTaBMCdGD/",
+   "timestamp": "2026-12-25T08:02:59+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "관세청의 여행자 휴대품 세관신고 웹이 해킹돼 약 86만명의 개인정보가 유출된 것으로 추정됩니다. AI을 활용",
+    "last_question": "",
+    "structure": "문장×2",
+    "numbers": [
+     "86만",
+     "3",
+     "22일"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "세관신고",
+     "여행자",
+     "휴대품",
+     "활용한",
+     "관세청은",
+     "관세청의",
+     "웹이",
+     "해킹돼",
+     "만명의",
+     "개인정보가",
+     "유출된",
+     "것으로"
+    ],
+    "series": "",
+    "chars": 281,
+    "lines": 2,
+    "emoji_per_100": 0.36,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "17",
+    "cover_chars": 2,
+    "visual": "photo",
+    "top5_share": 0.212,
+    "n_colors": 104,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#50D0D0"
+    ]
+   }
+  },
+  {
+   "id": "18111323974969812",
+   "comments_count": 56,
+   "like_count": 10295,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhXMQgfCh2z/",
+   "timestamp": "2026-12-25T07:01:50+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "크리스마스인 오늘, 성수 아캄 스테이블 스토어에서 이자반을 만났습니다.🍚 팬들과 인사를 나누며 따뜻한 시간을",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "28일"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "팬들과",
+     "따뜻한",
+     "크리스마스인",
+     "성수",
+     "아캄",
+     "스테이블",
+     "스토어에서",
+     "이자반을",
+     "만났습니다",
+     "인사를",
+     "나누며",
+     "시간을"
+    ],
+    "series": "",
+    "chars": 240,
+    "lines": 1,
+    "emoji_per_100": 1.25,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "6 1 냐고 1 크리스마스 선물?",
+    "cover_chars": 13,
+    "visual": "graphic",
+    "top5_share": 0.675,
+    "n_colors": 55,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "18054927209820342",
+   "comments_count": 214,
+   "like_count": 34847,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhXIk5pCx9J/",
+   "timestamp": "2026-12-25T06:30:42+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "에이티즈를 크리스마스 선물로 주세요.🥹 에이티즈가 전하는 크리스마스 인사말이 <아이즈매거진>에 도착했습니다.",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "크리스마스",
+     "에이티즈를",
+     "아이즈매거진",
+     "선물로",
+     "주세요",
+     "에이티즈가",
+     "전하는",
+     "인사말이",
+     "도착했습니다",
+     "존재만으로도",
+     "선물인데",
+     "웃음"
+    ],
+    "series": "",
+    "chars": 147,
+    "lines": 1,
+    "emoji_per_100": 2.72,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "eyesmag 에이",
+    "cover_chars": 9,
+    "visual": "photo",
+    "top5_share": 0.434,
+    "n_colors": 52,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "18106305851075927",
+   "comments_count": 1,
+   "like_count": 855,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhXDmhmIPCe/",
+   "timestamp": "2026-12-25T05:44:42+0000",
+   "slides": 8,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "자고로 크리스마스에는 키득키득대며 커플들 저주하는 게 재밌는 거예요.😈 거리의 커플들을 보며 배 아팠던 분들",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "보며",
+     "영화",
+     "자고로",
+     "크리스마스에는",
+     "키득키득대며",
+     "커플들",
+     "저주하는",
+     "재밌는",
+     "거예요",
+     "거리의",
+     "커플들을",
+     "아팠던"
+    ],
+    "series": "",
+    "chars": 239,
+    "lines": 1,
+    "emoji_per_100": 1.26,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "4 jis 4",
+    "cover_chars": 5,
+    "visual": "graphic",
+    "top5_share": 0.61,
+    "n_colors": 39,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "18108426560399085",
+   "comments_count": 20,
+   "like_count": 346,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhW-iqWh7MT/",
+   "timestamp": "2026-12-25T05:00:06+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "아이참 특별편 고민 상담소의 마지막 주인공은 렛잇고 치마를 좋아하는 시아&시율&시온(m_seul_gi__) ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "아이참",
+     "특별편",
+     "고민",
+     "상담소의",
+     "마지막",
+     "주인공은",
+     "렛잇고",
+     "치마를",
+     "좋아하는",
+     "시아",
+     "시율",
+     "시온"
+    ],
+    "series": "",
+    "chars": 183,
+    "lines": 1,
+    "emoji_per_100": 2.19,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "인생 묻다",
+    "cover_chars": 4,
+    "visual": "photo",
+    "top5_share": 0.501,
+    "n_colors": 67,
+    "face": false,
+    "colors": [
+     "#303030",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "18133227193907922",
+   "comments_count": 12,
+   "like_count": 2279,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhW-ZAwHhNI/",
+   "timestamp": "2026-12-25T04:59:10+0000",
+   "slides": 9,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "크리스마스 이브에 문을 연 중국 상하이 ‘치이카와 베이커리’.🥖 치이카와 캐릭터들로 꾸며진 매장에는 한정 테",
+    "last_question": "",
+    "structure": "문장>이모지소제목",
+    "numbers": [
+     "159"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "상하이",
+     "치이카와",
+     "중국",
+     "크리스마스",
+     "이브에",
+     "문을",
+     "베이커리",
+     "캐릭터들로",
+     "꾸며진",
+     "매장에는",
+     "한정",
+     "테마"
+    ],
+    "series": "",
+    "chars": 187,
+    "lines": 2,
+    "emoji_per_100": 2.14,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "0 결심 카와 베이커리 오픈",
+    "cover_chars": 11,
+    "visual": "photo",
+    "top5_share": 0.308,
+    "n_colors": 80,
+    "face": false,
+    "colors": [
+     "#107070",
+     "#307070"
+    ]
+   }
+  },
+  {
+   "id": "18088341233383086",
+   "comments_count": 50,
+   "like_count": 19428,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhW6bxvHnib/",
+   "timestamp": "2026-12-25T04:24:36+0000",
+   "slides": 10,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "BTS WORLD TOUR ’ARIRANG‘ 싱가폴 공연 사진 영원히 간직하겠습니다.🎄❤️ 크리스마스 덕분에",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "BTS",
+     "WORLD",
+     "TOUR",
+     "ARIRANG",
+     "싱가폴",
+     "공연",
+     "사진",
+     "영원히",
+     "간직하겠습니다",
+     "크리스마스",
+     "덕분에",
+     "보낼"
+    ],
+    "series": "",
+    "chars": 98,
+    "lines": 1,
+    "emoji_per_100": 3.06,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "",
+    "cover_chars": 0,
+    "visual": "photo",
+    "top5_share": 0.582,
+    "n_colors": 49,
+    "face": false,
+    "colors": [
+     "#101050",
+     "#303070"
+    ]
+   }
+  },
+  {
+   "id": "18005838812864897",
+   "comments_count": 7,
+   "like_count": 1331,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhW6AlzHp-j/",
+   "timestamp": "2026-12-25T04:20:53+0000",
+   "slides": 8,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "올해 가장 행복했던 순간을 아름답게 간직하는 방법.🖼️ 새로운 해를 앞두고 이번 해를 돌아보게 되는데요. 2",
+    "last_question": "올해 가장 행복했던 순간을 아름답게 간직하는 방법.🖼️ 새로운 해를 앞두고 이번 해를 돌아보게 되는데요. 2",
+    "structure": "문장",
+    "numbers": [
+     "2026년"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "가장",
+     "순간을",
+     "아름답게",
+     "해를",
+     "올해",
+     "행복했던",
+     "간직하는",
+     "방법",
+     "새로운",
+     "앞두고",
+     "돌아보게",
+     "되는데요"
+    ],
+    "series": "",
+    "chars": 177,
+    "lines": 1,
+    "emoji_per_100": 2.26,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "올해 가장 남는",
+    "cover_chars": 6,
+    "visual": "graphic",
+    "top5_share": 0.777,
+    "n_colors": 24,
+    "face": false,
+    "colors": [
+     "#50D0D0",
+     "#707070"
+    ]
+   }
+  },
+  {
+   "id": "18036619772877837",
+   "comments_count": 209,
+   "like_count": 37299,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhW4z5vC9nB/",
+   "timestamp": "2026-12-25T04:13:33+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "나의 크리스마스 선물.🎄 지난 까르띠에 연말 파티에서 만난 뷔 영상 돌려보며 오늘 하루 행복으로 채우겠습니다",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "크리스마스",
+     "나의",
+     "선물",
+     "지난",
+     "까르띠에",
+     "연말",
+     "파티에서",
+     "만난",
+     "영상",
+     "돌려보며",
+     "하루",
+     "행복으로"
+    ],
+    "series": "",
+    "chars": 82,
+    "lines": 1,
+    "emoji_per_100": 4.88,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "크리스마스 선물 왔습니다",
+    "cover_chars": 11,
+    "visual": "photo",
+    "top5_share": 0.433,
+    "n_colors": 77,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#5090F0"
+    ]
+   }
+  },
+  {
+   "id": "18132858392489720",
+   "comments_count": 26,
+   "like_count": 3639,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhWjR5hmfVr/",
+   "timestamp": "2026-12-25T01:02:16+0000",
+   "slides": 15,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "올 한 해, 여러분은 어떤 책과 함께 시간을 보냈나요?📚 김민경, 박혜진 편집자를 비롯한 민음사(minums",
+    "last_question": "올 한 해, 여러분은 어떤 책과 함께 시간을 보냈나요?📚 김민경, 박혜진 편집자를 비롯한 민음사(minums",
+    "structure": "문장×2",
+    "numbers": [
+     "7명",
+     "2027년"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "시간을",
+     "편집자들의",
+     "민음사",
+     "아이즈매거진",
+     "마음을",
+     "돌아보고",
+     "여러분은",
+     "어떤",
+     "책과",
+     "함께",
+     "보냈나요",
+     "김민경"
+    ],
+    "series": "",
+    "chars": 337,
+    "lines": 2,
+    "emoji_per_100": 0.89,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "NZ 1 에게 올림 민음사",
+    "cover_chars": 10,
+    "visual": "graphic",
+    "top5_share": 0.715,
+    "n_colors": 45,
+    "face": false,
+    "colors": [
+     "#70F0F0",
+     "#303010"
+    ]
+   }
+  },
+  {
+   "id": "18124518989278606",
+   "comments_count": 246,
+   "like_count": 70356,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhVQkthib1V/",
+   "timestamp": "2026-12-24T13:01:32+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "마크 x 아이들 조합은 그 자체로 크리스마스 선물이실게요.🎁 춤과 노래를 갈고 닦으며 아이돌이라는 꿈을 향해",
+    "last_question": "",
+    "structure": "문장×2",
+    "numbers": [
+     "4명",
+     "016",
+     "83",
+     "425"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "노래를",
+     "아이들",
+     "크리스마스",
+     "춤과",
+     "꿈을",
+     "마크",
+     "조합은",
+     "자체로",
+     "선물이실게요",
+     "갈고",
+     "닦으며",
+     "아이돌이라는"
+    ],
+    "series": "",
+    "chars": 364,
+    "lines": 2,
+    "emoji_per_100": 1.1,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "아이돌 마크? 4 이게 이지",
+    "cover_chars": 11,
+    "visual": "photo",
+    "top5_share": 0.532,
+    "n_colors": 52,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "18351379792261508",
+   "comments_count": 3,
+   "like_count": 1109,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhVJ2zIHeLQ/",
+   "timestamp": "2026-12-24T12:00:53+0000",
+   "slides": 9,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "역시 내 크리스마스 책임지는 건 너네밖에 없어...🎅 크리스마스 인사를 가장 먼저 들을 수 있는 영화들을 다",
+    "last_question": "",
+    "structure": "문장×2",
+    "numbers": [
+     "20"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "크리스마스",
+     "메리",
+     "역시",
+     "책임지는",
+     "너네밖에",
+     "없어",
+     "인사를",
+     "가장",
+     "먼저",
+     "들을",
+     "영화들을",
+     "다시"
+    ],
+    "series": "",
+    "chars": 321,
+    "lines": 2,
+    "emoji_per_100": 1.25,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "eee 크리스마스 게요",
+    "cover_chars": 10,
+    "visual": "graphic",
+    "top5_share": 0.67,
+    "n_colors": 36,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#301010"
+    ]
+   }
+  },
+  {
+   "id": "18005090769029792",
+   "comments_count": 4,
+   "like_count": 1066,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhVHw2IHe8I/",
+   "timestamp": "2026-12-24T11:42:35+0000",
+   "slides": 8,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "요즘 센스 있는 사람들이 한다는 책 선물, ‘블라인드 북 데이트’.📚 책의 제목과 표지를 가리고 몇 가지 힌",
+    "last_question": "요즘 센스 있는 사람들이 한다는 책 선물, ‘블라인드 북 데이트’.📚 책의 제목과 표지를 가리고 몇 가지 힌",
+    "structure": "문장",
+    "numbers": [
+     "24",
+     "29"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "선물",
+     "어울리는",
+     "요즘",
+     "센스",
+     "사람들이",
+     "한다는",
+     "블라인드",
+     "데이트",
+     "책의",
+     "제목과",
+     "표지를",
+     "가리고"
+    ],
+    "series": "",
+    "chars": 316,
+    "lines": 1,
+    "emoji_per_100": 1.27,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "15. 순간 나는 이의 팔꿈치 나오 마시멜로 았다. 갑자기 내가 이를 한",
+    "cover_chars": 72,
+    "visual": "graphic",
+    "top5_share": 0.797,
+    "n_colors": 53,
+    "face": false,
+    "colors": [
+     "#70F0F0",
+     "#707070"
+    ]
+   }
+  },
+  {
+   "id": "18104737055431186",
+   "comments_count": 92,
+   "like_count": 16498,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhVGVcHBvne/",
+   "timestamp": "2026-12-24T11:30:06+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "1달 만에 다시 성사된 72분 소개팅 애프터, 호균이 대구까지 내려간 이유는?🚄 과연 테토 발레리나 규민과 ",
+    "last_question": "1달 만에 다시 성사된 72분 소개팅 애프터, 호균이 대구까지 내려간 이유는?🚄 과연 테토 발레리나 규민과 ",
+    "structure": "문장",
+    "numbers": [
+     "1",
+     "72"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "소개팅",
+     "애프터",
+     "과연",
+     "아이즈매거진",
+     "만에",
+     "다시",
+     "성사된",
+     "호균이",
+     "대구까지",
+     "내려간",
+     "이유는",
+     "테토"
+    ],
+    "series": "",
+    "chars": 201,
+    "lines": 1,
+    "emoji_per_100": 2.49,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "소개팅",
+    "cover_chars": 3,
+    "visual": "photo",
+    "top5_share": 0.35,
+    "n_colors": 62,
+    "face": false,
+    "colors": [
+     "#303030",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "18093951248277513",
+   "comments_count": 635,
+   "like_count": 8482,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhVC-pJBMnM/",
+   "timestamp": "2026-12-24T11:00:05+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "다가오는 크리스마스를 앞두고 메디큐브 에이지알(medicube_korea)이 뷰티디바이스 기프트 이벤트를 진",
+    "last_question": "",
+    "structure": "문장×7>항목×7",
+    "numbers": [
+     "5",
+     "100만",
+     "4",
+     "2026.12",
+     "24",
+     "12.30",
+     "2026.12",
+     "31",
+     "4",
+     "10",
+     "7일"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "이벤트",
+     "메디큐브",
+     "에이지알",
+     "당첨자",
+     "인스타그램",
+     "있습니다",
+     "medicube",
+     "korea",
+     "뷰티디바이스",
+     "기프트",
+     "팔로우",
+     "게시물"
+    ],
+    "series": "",
+    "chars": 753,
+    "lines": 14,
+    "emoji_per_100": 0.13,
+    "ends_with_question": false,
+    "giveaway": true,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "마스 선물",
+    "cover_chars": 4,
+    "visual": "photo",
+    "top5_share": 0.418,
+    "n_colors": 56,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#101030"
+    ]
+   }
+  },
+  {
+   "id": "18119307779605604",
+   "comments_count": 5,
+   "like_count": 1512,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhVAyJBnSO1/",
+   "timestamp": "2026-12-24T10:41:36+0000",
+   "slides": 10,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "올해 크리스마스 사진은 이 포즈로 접수.🤍🎅🏻 혼자서도 귀엽게 남길 수 있는 포즈부터 친구들과 함께해야 제맛",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "20"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "크리스마스",
+     "친구들과",
+     "올해",
+     "사진은",
+     "포즈로",
+     "접수",
+     "혼자서도",
+     "귀엽게",
+     "남길",
+     "포즈부터",
+     "함께해야",
+     "제맛인"
+    ],
+    "series": "",
+    "chars": 187,
+    "lines": 1,
+    "emoji_per_100": 2.67,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "이렇게",
+    "cover_chars": 3,
+    "visual": "photo",
+    "top5_share": 0.356,
+    "n_colors": 67,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "17936966730166401",
+   "comments_count": 15,
+   "like_count": 4913,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhU-TA-CTcd/",
+   "timestamp": "2026-12-24T10:21:40+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "고객님~ 오늘은 단체 인사 받으실게요.😊",
+    "last_question": "",
+    "structure": "문장×2",
+    "numbers": [
+     "5"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "고객님",
+     "오늘은",
+     "단체",
+     "인사",
+     "받으실게요",
+     "쿠팡플레이",
+     "coupangplay",
+     "시트콤",
+     "스마일",
+     "클리닉",
+     "직원들을",
+     "만났습니다"
+    ],
+    "series": "",
+    "chars": 198,
+    "lines": 2,
+    "emoji_per_100": 2.02,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "병원 코디 친절",
+    "cover_chars": 6,
+    "visual": "graphic",
+    "top5_share": 0.641,
+    "n_colors": 48,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#107050"
+    ]
+   }
+  },
+  {
+   "id": "17919125940281597",
+   "comments_count": 5,
+   "like_count": 262,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhU8tuKoDue/",
+   "timestamp": "2026-12-24T10:06:03+0000",
+   "slides": 8,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 올해 바디템만 수십 개 이상 써본 에디터가 정착한 바디워시를 소개합니다.🫧 바로 출시 1년 8개월 만",
+    "last_question": "",
+    "structure": "해시태그>문장",
+    "numbers": [
+     "1년",
+     "8개",
+     "130만",
+     "46",
+     "99%",
+     "46",
+     "46",
+     "20명",
+     "26.01",
+     "19",
+     "26.02",
+     "27"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "cm",
+     "바디워시를",
+     "데오드란트",
+     "향을",
+     "올해",
+     "바디템만",
+     "수십",
+     "이상",
+     "써본",
+     "에디터가",
+     "정착한",
+     "소개합니다"
+    ],
+    "series": "",
+    "chars": 441,
+    "lines": 2,
+    "emoji_per_100": 0.68,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "바디 에디 의정",
+    "cover_chars": 6,
+    "visual": "photo",
+    "top5_share": 0.357,
+    "n_colors": 92,
+    "face": false,
+    "colors": [
+     "#109070",
+     "#505050"
+    ]
+   }
+  },
+  {
+   "id": "18404288353163828",
+   "comments_count": 85,
+   "like_count": 7009,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhU6dHBi1T3/",
+   "timestamp": "2026-12-24T09:47:59+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "올해 크리스마스 선물은 미녀 셋.🎁 다가오는 크리스마스를 맞아 비비지(viviz_official)를 만났습니",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "크리스마스",
+     "전하는",
+     "올해",
+     "선물은",
+     "미녀",
+     "다가오는",
+     "크리스마스를",
+     "맞아",
+     "비비지",
+     "viviz",
+     "official",
+     "만났습니다"
+    ],
+    "series": "",
+    "chars": 151,
+    "lines": 1,
+    "emoji_per_100": 1.99,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "ZN 8",
+    "cover_chars": 3,
+    "visual": "graphic",
+    "top5_share": 0.678,
+    "n_colors": 36,
+    "face": false,
+    "colors": [
+     "#30B0B0",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "18235454269328280",
+   "comments_count": 3,
+   "like_count": 628,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhU4PW8oNre/",
+   "timestamp": "2026-12-24T09:26:57+0000",
+   "slides": 9,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "오늘은 내가 김탁구.🍞 오븐 없이 끝나는 초급 코스에서 손이 제법 가는 고급 코스까지, 난이도를 골라 도전해",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "오늘은",
+     "내가",
+     "김탁구",
+     "오븐",
+     "없이",
+     "끝나는",
+     "초급",
+     "코스에서",
+     "손이",
+     "제법",
+     "가는",
+     "고급"
+    ],
+    "series": "",
+    "chars": 160,
+    "lines": 1,
+    "emoji_per_100": 3.75,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "이번 내가 탁구?",
+    "cover_chars": 7,
+    "visual": "photo",
+    "top5_share": 0.305,
+    "n_colors": 50,
+    "face": false,
+    "colors": [
+     "#107050",
+     "#503010"
+    ]
+   }
+  },
+  {
+   "id": "18135656173831034",
+   "comments_count": 46,
+   "like_count": 2028,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhU3FDmixFC/",
+   "timestamp": "2026-12-24T09:17:33+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "산타로 변신한 윤경호와 김혜윤.🎅 크리스마스를 맞아 <고딩형사>의 특별 작전이 펼쳐졌습니다. 영등포 타임스퀘",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "크리스마스",
+     "팬들과",
+     "산타로",
+     "변신한",
+     "윤경호와",
+     "김혜윤",
+     "크리스마스를",
+     "맞아",
+     "고딩형사",
+     "특별",
+     "작전이",
+     "펼쳐졌습니다"
+    ],
+    "series": "",
+    "chars": 180,
+    "lines": 1,
+    "emoji_per_100": 1.67,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "올해 크리 같이",
+    "cover_chars": 6,
+    "visual": "photo",
+    "top5_share": 0.558,
+    "n_colors": 50,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "17947138950400082",
+   "comments_count": 4,
+   "like_count": 253,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhU1cdECd-7/",
+   "timestamp": "2026-12-24T09:03:28+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 블루보틀 커피(bluebottlekorea)를 스타필드 하남에서 만나보세요.💙 12월 22일 문을 연",
+    "last_question": "",
+    "structure": "해시태그>문장>이모지소제목",
+    "numbers": [
+     "12월",
+     "22일",
+     "100명",
+     "750",
+     "1"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "블루보틀",
+     "스타필드",
+     "커피",
+     "만나보세요",
+     "하남",
+     "블루보틀의",
+     "아이즈매거진",
+     "bluebottlekorea",
+     "하남에서",
+     "문을",
+     "카페",
+     "사람들이"
+    ],
+    "series": "",
+    "chars": 373,
+    "lines": 3,
+    "emoji_per_100": 1.07,
+    "ends_with_question": false,
+    "giveaway": true,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "IS 커피",
+    "cover_chars": 4,
+    "visual": "photo",
+    "top5_share": 0.579,
+    "n_colors": 40,
+    "face": false,
+    "colors": [
+     "#505050",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "17888725620522896",
+   "comments_count": 27,
+   "like_count": 12242,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhU1XA8oF7-/",
+   "timestamp": "2026-12-24T09:01:46+0000",
+   "slides": 3,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "가비가 임신과 함께 결혼 소식을 발표했습니다. 아들의 태명은 ‘바다’로 출산 시기는 내년 5월이라고 밝혔는데",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "5월"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "가비가",
+     "임신과",
+     "함께",
+     "결혼",
+     "소식을",
+     "발표했습니다",
+     "아들의",
+     "태명은",
+     "바다",
+     "출산",
+     "시기는",
+     "내년"
+    ],
+    "series": "",
+    "chars": 139,
+    "lines": 1,
+    "emoji_per_100": 1.44,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "",
+    "cover_chars": 0,
+    "visual": "photo",
+    "top5_share": 0.541,
+    "n_colors": 55,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#707070"
+    ]
+   }
+  },
+  {
+   "id": "18136841230743874",
+   "comments_count": 9,
+   "like_count": 624,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhUxiqqJW8l/",
+   "timestamp": "2026-12-24T08:28:25+0000",
+   "slides": 12,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "서울이 제2의 집이라고 하셨으니까 다시 와주세요.🏠 자신만의 독보적인 디자인 언어를 구축해 온 디자이너 키코",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "2",
+     "2",
+     "2"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "집이라고",
+     "키코",
+     "kikokostadinov",
+     "서울이",
+     "하셨으니까",
+     "다시",
+     "와주세요",
+     "자신만의",
+     "독보적인",
+     "디자인",
+     "언어를",
+     "구축해"
+    ],
+    "series": "",
+    "chars": 251,
+    "lines": 1,
+    "emoji_per_100": 1.2,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "iff 시선",
+    "cover_chars": 5,
+    "visual": "graphic",
+    "top5_share": 0.885,
+    "n_colors": 25,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "17877121662648283",
+   "comments_count": 3,
+   "like_count": 232,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhUwsqnpXV4/",
+   "timestamp": "2026-12-24T08:21:02+0000",
+   "slides": 9,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "겨울 보습? 니베아로 해결할게요.🎄 니베아(niveakorea)가 2027년 양의 해를 맞아 특별한 패키지를",
+    "last_question": "겨울 보습? 니베아로 해결할게요.🎄 니베아(niveakorea)가 2027년 양의 해를 맞아 특별한 패키지를",
+    "structure": "문장×2",
+    "numbers": [
+     "2027년"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "보습",
+     "건조한",
+     "겨울철",
+     "겨울",
+     "니베아로",
+     "해결할게요",
+     "니베아",
+     "niveakorea",
+     "양의",
+     "해를",
+     "맞아",
+     "특별한"
+    ],
+    "series": "",
+    "chars": 234,
+    "lines": 2,
+    "emoji_per_100": 1.28,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "NZ 5 OF EFL 으로",
+    "cover_chars": 10,
+    "visual": "photo",
+    "top5_share": 0.363,
+    "n_colors": 71,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#50D0D0"
+    ]
+   }
+  },
+  {
+   "id": "18186182311438383",
+   "comments_count": 12,
+   "like_count": 1801,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhUuXAOJVc7/",
+   "timestamp": "2026-12-24T08:00:36+0000",
+   "slides": 12,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "메리 크리스마스.🎄 어제와 오늘, 셀럽들이 전해온 크리스마스 인사 모아봤습니다. 팬들에게는 선물 같은 포스팅",
+    "last_question": "메리 크리스마스.🎄 어제와 오늘, 셀럽들이 전해온 크리스마스 인사 모아봤습니다. 팬들에게는 선물 같은 포스팅",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "크리스마스",
+     "메리",
+     "어제와",
+     "셀럽들이",
+     "전해온",
+     "인사",
+     "모아봤습니다",
+     "팬들에게는",
+     "선물",
+     "같은",
+     "포스팅이죠",
+     "모두"
+    ],
+    "series": "",
+    "chars": 103,
+    "lines": 1,
+    "emoji_per_100": 2.91,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "퍼드 선물 같은 해요",
+    "cover_chars": 8,
+    "visual": "photo",
+    "top5_share": 0.409,
+    "n_colors": 73,
+    "face": false,
+    "colors": [
+     "#70F0F0",
+     "#50D0D0"
+    ]
+   }
+  },
+  {
+   "id": "18160485310614579",
+   "comments_count": 11,
+   "like_count": 170,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhUuTPEBV2D/",
+   "timestamp": "2026-12-24T08:00:04+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 G마켓, 스윙스, 데패뉴가 함께한 크리스마스 솔로파티에 다녀왔습니다.🎄 오늘 열린 파티는 스윙스의 연",
+    "last_question": "",
+    "structure": "해시태그>이모지소제목",
+    "numbers": [
+     "15",
+     "18"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "열린",
+     "G마켓",
+     "스윙스",
+     "데패뉴가",
+     "함께한",
+     "크리스마스",
+     "솔로파티에",
+     "다녀왔습니다",
+     "파티는",
+     "스윙스의",
+     "연애",
+     "토크와"
+    ],
+    "series": "",
+    "chars": 229,
+    "lines": 2,
+    "emoji_per_100": 1.75,
+    "ends_with_question": false,
+    "giveaway": true,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "16 스가 주는\" 파티",
+    "cover_chars": 9,
+    "visual": "graphic",
+    "top5_share": 0.79,
+    "n_colors": 43,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#301010"
+    ]
+   }
+  },
+  {
+   "id": "18660261715005623",
+   "comments_count": 4,
+   "like_count": 238,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhUpzuQBhxw/",
+   "timestamp": "2026-12-24T07:20:24+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "코카-콜라가 크리스마스를 맞아 산타와 폴라베어의 이야기를 담은 AI 숏폼 애니메이션을 공개했습니다.🎄 브랜드",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "코카",
+     "크리스마스를",
+     "이야기를",
+     "콜라",
+     "콜라가",
+     "맞아",
+     "산타와",
+     "폴라베어의",
+     "담은",
+     "AI",
+     "숏폼",
+     "애니메이션을"
+    ],
+    "series": "",
+    "chars": 210,
+    "lines": 1,
+    "emoji_per_100": 1.43,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "나왔어요",
+    "cover_chars": 4,
+    "visual": "photo",
+    "top5_share": 0.487,
+    "n_colors": 56,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#103050"
+    ]
+   }
+  },
+  {
+   "id": "18107999060377018",
+   "comments_count": 4,
+   "like_count": 1928,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhUnapXpSum/",
+   "timestamp": "2026-12-24T06:59:56+0000",
+   "slides": 10,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 귀엽고 반짝이기까지.✨ 에버랜드(witheverland)가 먼작귀와 함께 겨울 축제 ‘홀리데이 위시’",
+    "last_question": "",
+    "structure": "해시태그",
+    "numbers": [
+     "10"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "에버랜드",
+     "먼작귀",
+     "홀리데이",
+     "위시",
+     "귀엽고",
+     "반짝이기까지",
+     "witheverland",
+     "먼작귀와",
+     "함께",
+     "겨울",
+     "축제",
+     "선보입니다"
+    ],
+    "series": "",
+    "chars": 329,
+    "lines": 1,
+    "emoji_per_100": 1.22,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "4 4 니다",
+    "cover_chars": 4,
+    "visual": "photo",
+    "top5_share": 0.217,
+    "n_colors": 97,
+    "face": false,
+    "colors": [
+     "#303030",
+     "#309090"
+    ]
+   }
+  },
+  {
+   "id": "18094139207511967",
+   "comments_count": 2,
+   "like_count": 240,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhUk4lupQ8R/",
+   "timestamp": "2026-12-24T06:37:49+0000",
+   "slides": 6,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "투위드가 연말연시를 맞아 홀리데이 기프팅 프로젝트 ‘ANY REASON TO CELEBRATE’를 선보입니다",
+    "last_question": "투위드가 연말연시를 맞아 홀리데이 기프팅 프로젝트 ‘ANY REASON TO CELEBRATE’를 선보입니다",
+    "structure": "문장",
+    "numbers": [
+     "12월",
+     "28일"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "홀리데이",
+     "캔들은",
+     "투위드",
+     "투위드가",
+     "연말연시를",
+     "맞아",
+     "기프팅",
+     "프로젝트",
+     "ANY",
+     "REASON",
+     "TO",
+     "CELEBRATE"
+    ],
+    "series": "",
+    "chars": 244,
+    "lines": 1,
+    "emoji_per_100": 1.64,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "",
+    "cover_chars": 0,
+    "visual": "graphic",
+    "top5_share": 0.961,
+    "n_colors": 15,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#301010"
+    ]
+   }
+  },
+  {
+   "id": "18165986656441109",
+   "comments_count": 5,
+   "like_count": 2086,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DhUctXYim6C/",
+   "timestamp": "2026-12-24T06:00:03+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "크리스마스 이브인 오늘 밤, 2018년 1월 이후 지구와 가장 가까운 올해 마지막 보름달인 슈퍼문이 뜹니다.",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "2018년",
+     "1월",
+     "5",
+     "29",
+     "35만",
+     "6,700",
+     "5",
+     "19"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "크리스마스",
+     "지구와",
+     "가장",
+     "오후",
+     "이브인",
+     "이후",
+     "가까운",
+     "올해",
+     "마지막",
+     "보름달인",
+     "슈퍼문이",
+     "뜹니다"
+    ],
+    "series": "",
+    "chars": 271,
+    "lines": 1,
+    "emoji_per_100": 1.48,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "크리스마스 이브",
+    "cover_chars": 7,
+    "visual": "graphic",
+    "top5_share": 0.932,
+    "n_colors": 17,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#307030"
+    ]
+   }
+  },
+  {
+   "id": "17988520407134025",
+   "comments_count": 19,
+   "like_count": 3814,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhUZqQCpc3D/",
+   "timestamp": "2026-12-24T04:59:44+0000",
+   "slides": 7,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "요즘 눈에 띄는 인플루언서, 근데 이제 고양이인.😻 초록색 안경이 트레이드마크인 미쯔(nyangssaem_o",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "31일"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "nyangssaem",
+     "official",
+     "투명",
+     "요즘",
+     "눈에",
+     "띄는",
+     "인플루언서",
+     "근데",
+     "고양이인",
+     "초록색",
+     "안경이",
+     "트레이드마크인"
+    ],
+    "series": "",
+    "chars": 262,
+    "lines": 1,
+    "emoji_per_100": 1.15,
+    "ends_with_question": false,
+    "giveaway": true,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "75 4 고양이",
+    "cover_chars": 6,
+    "visual": "graphic",
+    "top5_share": 0.609,
+    "n_colors": 33,
+    "face": false,
+    "colors": [
+     "#505050",
+     "#707070"
+    ]
+   }
+  },
+  {
+   "id": "18448036906182359",
+   "comments_count": 20,
+   "like_count": 3578,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhUTODCpXrX/",
+   "timestamp": "2026-12-24T04:03:27+0000",
+   "slides": 10,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "올겨울 제대로 된 눈 소식이 없어 아쉬웠다면 이번 주말 강원도로 떠나보는 것은 어떨까요?❄️ 지난주 강원 지",
+    "last_question": "올겨울 제대로 된 눈 소식이 없어 아쉬웠다면 이번 주말 강원도로 떠나보는 것은 어떨까요?❄️ 지난주 강원 지",
+    "structure": "문장×2",
+    "numbers": [
+     "1004"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "설경",
+     "올겨울",
+     "제대로",
+     "소식이",
+     "없어",
+     "아쉬웠다면",
+     "주말",
+     "강원도로",
+     "떠나보는",
+     "것은",
+     "어떨까요",
+     "지난주"
+    ],
+    "series": "",
+    "chars": 325,
+    "lines": 2,
+    "emoji_per_100": 1.23,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "지금 강원도 ELE",
+    "cover_chars": 8,
+    "visual": "graphic",
+    "top5_share": 0.697,
+    "n_colors": 23,
+    "face": false,
+    "colors": [
+     "#709090",
+     "#707090"
+    ]
+   }
+  },
+  {
+   "id": "18067169420567894",
+   "comments_count": 4,
+   "like_count": 279,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhUMBjli56H/",
+   "timestamp": "2026-12-24T03:01:44+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 하루마다 문화유산 뭐 나올지 기대하면서 라면 먹기.❤️ 신라면 출시 40주년을 기념해 농심이 신라면 ",
+    "last_question": "",
+    "structure": "해시태그",
+    "numbers": [
+     "40",
+     "40"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "문화유산",
+     "신라면",
+     "에디션을",
+     "한국의",
+     "하루마다",
+     "나올지",
+     "기대하면서",
+     "라면",
+     "먹기",
+     "출시",
+     "주년을",
+     "기념해"
+    ],
+    "series": "",
+    "chars": 313,
+    "lines": 1,
+    "emoji_per_100": 1.6,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "OS 맥스 유산",
+    "cover_chars": 6,
+    "visual": "photo",
+    "top5_share": 0.521,
+    "n_colors": 50,
+    "face": false,
+    "colors": [
+     "#303030",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "18226056325351723",
+   "comments_count": 5,
+   "like_count": 1075,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhUFJ2Kmcsu/",
+   "timestamp": "2026-12-24T02:00:33+0000",
+   "slides": 9,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "장갑이랑 비니, 그냥 쓰기엔 너무 얌전하지 않나요?🧤 아세톤과 프린트한 사진 한 장이면 갤러리 속 고양이도,",
+    "last_question": "장갑이랑 비니, 그냥 쓰기엔 너무 얌전하지 않나요?🧤 아세톤과 프린트한 사진 한 장이면 갤러리 속 고양이도,",
+    "structure": "문장",
+    "numbers": [
+     "100%"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "장갑이랑",
+     "비니",
+     "그냥",
+     "쓰기엔",
+     "얌전하지",
+     "않나요",
+     "아세톤과",
+     "프린트한",
+     "사진",
+     "장이면",
+     "갤러리",
+     "고양이도"
+    ],
+    "series": "",
+    "chars": 176,
+    "lines": 1,
+    "emoji_per_100": 2.27,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "겨울 보장 겨울 아이템 들기",
+    "cover_chars": 11,
+    "visual": "graphic",
+    "top5_share": 0.683,
+    "n_colors": 25,
+    "face": false,
+    "colors": [
+     "#70F0F0",
+     "#707070"
+    ]
+   }
+  },
+  {
+   "id": "18477803446188055",
+   "comments_count": 23,
+   "like_count": 767,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DhUCkShCMSN/",
+   "timestamp": "2026-12-24T01:38:52+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "인천공항 주차 요금이 11년 만에 오를 전망입니다.🚘",
+    "last_question": "",
+    "structure": "문장×3",
+    "numbers": [
+     "11년",
+     "1",
+     "10월",
+     "600만",
+     "47.2%",
+     "2022년",
+     "25.9%"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "주차",
+     "인천공항",
+     "요금이",
+     "요금",
+     "할인",
+     "만에",
+     "오를",
+     "전망입니다",
+     "경향신문",
+     "단독",
+     "보도에",
+     "따르면"
+    ],
+    "series": "",
+    "chars": 386,
+    "lines": 3,
+    "emoji_per_100": 0.78,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "",
+    "cover_chars": 0,
+    "visual": "graphic",
+    "top5_share": 0.768,
+    "n_colors": 25,
+    "face": false,
+    "colors": [
+     "#70F0F0",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "17951372490373540",
+   "comments_count": 48,
+   "like_count": 2066,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhUCFQEiijU/",
+   "timestamp": "2026-12-24T01:35:44+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "산타 위치 왜 보냐 산타 원빈이 신세계 강남에 있는데.🥹 신세계 강남에서 열린 불가리 비제로원 익스피리언스 ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "산타",
+     "신세계",
+     "위치",
+     "보냐",
+     "원빈이",
+     "강남에",
+     "있는데",
+     "강남에서",
+     "열린",
+     "불가리",
+     "비제로원",
+     "익스피리언스"
+    ],
+    "series": "",
+    "chars": 108,
+    "lines": 1,
+    "emoji_per_100": 2.78,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "산타 위치 보냐 신세계 원빈",
+    "cover_chars": 11,
+    "visual": "photo",
+    "top5_share": 0.43,
+    "n_colors": 51,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "18143009011642477",
+   "comments_count": 47,
+   "like_count": 2276,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhUBpS8C8NU/",
+   "timestamp": "2026-12-24T01:31:00+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "원빈 오늘 하울 아니냐고요.❤️ 라이즈 원빈이 크리스마스 이브 신세계 강남에서 열린 불가리 비제로원 익스피리",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "원빈",
+     "크리스마스",
+     "하울",
+     "아니냐고요",
+     "라이즈",
+     "원빈이",
+     "이브",
+     "신세계",
+     "강남에서",
+     "열린",
+     "불가리",
+     "비제로원"
+    ],
+    "series": "",
+    "chars": 114,
+    "lines": 1,
+    "emoji_per_100": 2.63,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "라이즈 원빈",
+    "cover_chars": 5,
+    "visual": "photo",
+    "top5_share": 0.43,
+    "n_colors": 60,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#503030"
+    ]
+   }
+  },
+  {
+   "id": "18116281082570424",
+   "comments_count": 176,
+   "like_count": 6084,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhUBEo0CJ8M/",
+   "timestamp": "2026-12-24T01:25:55+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "푸마의 새로운 앰버서더가 공개됩니다. 티징 캠페인 속 등장한 인물은 과연 누구일지 추후 업데이트 소식을 기대",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "푸마의",
+     "새로운",
+     "앰버서더가",
+     "공개됩니다",
+     "티징",
+     "캠페인",
+     "등장한",
+     "인물은",
+     "과연",
+     "누구일지",
+     "추후",
+     "업데이트"
+    ],
+    "series": "",
+    "chars": 71,
+    "lines": 1,
+    "emoji_per_100": 1.41,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "11134 290 신은. 푸마 누구야",
+    "cover_chars": 16,
+    "visual": "graphic",
+    "top5_share": 0.689,
+    "n_colors": 31,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#709090"
+    ]
+   }
+  },
+  {
+   "id": "18145114198621542",
+   "comments_count": 62,
+   "like_count": 233,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhT9I7oGa4Z/",
+   "timestamp": "2026-12-24T00:50:31+0000",
+   "slides": 8,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 우리 BYD 마을 이장님이 라이언이라는데요?✨ 스타필드 하남에서 12월 27일까지 열리는 BYD(by",
+    "last_question": "#광고 우리 BYD 마을 이장님이 라이언이라는데요?✨ 스타필드 하남에서 12월 27일까지 열리는 BYD(by",
+    "structure": "해시태그>문장>이모지소제목>문장",
+    "numbers": [
+     "12월",
+     "27일",
+     "24일",
+     "25일",
+     "26일",
+     "27일",
+     "2",
+     "7",
+     "750,",
+     "1",
+     "26.12",
+     "18",
+     "12.27",
+     "12.24",
+     "25"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "BYD",
+     "스타필드",
+     "일과",
+     "마을",
+     "이장님이",
+     "라이언이라는데요",
+     "하남에서",
+     "일까지",
+     "열리는",
+     "byd",
+     "korea",
+     "크리스마스"
+    ],
+    "series": "",
+    "chars": 378,
+    "lines": 4,
+    "emoji_per_100": 1.32,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "2",
+    "cover_chars": 1,
+    "visual": "photo",
+    "top5_share": 0.306,
+    "n_colors": 74,
+    "face": false,
+    "colors": [
+     "#301010",
+     "#50D0D0"
+    ]
+   }
+  },
+  {
+   "id": "18086232608377503",
+   "comments_count": 22,
+   "like_count": 4069,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhT14hRmb-u/",
+   "timestamp": "2026-12-23T23:47:07+0000",
+   "slides": 16,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "내년에는 또 애니판에 무슨 일이?😮 2027년 애니 라인업이 심상치 않습니다. <원피스 필름 갓밸리>부터 <",
+    "last_question": "내년에는 또 애니판에 무슨 일이?😮 2027년 애니 라인업이 심상치 않습니다. <원피스 필름 갓밸리>부터 <",
+    "structure": "문장×2",
+    "numbers": [
+     "2027년",
+     "2",
+     "15",
+     "-1"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "내년에는",
+     "애니판에",
+     "무슨",
+     "일이",
+     "애니",
+     "라인업이",
+     "심상치",
+     "않습니다",
+     "원피스",
+     "필름",
+     "갓밸리",
+     "부터"
+    ],
+    "series": "",
+    "chars": 349,
+    "lines": 2,
+    "emoji_per_100": 0.86,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "RG 11 2027 에는 1",
+    "cover_chars": 11,
+    "visual": "photo",
+    "top5_share": 0.513,
+    "n_colors": 74,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#70F0F0"
+    ]
+   }
+  },
+  {
+   "id": "18113350745360088",
+   "comments_count": 5,
+   "like_count": 1071,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DhTtv_YCxbQ/",
+   "timestamp": "2026-12-23T22:37:03+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "역주행의 기적은 계속됩니다.🥹 베스티가 내년 3월 컴백을 목표로 새 앨범을 준비 중입니다. 2013년 발매한",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "3월",
+     "2013년",
+     "10월",
+     "8년",
+     "200",
+     "3",
+     "18일",
+     "2",
+     "1위",
+     "27일",
+     "1월",
+     "13년"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "내년",
+     "지난",
+     "역주행의",
+     "기적은",
+     "계속됩니다",
+     "베스티가",
+     "컴백을",
+     "목표로",
+     "앨범을",
+     "준비",
+     "중입니다",
+     "발매한"
+    ],
+    "series": "",
+    "chars": 307,
+    "lines": 1,
+    "emoji_per_100": 0.98,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "준비 계속",
+    "cover_chars": 4,
+    "visual": "photo",
+    "top5_share": 0.571,
+    "n_colors": 43,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#30B0B0"
+    ]
+   }
+  },
+  {
+   "id": "18008052822042042",
+   "comments_count": 598,
+   "like_count": 24956,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhSlEAUhAbC/",
+   "timestamp": "2026-12-23T12:00:06+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "에이티즈 종호가 주는 크리스마스 선물, 수준 높다…🫶 종호 특유의 감미로운 음색으로 재탄생한 크리스마스 캐롤",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "크리스마스",
+     "종호",
+     "아이즈매거진",
+     "에이티즈",
+     "종호가",
+     "주는",
+     "선물",
+     "수준",
+     "높다",
+     "특유의",
+     "감미로운",
+     "음색으로"
+    ],
+    "series": "",
+    "chars": 192,
+    "lines": 1,
+    "emoji_per_100": 2.08,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "소운 4 캐롤 주는 티즈",
+    "cover_chars": 9,
+    "visual": "graphic",
+    "top5_share": 0.74,
+    "n_colors": 37,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#301010"
+    ]
+   }
+  },
+  {
+   "id": "18109806002372989",
+   "comments_count": 4,
+   "like_count": 157,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhSeIXiHcFV/",
+   "timestamp": "2026-12-23T11:00:01+0000",
+   "slides": 8,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 이나연의 피부 관리 루틴이 궁금하다면?✨ 피부 관리는 얼굴에서 끝나는 게 아니죠. 이나연은 클라랑스(",
+    "last_question": "#광고 이나연의 피부 관리 루틴이 궁금하다면?✨ 피부 관리는 얼굴에서 끝나는 게 아니죠. 이나연은 클라랑스(",
+    "structure": "해시태그",
+    "numbers": [
+     "48년"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "클라랑스",
+     "탄력",
+     "피부",
+     "스킨케어",
+     "담당하는",
+     "이나연의",
+     "관리",
+     "루틴이",
+     "궁금하다면",
+     "관리는",
+     "얼굴에서",
+     "끝나는"
+    ],
+    "series": "",
+    "chars": 457,
+    "lines": 1,
+    "emoji_per_100": 1.97,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "4 아직도 연의 2 탄력",
+    "cover_chars": 9,
+    "visual": "graphic",
+    "top5_share": 0.6,
+    "n_colors": 42,
+    "face": false,
+    "colors": [
+     "#30D0D0",
+     "#30B0D0"
+    ]
+   }
+  },
+  {
+   "id": "18120974954164017",
+   "comments_count": 41,
+   "like_count": 2471,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhScxf_HV4r/",
+   "timestamp": "2026-12-23T10:48:27+0000",
+   "slides": 10,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "지드래곤이 자신의 인스타그램에 빅뱅 도쿄돔 콘서트 사진을 공유했습니다.🖤 무대 위에서 가장 멋진 지드래곤의 ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "지드래곤이",
+     "자신의",
+     "인스타그램에",
+     "빅뱅",
+     "도쿄돔",
+     "콘서트",
+     "사진을",
+     "공유했습니다",
+     "무대",
+     "위에서",
+     "가장",
+     "멋진"
+    ],
+    "series": "",
+    "chars": 94,
+    "lines": 1,
+    "emoji_per_100": 2.13,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "어떻게 4",
+    "cover_chars": 4,
+    "visual": "graphic",
+    "top5_share": 0.642,
+    "n_colors": 43,
+    "face": false,
+    "colors": [
+     "#101030",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "17970603623983537",
+   "comments_count": 2,
+   "like_count": 270,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhSZ11cnZDg/",
+   "timestamp": "2026-12-23T10:22:50+0000",
+   "slides": 7,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "오너먼트, 올해는 직접 만들어 봤습니다.🎄 프린트한 도안부터 직접 그린 그림, 좋아하는 사진까지 자유롭게 활",
+    "last_question": "오너먼트, 올해는 직접 만들어 봤습니다.🎄 프린트한 도안부터 직접 그린 그림, 좋아하는 사진까지 자유롭게 활",
+    "structure": "문장",
+    "numbers": [
+     "5천"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "직접",
+     "오너먼트",
+     "친구들과",
+     "올해는",
+     "만들어",
+     "봤습니다",
+     "프린트한",
+     "도안부터",
+     "그린",
+     "그림",
+     "좋아하는",
+     "사진까지"
+    ],
+    "series": "",
+    "chars": 214,
+    "lines": 1,
+    "emoji_per_100": 1.4,
+    "ends_with_question": true,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "게요",
+    "cover_chars": 2,
+    "visual": "graphic",
+    "top5_share": 0.709,
+    "n_colors": 45,
+    "face": false,
+    "colors": [
+     "#70F0F0",
+     "#707070"
+    ]
+   }
+  },
+  {
+   "id": "18105961073432857",
+   "comments_count": 3,
+   "like_count": 590,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhSXRs6oCNQ/",
+   "timestamp": "2026-12-23T10:00:02+0000",
+   "slides": 10,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 킴 카다시안의 스킴스를 이제 잠실에서 만납니다.🤍 스킴스(skims)가 롯데백화점 에비뉴엘 잠실점에 ",
+    "last_question": "",
+    "structure": "해시태그>문장",
+    "numbers": [
+     "2019년",
+     "1월",
+     "12월",
+     "23일",
+     "3월",
+     "25일",
+     "300,",
+     "1"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "스킴스를",
+     "잠실에서",
+     "스킴스",
+     "롯데백화점",
+     "에비뉴엘",
+     "내년",
+     "카다시안의",
+     "만납니다",
+     "skims",
+     "잠실점에",
+     "팝업스토어를",
+     "오픈하는데요"
+    ],
+    "series": "",
+    "chars": 389,
+    "lines": 2,
+    "emoji_per_100": 1.03,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "없던 이게 ABA 이야",
+    "cover_chars": 9,
+    "visual": "photo",
+    "top5_share": 0.49,
+    "n_colors": 47,
+    "face": false,
+    "colors": [
+     "#705030",
+     "#707050"
+    ]
+   }
+  },
+  {
+   "id": "18140035588663033",
+   "comments_count": 167,
+   "like_count": 29185,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhST0suBpFy/",
+   "timestamp": "2026-12-23T09:30:04+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "산타 할아버지, 올해 선물은 BTS로 부탁드립니다.❤️ ʻ연애의 조건ʼ 챌린지 정국&뷔 버전.🎄 이 영상을 ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "산타",
+     "할아버지",
+     "올해",
+     "선물은",
+     "BTS로",
+     "부탁드립니다",
+     "연애의",
+     "조건",
+     "챌린지",
+     "정국",
+     "버전",
+     "영상을"
+    ],
+    "series": "",
+    "chars": 91,
+    "lines": 1,
+    "emoji_per_100": 3.3,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "ST 0 1",
+    "cover_chars": 4,
+    "visual": "photo",
+    "top5_share": 0.451,
+    "n_colors": 61,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#301010"
+    ]
+   }
+  },
+  {
+   "id": "18062892122808145",
+   "comments_count": 8,
+   "like_count": 242,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhSQdjqJQMy/",
+   "timestamp": "2026-12-23T09:00:02+0000",
+   "slides": 8,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 현관문을 열었을 뿐인데 집 안 가전이 켜진다🤖 LG전자(lgelectronics_kr)가 선보인 ‘L",
+    "last_question": "",
+    "structure": "해시태그>문장×2",
+    "numbers": [
+     "31일"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "LG",
+     "가전이",
+     "LG전자",
+     "스마트",
+     "도어락",
+     "ThinQ",
+     "ON",
+     "출입",
+     "기능을",
+     "현관문을",
+     "열었을",
+     "뿐인데"
+    ],
+    "series": "",
+    "chars": 470,
+    "lines": 3,
+    "emoji_per_100": 0.64,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "마트 보다 하면 어떡해",
+    "cover_chars": 9,
+    "visual": "photo",
+    "top5_share": 0.538,
+    "n_colors": 30,
+    "face": false,
+    "colors": [
+     "#50B090",
+     "#309070"
+    ]
+   }
+  },
+  {
+   "id": "18161386105544998",
+   "comments_count": 4,
+   "like_count": 1088,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhSOKkdpSXw/",
+   "timestamp": "2026-12-23T08:40:48+0000",
+   "slides": 10,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "성수 팝업에서 찾은 나의 드림슈즈.🪽 바로 오늘부터 오는 28일까지 진행되는 나이트프루티(nightfruit",
+    "last_question": "",
+    "structure": "문장>이모지소제목",
+    "numbers": [
+     "28일",
+     "69",
+     "-1"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "드림슈즈",
+     "성수",
+     "팝업에서",
+     "찾은",
+     "나의",
+     "오늘부터",
+     "오는",
+     "일까지",
+     "진행되는",
+     "나이트프루티",
+     "nightfruiti",
+     "소프"
+    ],
+    "series": "",
+    "chars": 267,
+    "lines": 2,
+    "emoji_per_100": 2.62,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "드림 슈즈",
+    "cover_chars": 4,
+    "visual": "photo",
+    "top5_share": 0.289,
+    "n_colors": 60,
+    "face": false,
+    "colors": [
+     "#70F0F0",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "17989238844128414",
+   "comments_count": 2,
+   "like_count": 368,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhSJluapc0y/",
+   "timestamp": "2026-12-23T08:00:01+0000",
+   "slides": 7,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 <해리포터> 속 디저트 3종이 화장품으로?🪄 <해리포터> 속 다양한 디저트들을 파스텔 뮤트 컬러로 재",
+    "last_question": "#광고 <해리포터> 속 디저트 3종이 화장품으로?🪄 <해리포터> 속 다양한 디저트들을 파스텔 뮤트 컬러로 재",
+    "structure": "해시태그>문장",
+    "numbers": [
+     "3",
+     "31일",
+     "3만",
+     "5천",
+     "1월",
+     "11일",
+     "5만"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "해리포터",
+     "웨이크메이크",
+     "구매",
+     "해피",
+     "벌스데이",
+     "해리",
+     "이상",
+     "디저트",
+     "종이",
+     "화장품으로",
+     "다양한",
+     "디저트들을"
+    ],
+    "series": "해리포터",
+    "chars": 462,
+    "lines": 2,
+    "emoji_per_100": 0.87,
+    "ends_with_question": false,
+    "giveaway": true,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "리포터",
+    "cover_chars": 3,
+    "visual": "photo",
+    "top5_share": 0.595,
+    "n_colors": 47,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#70D0D0"
+    ]
+   }
+  },
+  {
+   "id": "18448263289194303",
+   "comments_count": 1,
+   "like_count": 237,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhSCVYiJQhq/",
+   "timestamp": "2026-12-23T06:57:26+0000",
+   "slides": 4,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "럭셔리 호텔 브랜드 아만이 2028년 개관을 목표로 ‘아만 로마’를 선보입니다.🇮🇹 베니스와 돌로미티에 이은",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "2028년",
+     "19"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "아만",
+     "로마의",
+     "럭셔리",
+     "호텔",
+     "브랜드",
+     "아만이",
+     "개관을",
+     "목표로",
+     "로마",
+     "선보입니다",
+     "베니스와",
+     "돌로미티에"
+    ],
+    "series": "",
+    "chars": 292,
+    "lines": 1,
+    "emoji_per_100": 1.03,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "IF 에서 만나는 새로 고가",
+    "cover_chars": 11,
+    "visual": "photo",
+    "top5_share": 0.394,
+    "n_colors": 38,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303010"
+    ]
+   }
+  },
+  {
+   "id": "18119300008845990",
+   "comments_count": 23,
+   "like_count": 4554,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DhR6wSICsE2/",
+   "timestamp": "2026-12-23T05:51:47+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "NC 다이노스가 김주원과 10년 총액 310억 원에 비FA 다년 계약을 체결했습니다.⚾️ KBO 리그 역대 ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "10년",
+     "310억",
+     "2011"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "계약을",
+     "내년",
+     "NC",
+     "다이노스가",
+     "김주원과",
+     "총액",
+     "원에",
+     "비FA",
+     "다년",
+     "체결했습니다",
+     "KBO",
+     "리그"
+    ],
+    "series": "",
+    "chars": 205,
+    "lines": 1,
+    "emoji_per_100": 1.46,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "GWo 10 NC 계약",
+    "cover_chars": 9,
+    "visual": "graphic",
+    "top5_share": 0.649,
+    "n_colors": 43,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303050"
+    ]
+   }
+  },
+  {
+   "id": "18319796245303443",
+   "comments_count": 16,
+   "like_count": 3946,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhR1NMgJUb1/",
+   "timestamp": "2026-12-23T05:02:43+0000",
+   "slides": 4,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "아마스빈 붐은 왔다.🧋 크림(kream.co.kr)이 SNS를 중심으로 확산 중인 ‘아마스빈 되살리기 운동’",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "100명",
+     "5만"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "아마스빈",
+     "붐은",
+     "왔다",
+     "크림",
+     "kream",
+     "co",
+     "kr",
+     "SNS를",
+     "중심으로",
+     "확산",
+     "중인",
+     "되살리기"
+    ],
+    "series": "",
+    "chars": 308,
+    "lines": 1,
+    "emoji_per_100": 1.3,
+    "ends_with_question": false,
+    "giveaway": true,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "거스 감동",
+    "cover_chars": 4,
+    "visual": "graphic",
+    "top5_share": 0.751,
+    "n_colors": 26,
+    "face": false,
+    "colors": [
+     "#30B0B0",
+     "#101010"
+    ]
+   }
+  },
+  {
+   "id": "18082571825454597",
+   "comments_count": 92,
+   "like_count": 17985,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhRu3VkiPvi/",
+   "timestamp": "2026-12-23T04:07:52+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "이 조합을 또 보게 될 줄이야.👀 세계적인 스트리머 아이쇼스피드(ishowspeed)가 BTS(bts.big",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "ishowspeed",
+     "조합을",
+     "보게",
+     "줄이야",
+     "세계적인",
+     "스트리머",
+     "아이쇼스피드",
+     "BTS",
+     "bts",
+     "bighitofficial",
+     "재회했습니다",
+     "이번에는"
+    ],
+    "series": "",
+    "chars": 124,
+    "lines": 1,
+    "emoji_per_100": 2.42,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "4 BTS 좋은 은데?",
+    "cover_chars": 9,
+    "visual": "photo",
+    "top5_share": 0.57,
+    "n_colors": 50,
+    "face": false,
+    "colors": [
+     "#303030",
+     "#505050"
+    ]
+   }
+  },
+  {
+   "id": "18157118077515177",
+   "comments_count": 477,
+   "like_count": 110114,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhRt3zCCGD-/",
+   "timestamp": "2026-12-23T03:59:18+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "BTS 지민이 또 하나의 대기록을 세웠습니다.💜 지난 2023년 발매된 첫 솔로 앨범 [FACE]의 타이틀곡",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [
+     "2023년",
+     "15억",
+     "2",
+     "15억"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "솔로",
+     "타이틀곡",
+     "Like",
+     "Crazy",
+     "BTS",
+     "지민이",
+     "하나의",
+     "대기록을",
+     "세웠습니다",
+     "지난",
+     "발매된",
+     "앨범"
+    ],
+    "series": "",
+    "chars": 237,
+    "lines": 1,
+    "emoji_per_100": 1.69,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "BTS 지민 Cra 15 들어도 좋음",
+    "cover_chars": 15,
+    "visual": "graphic",
+    "top5_share": 0.676,
+    "n_colors": 31,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "18007793789808573",
+   "comments_count": 2,
+   "like_count": 1424,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhRrxw0mUDq/",
+   "timestamp": "2026-12-23T03:40:19+0000",
+   "slides": 9,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "벨링엄이 고향에서 명예 시민권을 받았습니다.🎖️ 주드 벨링엄(judebellingham)은 라리가 휴식기에 ",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "시민권을",
+     "judebellingham",
+     "벨링엄이",
+     "고향에서",
+     "명예",
+     "받았습니다",
+     "주드",
+     "벨링엄",
+     "라리가",
+     "휴식기에",
+     "잉글랜드",
+     "더들리"
+    ],
+    "series": "",
+    "chars": 222,
+    "lines": 1,
+    "emoji_per_100": 1.8,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "시민",
+    "cover_chars": 2,
+    "visual": "photo",
+    "top5_share": 0.54,
+    "n_colors": 54,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#70B0F0"
+    ]
+   }
+  },
+  {
+   "id": "18086793785340777",
+   "comments_count": 6,
+   "like_count": 408,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhRnQs1BBLg/",
+   "timestamp": "2026-12-23T03:00:04+0000",
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "#광고 김희은 & 윤대현 셰프 부부 연말 홈 파티에 초대받은 썰 푼다...🍽️ 김희은 & 윤대현 셰프가 운영",
+    "last_question": "",
+    "structure": "해시태그>문장",
+    "numbers": [
+     "1",
+     "2",
+     "3",
+     "11"
+    ],
+    "hashtags": [
+     "#광고"
+    ],
+    "keywords": [
+     "연말",
+     "김희은",
+     "윤대현",
+     "소울",
+     "에그앤플라워",
+     "파티",
+     "셰프",
+     "부부",
+     "파티에",
+     "초대받은",
+     "푼다",
+     "셰프가"
+    ],
+    "series": "",
+    "chars": 407,
+    "lines": 2,
+    "emoji_per_100": 0.98,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "visual": {
+    "cover_text": "RSS",
+    "cover_chars": 3,
+    "visual": "photo",
+    "top5_share": 0.575,
+    "n_colors": 47,
+    "face": false,
+    "colors": [
+     "#101010",
+     "#303030"
+    ]
+   }
+  },
+  {
+   "id": "18138340900840036",
+   "comments_count": 28,
+   "like_count": 5543,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhRh6UfpV5l/",
+   "timestamp": "2026-12-23T02:14:07+0000",
+   "slides": 10,
+   "collected_at": "2026-12-27T18:38:40+00:00",
+   "skeleton": {
+    "first_line": "느낌 좋은 여자들의 우정 여행은 사복도 남다르다…💖 뉴욕으로 우정 여행을 떠난 김고은(ggonekim)과 공",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "우정",
+     "김고은",
+     "느낌",
+     "좋은",
+     "여자들의",
+     "여행은",
+     "사복도",
+     "남다르다",
+     "뉴욕으로",
+     "여행을",
+     "떠난",
+     "ggonekim"
+    ],
+    "series": "",
+    "chars": 220,
+    "lines": 1,
+    "emoji_per_100": 1.36,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "visual": {
+    "cover_text": "ING 고은 효진 뉴욕 여행",
+    "cover_chars": 11,
+    "visual": "photo",
+    "top5_share": 0.523,
+    "n_colors": 48,
+    "face": false,
+    "colors": [
+     "#505050",
+     "#707070"
+    ]
+   }
+  }
+ ]
+}
