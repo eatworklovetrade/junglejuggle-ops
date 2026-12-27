@@ -1,0 +1,66 @@
+{
+ "collected_at": "2026-12-27T23:57:37+00:00",
+ "collected_kst": "2026-12-28 08:57",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 289,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1492,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Google DeepMind": {
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 3
+  }
+ },
+ "items": [
+  {
+   "source": "GitHub 인기 신규",
+   "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
+   "link": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+   "date": "2026-12-26T18:25:56Z",
+   "summary": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms.",
+   "stars": 2598
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "superdesk-one/superdesk",
+   "link": "https://github.com/superdesk-one/superdesk",
+   "date": "2026-12-20T10:29:22Z",
+   "summary": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto.",
+   "stars": 2053
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "LiteLoaderCC/LiteloaderCC",
+   "link": "https://github.com/LiteLoaderCC/LiteloaderCC",
+   "date": "2026-12-23T04:35:10Z",
+   "summary": "Fuck Claude!",
+   "stars": 962
+  }
+ ]
+}
