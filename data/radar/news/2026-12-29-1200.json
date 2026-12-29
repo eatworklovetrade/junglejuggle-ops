@@ -1,0 +1,113 @@
+{
+ "collected_at": "2026-12-29T03:00:30+00:00",
+ "collected_kst": "2026-12-29 12:00",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 289,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1492,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 1
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 1
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 7
+  }
+ },
+ "items": [
+  {
+   "source": "Google AI",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "date": "2026-12-28T16:00+00:00",
+   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 20…"
+  },
+  {
+   "source": "Google DeepMind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "date": "2026-12-27T14:50+00:00",
+   "summary": ""
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "zeeekh35k/deepseek-pojia",
+   "link": "https://github.com/zeeekh35k/deepseek-pojia",
+   "date": "2026-12-23T22:15:33Z",
+   "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+   "stars": 961
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "AgentlyLabs/OpenFactory",
+   "link": "https://github.com/AgentlyLabs/OpenFactory",
+   "date": "2026-12-24T15:28:49Z",
+   "summary": "The open standard for AI factories, running on the AI plans you already pay for.",
+   "stars": 958
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "gwevans/skills",
+   "link": "https://github.com/gwevans/skills",
+   "date": "2026-12-22T23:08:52Z",
+   "summary": "Skills for coding agents",
+   "stars": 858
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "context-dot-dev/slopsans",
+   "link": "https://github.com/context-dot-dev/slopsans",
+   "date": "2026-12-22T22:20:32Z",
+   "summary": "An OpenType font that underlines AI clichés as you type.",
+   "stars": 771
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "oy-ai/konyok",
+   "link": "https://github.com/oy-ai/konyok",
+   "date": "2026-12-22T11:17:45Z",
+   "summary": "Local LLM inference engine in Rust for Macs with Apple silicon.",
+   "stars": 751
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "sherwinvishesh/bungee",
+   "link": "https://github.com/sherwinvishesh/bungee",
+   "date": "2026-12-23T04:07:08Z",
+   "summary": "The open-source desktop agent you can rewind.",
+   "stars": 694
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "OnlyTerp/TerpPilot",
+   "link": "https://github.com/OnlyTerp/TerpPilot",
+   "date": "2026-12-22T22:08:04Z",
+   "summary": "Talk to your PC.",
+   "stars": 677
+  }
+ ]
+}
