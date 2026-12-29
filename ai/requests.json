@@ -89,5 +89,12 @@
   "reel": "",
   "ask": "IG 토큰 갱신: facebook 로그인 토큰(IG_ACCESS_TOKEN)이 약 2027-01-07 만료 추정(10일 남음) — 새 토큰을 발급해 GitHub Secrets IG_ACCESS_TOKEN을 바꿔 주세요(게시용 시스템 토큰은 만료 없음)",
   "done": false
+ },
+ {
+  "at": "2026-12-30T08:58:00+09:00",
+  "from": "쿠글·냥 릴스 준비(08:47)",
+  "reel": "2026-12-31-highlighter-countdown",
+  "ask": "쿠글·냥 12/31 뮤즈 영상 만들기: 쿠글 대화방에서 이어서 해줘 (기획·뮤즈 요청문은 ai/reels/2026-12-31-highlighter-countdown/README.md, 장소 네일숍 작업 테이블, 결말 주객전도)",
+  "done": false
  }
 ]
