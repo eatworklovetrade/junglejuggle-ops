@@ -1,0 +1,142 @@
+{
+ "collected_at": "2026-12-30T01:22:30+00:00",
+ "collected_kst": "2026-12-30 10:22",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 289,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1492,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 3
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 2
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 8
+  }
+ },
+ "items": [
+  {
+   "source": "Google AI",
+   "title": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "date": "2026-12-29T15:00+00:00",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and m…"
+  },
+  {
+   "source": "Google AI",
+   "title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "date": "2026-12-29T15:00+00:00",
+   "summary": "Here are Google’s latest AI updates from December 2026"
+  },
+  {
+   "source": "Google AI",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "date": "2026-12-28T16:00+00:00",
+   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 20…"
+  },
+  {
+   "source": "Gemini",
+   "title": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "date": "2026-12-29T15:00+00:00",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and m…"
+  },
+  {
+   "source": "Gemini",
+   "title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "date": "2026-12-29T15:00+00:00",
+   "summary": "Here are Google’s latest AI updates from December 2026"
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "andrew-babo/gflow4ai",
+   "link": "https://github.com/andrew-babo/gflow4ai",
+   "date": "2026-12-29T09:47:29Z",
+   "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create…",
+   "stars": 2070
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "AliSharjeell/BUADive",
+   "link": "https://github.com/AliSharjeell/BUADive",
+   "date": "2026-12-25T15:26:17Z",
+   "summary": "Ultra Fast Computer Use Agent Built in Rust.",
+   "stars": 998
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "EddizEge/nobody",
+   "link": "https://github.com/EddizEge/nobody",
+   "date": "2026-12-27T20:51:38Z",
+   "summary": "A man who does not exist, drawn live in your browser.",
+   "stars": 970
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "samyin999/busy-clawd",
+   "link": "https://github.com/samyin999/busy-clawd",
+   "date": "2026-12-25T17:10:03Z",
+   "summary": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+   "stars": 693
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "farrashaykar/not-just-x",
+   "link": "https://github.com/farrashaykar/not-just-x",
+   "date": "2026-12-28T07:09:24Z",
+   "summary": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta).",
+   "stars": 660
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "Abomination81/magic-scraper",
+   "link": "https://github.com/Abomination81/magic-scraper",
+   "date": "2026-12-24T22:23:31Z",
+   "summary": "A local Python web scraper for your terminal or AI assistant.",
+   "stars": 626
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "hawerjamon/gpt-pojia",
+   "link": "https://github.com/hawerjamon/gpt-pojia",
+   "date": "2026-12-23T22:16:27Z",
+   "summary": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+   "stars": 582
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "Motionsites-AI/cinematic-scroll",
+   "link": "https://github.com/Motionsites-AI/cinematic-scroll",
+   "date": "2026-12-25T04:56:32Z",
+   "summary": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll.",
+   "stars": 508
+  }
+ ]
+}
