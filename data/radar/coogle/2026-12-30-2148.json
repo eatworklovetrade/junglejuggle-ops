@@ -1,0 +1,358 @@
+{
+ "mode": "coogle",
+ "collected_at": "2026-12-30T12:48:17+00:00",
+ "collected_kst": "2026-12-30 21:48",
+ "method": "x_early = (likes+3*comments) / (median age-adjusted E of posts >= 24h) / f(age); hot = x_early >= 3",
+ "accounts": {
+  "daeng.secretary": {
+   "followers": 136961,
+   "media_count": 111,
+   "baseline_E": 4289.5,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 1,
+   "n_hot": 0
+  },
+  "ggooiikim": {
+   "followers": 103819,
+   "media_count": 29,
+   "baseline_E": 12213.0,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 1,
+   "n_hot": 0
+  },
+  "queenduckhee": {
+   "followers": 1099,
+   "media_count": 31,
+   "baseline_E": 897.1,
+   "baseline_n": 32,
+   "n_posts": 32,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "peppergirl911": {
+   "followers": 90534,
+   "media_count": 171,
+   "baseline_E": 19516.0,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 1,
+   "n_hot": 0
+  },
+  "picassong.art": {
+   "followers": 182733,
+   "media_count": 625,
+   "baseline_E": 940.2,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 3,
+   "n_hot": 0
+  }
+ },
+ "skipped": {},
+ "posts": [
+  {
+   "id": "18105101906430353",
+   "permalink": "https://www.instagram.com/reel/DhiUzvdBT4p/",
+   "posted_kst": "2026-12-29 23:49",
+   "age_h": 22.0,
+   "format": "릴스",
+   "slides": null,
+   "likes": 432,
+   "comments": 12,
+   "E": 468,
+   "x_early": 0.64,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "새해라고 꼭 무엇가 바꾸고 다짐해야 하나요? 🫠",
+    "last_question": "너랑 또 함께 1 년 보내기 🩵 함께해 줄꺼죠?",
+    "structure": "문장×3>질문>문장>이모지소제목>문장>해시태그",
+    "numbers": [
+     "2026",
+     "2027",
+     "1 년",
+     "2.6",
+     "10"
+    ],
+    "hashtags": [
+     "#드리미나",
+     "#드리미나파트너",
+     "#Dreamina",
+     "#DreaminaCanvas",
+     "#DreaminaPartner"
+    ],
+    "keywords": [
+     "새해라고",
+     "무엇가",
+     "바꾸고",
+     "다짐해야",
+     "하나요",
+     "에서",
+     "하루가",
+     "넘어갈뿐",
+     "떼굴",
+     "올해의",
+     "목표는",
+     "하나"
+    ],
+    "series": "",
+    "chars": 315,
+    "lines": 8,
+    "emoji_per_100": 1.9,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "cover_text": "드리! ike",
+   "cover_keywords": [
+    "드리",
+    "ike"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18101543924691600",
+   "permalink": "https://www.instagram.com/p/DhhCkQrn4OP/",
+   "posted_kst": "2026-12-29 11:48",
+   "age_h": 34.0,
+   "format": "캐러셀 4장",
+   "slides": 4,
+   "likes": 483,
+   "comments": 2,
+   "E": 489,
+   "x_early": 0.62,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "Winter Moka🩵💙",
+    "last_question": "",
+    "structure": "문장>해시태그>문장",
+    "numbers": [],
+    "hashtags": [
+     "#picassong",
+     "#picamoka",
+     "#higgsfieldcreators"
+    ],
+    "keywords": [
+     "higgsfield",
+     "Winter",
+     "Moka",
+     "Made",
+     "ai",
+     "soul"
+    ],
+    "series": "",
+    "chars": 95,
+    "lines": 3,
+    "emoji_per_100": 2.11,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "graphic",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18132125816301280",
+   "permalink": "https://www.instagram.com/reel/DhkY4vHBaNw/",
+   "posted_kst": "2026-12-30 19:00",
+   "age_h": 2.8,
+   "format": "릴스",
+   "slides": null,
+   "likes": 2123,
+   "comments": 15,
+   "E": 2168,
+   "x_early": 0.49,
+   "hot": false,
+   "low_confidence": true,
+   "skeleton": {
+    "first_line": "lgelectronics_kr",
+    "last_question": "크리스마스인데 왜 크리스마스 같지 않지…?",
+    "structure": "문장>질문>문장×4>해시태그",
+    "numbers": [],
+    "hashtags": [
+     "#광고",
+     "#LG전자",
+     "#르게다꼼",
+     "#LGECOM",
+     "#르게다꼼캐롤"
+    ],
+    "keywords": [
+     "LGE",
+     "COM",
+     "lgelectronics",
+     "kr",
+     "크리스마스인데",
+     "크리스마스",
+     "같지",
+     "않지",
+     "분위기가",
+     "나면",
+     "꾸이가",
+     "직접"
+    ],
+    "series": "",
+    "chars": 210,
+    "lines": 7,
+    "emoji_per_100": 0.48,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "ggooiikim"
+  },
+  {
+   "id": "17993663276880722",
+   "permalink": "https://www.instagram.com/reel/DhhtOTJB-CG/",
+   "posted_kst": "2026-12-29 18:00",
+   "age_h": 27.8,
+   "format": "릴스",
+   "slides": null,
+   "likes": 880,
+   "comments": 13,
+   "E": 919,
+   "x_early": 0.26,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "오늘도 귀한 물건이 들어왔다멍🧦",
+    "last_question": "",
+    "structure": "문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "오늘도",
+     "귀한",
+     "물건이",
+     "들어왔다멍"
+    ],
+    "series": "",
+    "chars": 17,
+    "lines": 1,
+    "emoji_per_100": 5.88,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "graphic",
+   "face": false,
+   "account": "daeng.secretary"
+  },
+  {
+   "id": "18102590312395728",
+   "permalink": "https://www.instagram.com/reel/Dhh502eh4IV/",
+   "posted_kst": "2026-12-29 19:53",
+   "age_h": 25.9,
+   "format": "릴스",
+   "slides": null,
+   "likes": 113,
+   "comments": 8,
+   "E": 137,
+   "x_early": 0.18,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "[광고]  나는 역사를 만들었고, 뮤는 역사를 먹었다. 🐾",
+    "last_question": "근데… 정말 꿈이었을까?",
+    "structure": "문장>질문>문장×5>해시태그>문장",
+    "numbers": [
+     "2.6",
+     "10"
+    ],
+    "hashtags": [
+     "#드리미나",
+     "#드리미나파트너",
+     "#Dreamina",
+     "#DreaminaCanvas",
+     "#DreaminaPartner"
+    ],
+    "keywords": [
+     "역사를",
+     "Dreamina",
+     "전용",
+     "광고",
+     "나는",
+     "만들었고",
+     "뮤는",
+     "먹었다",
+     "근데",
+     "꿈이었을까",
+     "마지막",
+     "장면을"
+    ],
+    "series": "광고",
+    "chars": 366,
+    "lines": 9,
+    "emoji_per_100": 1.37,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "cover_text": "SEEDANCE 26",
+   "cover_keywords": [
+    "SEEDANCE",
+    "26"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "17904097302393022",
+   "permalink": "https://www.instagram.com/reel/DhkY3V2ux4w/",
+   "posted_kst": "2026-12-30 19:00",
+   "age_h": 2.8,
+   "format": "릴스",
+   "slides": null,
+   "likes": 1050,
+   "comments": 10,
+   "E": 1080,
+   "x_early": 0.15,
+   "hot": false,
+   "low_confidence": true,
+   "skeleton": {
+    "first_line": "겨쿨을 위한 돈도 만들어 달라긔;",
+    "last_question": "",
+    "structure": "문장>항목>문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "겨쿨을",
+     "위한",
+     "돈도",
+     "만들어",
+     "달라긔",
+     "made",
+     "capcutapp"
+    ],
+    "series": "",
+    "chars": 40,
+    "lines": 3,
+    "emoji_per_100": 0.0,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "속는 NN",
+   "cover_keywords": [
+    "속는"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "peppergirl911"
+  }
+ ]
+}
