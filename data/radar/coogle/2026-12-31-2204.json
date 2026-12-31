@@ -1,0 +1,321 @@
+{
+ "mode": "coogle",
+ "collected_at": "2026-12-31T13:04:06+00:00",
+ "collected_kst": "2026-12-31 22:04",
+ "method": "x_early = (likes+3*comments) / (median age-adjusted E of posts >= 24h) / f(age); hot = x_early >= 3",
+ "accounts": {
+  "daeng.secretary": {
+   "followers": 136906,
+   "media_count": 111,
+   "baseline_E": 4289.5,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "ggooiikim": {
+   "followers": 104644,
+   "media_count": 29,
+   "baseline_E": 12420.0,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 2,
+   "n_hot": 0
+  },
+  "queenduckhee": {
+   "followers": 1098,
+   "media_count": 31,
+   "baseline_E": 891.2,
+   "baseline_n": 32,
+   "n_posts": 32,
+   "n_new": 0,
+   "n_hot": 0
+  },
+  "peppergirl911": {
+   "followers": 90655,
+   "media_count": 172,
+   "baseline_E": 19655.0,
+   "baseline_n": 49,
+   "n_posts": 50,
+   "n_new": 2,
+   "n_hot": 0
+  },
+  "picassong.art": {
+   "followers": 182542,
+   "media_count": 625,
+   "baseline_E": 930.6,
+   "baseline_n": 50,
+   "n_posts": 50,
+   "n_new": 1,
+   "n_hot": 0
+  }
+ },
+ "skipped": {},
+ "posts": [
+  {
+   "id": "18105101906430353",
+   "permalink": "https://www.instagram.com/reel/DhiUzvdBT4p/",
+   "posted_kst": "2026-12-29 23:49",
+   "age_h": 46.2,
+   "format": "릴스",
+   "slides": null,
+   "likes": 528,
+   "comments": 16,
+   "E": 576,
+   "x_early": 0.71,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "새해라고 꼭 무엇가 바꾸고 다짐해야 하나요? 🫠",
+    "last_question": "너랑 또 함께 1 년 보내기 🩵 함께해 줄꺼죠?",
+    "structure": "문장×3>질문>문장>이모지소제목>문장>해시태그",
+    "numbers": [
+     "2026",
+     "2027",
+     "1 년",
+     "2.6",
+     "10"
+    ],
+    "hashtags": [
+     "#드리미나",
+     "#드리미나파트너",
+     "#Dreamina",
+     "#DreaminaCanvas",
+     "#DreaminaPartner"
+    ],
+    "keywords": [
+     "새해라고",
+     "무엇가",
+     "바꾸고",
+     "다짐해야",
+     "하나요",
+     "에서",
+     "하루가",
+     "넘어갈뿐",
+     "떼굴",
+     "올해의",
+     "목표는",
+     "하나"
+    ],
+    "series": "",
+    "chars": 315,
+    "lines": 8,
+    "emoji_per_100": 1.9,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "cover_text": "드리! ike",
+   "cover_keywords": [
+    "드리",
+    "ike"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "picassong.art"
+  },
+  {
+   "id": "18132125816301280",
+   "permalink": "https://www.instagram.com/reel/DhkY4vHBaNw/",
+   "posted_kst": "2026-12-30 19:00",
+   "age_h": 27.1,
+   "format": "릴스",
+   "slides": null,
+   "likes": 6608,
+   "comments": 21,
+   "E": 6671,
+   "x_early": 0.66,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "lgelectronics_kr",
+    "last_question": "크리스마스인데 왜 크리스마스 같지 않지…?",
+    "structure": "문장>질문>문장×4>해시태그",
+    "numbers": [],
+    "hashtags": [
+     "#광고",
+     "#LG전자",
+     "#르게다꼼",
+     "#LGECOM",
+     "#르게다꼼캐롤"
+    ],
+    "keywords": [
+     "LGE",
+     "COM",
+     "lgelectronics",
+     "kr",
+     "크리스마스인데",
+     "크리스마스",
+     "같지",
+     "않지",
+     "분위기가",
+     "나면",
+     "꾸이가",
+     "직접"
+    ],
+    "series": "",
+    "chars": 210,
+    "lines": 7,
+    "emoji_per_100": 0.48,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": true
+   },
+   "cover_text": "",
+   "cover_keywords": [],
+   "visual": "photo",
+   "face": false,
+   "account": "ggooiikim"
+  },
+  {
+   "id": "18128769469855505",
+   "permalink": "https://www.instagram.com/reel/Dhm99qFJuW1/",
+   "posted_kst": "2026-12-31 19:05",
+   "age_h": 3.0,
+   "format": "릴스",
+   "slides": null,
+   "likes": 3155,
+   "comments": 29,
+   "E": 3242,
+   "x_early": 0.44,
+   "hot": false,
+   "low_confidence": true,
+   "skeleton": {
+    "first_line": "너넨 호그와트 입학하면 무슨 마법 배울 거야?🪄⚡️",
+    "last_question": "이건 소장해야 되지 않겠니?????????",
+    "structure": "문장×6>이모지소제목>문장>이모지소제목>문장×2>질문>문장",
+    "numbers": [
+     "12",
+     "31",
+     "00",
+     "3만"
+    ],
+    "hashtags": [],
+    "keywords": [
+     "휩드",
+     "해리포터",
+     "콜라보",
+     "무슨",
+     "마법",
+     "배울",
+     "올리브영에서",
+     "구매",
+     "개구리",
+     "너넨",
+     "호그와트",
+     "입학하면"
+    ],
+    "series": "",
+    "chars": 327,
+    "lines": 13,
+    "emoji_per_100": 2.75,
+    "ends_with_question": false,
+    "giveaway": true,
+    "ad": false
+   },
+   "cover_text": "입학 한다면? Amakeup spell would",
+   "cover_keywords": [
+    "입학",
+    "한다면",
+    "Amakeup",
+    "spell",
+    "would"
+   ],
+   "visual": "graphic",
+   "face": false,
+   "account": "peppergirl911"
+  },
+  {
+   "id": "18113320276959350",
+   "permalink": "https://www.instagram.com/reel/Dhm5fu4iv86/",
+   "posted_kst": "2026-12-31 18:25",
+   "age_h": 3.6,
+   "format": "릴스",
+   "slides": null,
+   "likes": 1938,
+   "comments": 19,
+   "E": 1995,
+   "x_early": 0.39,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "한 살 나만 먹을 수 없다 꾸이",
+    "last_question": "",
+    "structure": "문장×2",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "나만",
+     "먹을",
+     "없다",
+     "꾸이",
+     "Made",
+     "higgsfield",
+     "ai"
+    ],
+    "series": "",
+    "chars": 42,
+    "lines": 2,
+    "emoji_per_100": 0.0,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "세븐 AAT 1 나으 2",
+   "cover_keywords": [
+    "세븐",
+    "AAT",
+    "1",
+    "나으",
+    "2"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "ggooiikim"
+  },
+  {
+   "id": "17904097302393022",
+   "permalink": "https://www.instagram.com/reel/DhkY3V2ux4w/",
+   "posted_kst": "2026-12-30 19:00",
+   "age_h": 27.1,
+   "format": "릴스",
+   "slides": null,
+   "likes": 3076,
+   "comments": 17,
+   "E": 3127,
+   "x_early": 0.2,
+   "hot": false,
+   "low_confidence": false,
+   "skeleton": {
+    "first_line": "겨쿨을 위한 돈도 만들어 달라긔;",
+    "last_question": "",
+    "structure": "문장>항목>문장",
+    "numbers": [],
+    "hashtags": [],
+    "keywords": [
+     "겨쿨을",
+     "위한",
+     "돈도",
+     "만들어",
+     "달라긔",
+     "made",
+     "capcutapp"
+    ],
+    "series": "",
+    "chars": 40,
+    "lines": 3,
+    "emoji_per_100": 0.0,
+    "ends_with_question": false,
+    "giveaway": false,
+    "ad": false
+   },
+   "cover_text": "속는 NN",
+   "cover_keywords": [
+    "속는"
+   ],
+   "visual": "photo",
+   "face": false,
+   "account": "peppergirl911"
+  }
+ ]
+}
