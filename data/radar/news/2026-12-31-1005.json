@@ -1,0 +1,102 @@
+{
+ "collected_at": "2026-12-31T01:05:46+00:00",
+ "collected_kst": "2026-12-31 10:05",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 289,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1492,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 2
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 2
+  },
+  "Google DeepMind": {
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 4
+  }
+ },
+ "items": [
+  {
+   "source": "Google AI",
+   "title": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "date": "2026-12-29T15:00+00:00",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and m…"
+  },
+  {
+   "source": "Google AI",
+   "title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "date": "2026-12-29T15:00+00:00",
+   "summary": "Here are Google’s latest AI updates from December 2026"
+  },
+  {
+   "source": "Gemini",
+   "title": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "date": "2026-12-29T15:00+00:00",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and m…"
+  },
+  {
+   "source": "Gemini",
+   "title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "date": "2026-12-29T15:00+00:00",
+   "summary": "Here are Google’s latest AI updates from December 2026"
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "DeadInternetStudios/wet-pixels",
+   "link": "https://github.com/DeadInternetStudios/wet-pixels",
+   "date": "2026-12-30T17:21:59Z",
+   "summary": "Pixel art, solved.",
+   "stars": 1950
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "colombo-77/Trapman",
+   "link": "https://github.com/colombo-77/Trapman",
+   "date": "2026-12-28T20:59:58Z",
+   "summary": "Endless honeypot maze for AI attack agents",
+   "stars": 795
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "every-app/openhawk",
+   "link": "https://github.com/every-app/openhawk",
+   "date": "2026-12-28T18:16:03Z",
+   "summary": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+   "stars": 623
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "SenmuuuuW/dsh-Grind",
+   "link": "https://github.com/SenmuuuuW/dsh-Grind",
+   "date": "2026-12-25T02:58:40Z",
+   "summary": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+   "stars": 613
+  }
+ ]
+}
