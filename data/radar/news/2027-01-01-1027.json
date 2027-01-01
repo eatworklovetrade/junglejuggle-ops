@@ -1,0 +1,75 @@
+{
+ "collected_at": "2027-01-01T01:27:09+00:00",
+ "collected_kst": "2027-01-01 10:27",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 289,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1492,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 4
+  }
+ },
+ "items": [
+  {
+   "source": "GitHub 인기 신규",
+   "title": "xraymemory/shrooms.md",
+   "link": "https://github.com/xraymemory/shrooms.md",
+   "date": "2026-12-30T15:46:02Z",
+   "summary": "LOG IN, TURN ON, FREAK OUT",
+   "stars": 1074
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "anomalyco/bleed",
+   "link": "https://github.com/anomalyco/bleed",
+   "date": "2026-12-29T14:47:44Z",
+   "summary": "A design tool in your browser.",
+   "stars": 1041
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "indahcajames65/wan-video-cost-comparison",
+   "link": "https://github.com/indahcajames65/wan-video-cost-comparison",
+   "date": "2026-12-31T20:44:38Z",
+   "summary": "Explore AI video tools and reviews at https://aicompanionexplorer.com .",
+   "stars": 864
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "destacalestari56/wan-motion-review",
+   "link": "https://github.com/destacalestari56/wan-motion-review",
+   "date": "2026-12-31T20:57:16Z",
+   "summary": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+   "stars": 745
+  }
+ ]
+}
