@@ -1,0 +1,83 @@
+{
+ "collected_at": "2027-01-02T01:18:15+00:00",
+ "collected_kst": "2027-01-02 10:18",
+ "sources": {
+  "Anthropic": {
+   "ok": true,
+   "n": 289,
+   "new": 0
+  },
+  "OpenAI": {
+   "ok": true,
+   "n": 1492,
+   "new": 0
+  },
+  "Google AI": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Gemini": {
+   "ok": true,
+   "n": 20,
+   "new": 0
+  },
+  "Google DeepMind": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "Hugging Face": {
+   "ok": true,
+   "n": 100,
+   "new": 0
+  },
+  "GitHub 인기 신규": {
+   "ok": true,
+   "n": 15,
+   "new": 5
+  }
+ },
+ "items": [
+  {
+   "source": "GitHub 인기 신규",
+   "title": "yasirnoori/unslop-dashboard",
+   "link": "https://github.com/yasirnoori/unslop-dashboard",
+   "date": "2026-12-31T07:01:02Z",
+   "summary": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+   "stars": 1160
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "thumanggors/cancut",
+   "link": "https://github.com/thumanggors/cancut",
+   "date": "2026-12-28T04:40:20Z",
+   "summary": "Editor video open source untuk Windows dan Android, tanpa watermark | Free video editor in Rust",
+   "stars": 836
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "toyxyz/Anime-Character-AI-Guide",
+   "link": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+   "date": "2026-12-30T08:02:13Z",
+   "summary": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
+   "stars": 820
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "luisMDev/game-mechanics-skill",
+   "link": "https://github.com/luisMDev/game-mechanics-skill",
+   "date": "2026-12-30T01:21:27Z",
+   "summary": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+   "stars": 674
+  },
+  {
+   "source": "GitHub 인기 신규",
+   "title": "DavidBellamy/claude-sift-beacon-evidence",
+   "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "date": "2026-12-31T04:38:19Z",
+   "summary": "",
+   "stars": 628
+  }
+ ]
+}
